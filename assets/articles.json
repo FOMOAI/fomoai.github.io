@@ -1,5 +1,17 @@
 [
   {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "published": "2026-12-07T11:21:08+00:00",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
+    "author": "Will Douglas Heaven",
+    "source": "MIT Tech Review",
+    "category": "media",
+    "references": [
+      "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ]
+  },
+  {
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "published": "2026-12-05T09:00:00+00:00",
@@ -9,6 +21,188 @@
     "category": "official",
     "references": [
       "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    ]
+  },
+  {
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "link": "http://arxiv.org/abs/2612.07980v1",
+    "published": "2026-12-04T18:59:39+00:00",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
+    "author": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07980v1"
+    ]
+  },
+  {
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "link": "http://arxiv.org/abs/2612.07943v1",
+    "published": "2026-12-04T18:41:24+00:00",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardize",
+    "author": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama, Aurélien Bellet, Antoine Boutet, Patrick Bordes, Tudor Cebere, Nicolas Charbonnier, Mathieu Dagréou, Thomas Darricau, Gohar Dashyan, Romain Darous, Gaspard Defréville, Cédric Eichler, Micha Gorelick, Corentin Larroche, Lucas Magnana, Hugo Mania, Mohamed Maouche, Hanene Brachemi Meftah, César Pichon, Tom Seimandi, Lucas Serrano",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07943v1"
+    ]
+  },
+  {
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "link": "http://arxiv.org/abs/2612.07941v1",
+    "published": "2026-12-04T18:41:07+00:00",
+    "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predict",
+    "author": "Dongwon Kim, Yeho Gwon, Gawon Seo, Ying Wang, Gaoyue Zhou, Jeany Son, Suha Kwak",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07941v1"
+    ]
+  },
+  {
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "link": "http://arxiv.org/abs/2612.07926v1",
+    "published": "2026-12-04T18:31:24+00:00",
+    "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only ne",
+    "author": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/Xinyu-XC/underpar",
+      "http://arxiv.org/abs/2612.07926v1"
+    ]
+  },
+  {
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "link": "http://arxiv.org/abs/2612.07921v1",
+    "published": "2026-12-04T18:24:57+00:00",
+    "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to re",
+    "author": "Amartya Hatua",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07921v1"
+    ]
+  },
+  {
+    "title": "AI Agents Can Self-Govern",
+    "link": "http://arxiv.org/abs/2612.07908v1",
+    "published": "2026-12-04T18:11:45+00:00",
+    "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance too",
+    "author": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh, Logan Cross, Simon Osindero, Nenad Tomasev, Joel Z. Leibo, Alexander Sasha Vezhnevets",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07908v1"
+    ]
+  },
+  {
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "link": "http://arxiv.org/abs/2612.07896v1",
+    "published": "2026-12-04T18:02:32+00:00",
+    "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on t",
+    "author": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07896v1"
+    ]
+  },
+  {
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "link": "http://arxiv.org/abs/2612.07894v1",
+    "published": "2026-12-04T18:01:50+00:00",
+    "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction",
+    "author": "Jungwon Choi, Juho Lee",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/jungwon-choi/CEPA",
+      "http://arxiv.org/abs/2612.07894v1"
+    ]
+  },
+  {
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "link": "http://arxiv.org/abs/2612.07885v1",
+    "published": "2026-12-04T17:55:23+00:00",
+    "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses",
+    "author": "Yi-Chia Chen, Simon Frieder",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07885v1"
+    ]
+  },
+  {
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "link": "http://arxiv.org/abs/2612.07874v1",
+    "published": "2026-12-04T17:48:34+00:00",
+    "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+    "author": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu, Yueyang Tang, Junxi Wang, Yi Zhu, Xi Chen, Xuefeng Liu, Li Erran Li, Shuangjia Zheng, Rex Ying",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07874v1"
+    ]
+  },
+  {
+    "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+    "link": "http://arxiv.org/abs/2612.07869v1",
+    "published": "2026-12-04T17:43:30+00:00",
+    "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. Increasing decoder capacit",
+    "author": "Sameer Ambekar, Gexin Huang, Myeongkyun Kang, Beidi Zhao, Zu-hua Gao, Daniel M. Lang, Julia A. Schnabel, Xiaoxiao Li",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07869v1"
+    ]
+  },
+  {
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "link": "http://arxiv.org/abs/2612.07857v1",
+    "published": "2026-12-04T17:36:43+00:00",
+    "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization conte",
+    "author": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07857v1"
+    ]
+  },
+  {
+    "title": "Unifying Reasoning and Planning through Energy Minimization",
+    "link": "http://arxiv.org/abs/2612.07853v1",
+    "published": "2026-12-04T17:32:43+00:00",
+    "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation. However, existing methods rely on specialized training and inference procedures, from differentiating through iterative optimization to annealing across noise-dependent energy landscapes. We introduce Energy Minimization Search (EMS), a u",
+    "author": "Adrian Rodriguez, Angelica Kim, Yunhui Guo, Yilun Du",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07853v1"
+    ]
+  },
+  {
+    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "link": "http://arxiv.org/abs/2612.07837v1",
+    "published": "2026-12-04T17:17:02+00:00",
+    "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-co",
+    "author": "Alyx Liao, Vaclav Volhejn, Amelie Royer",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07837v1"
+    ]
+  },
+  {
+    "title": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+    "link": "http://arxiv.org/abs/2612.07827v1",
+    "published": "2026-12-04T17:12:05+00:00",
+    "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectively, students need an accurate understanding of how they work. We surveyed 145 CS students across two programming courses at an R1 university to investigate their mental models of AI code completion tools. The survey included four open-ended questions focusing on underlying mechanisms, scope of access",
+    "author": "Rahad Arman Nabid, Mounika Ravi Hospet, Stephen MacNeil",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.07827v1"
     ]
   },
   {
@@ -57,188 +251,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-    ]
-  },
-  {
-    "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
-    "link": "http://arxiv.org/abs/2612.06917v1",
-    "published": "2026-12-04T05:59:09+00:00",
-    "summary": "Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions, an edited model may revert to the original answer despite producing the target answer on the clean prompt, a phenomenon known as contextual knowledge rollback. Existing work has identified rollback-related components or regularized contextual representations globally, but the computational pathway",
-    "author": "Keli He, Xiaopeng Li, Shasha Li, Jintao Tang, Puzhen Su, Chunxi Guo, Chen Xu, Ting Wang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06917v1"
-    ]
-  },
-  {
-    "title": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention",
-    "link": "http://arxiv.org/abs/2612.06913v1",
-    "published": "2026-12-04T05:57:14+00:00",
-    "summary": "A single unnormalized linear-attention head defines a cubic polynomial map of the input. This raises two questions: which higher-order Gram-polynomial interactions can be generated by compositions of such elementary updates, and what is the minimum attention depth required to represent them exactly? We establish three results addressing these questions. First, for real or complex features of dimension $d\\geq 2$, we prove that the formal real Lie algebra generated by unnormalized attention heads ",
-    "author": "Kuo Gai, Xiayang Li, Shihua Zhang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06913v1"
-    ]
-  },
-  {
-    "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
-    "link": "http://arxiv.org/abs/2612.06911v1",
-    "published": "2026-12-04T05:54:21+00:00",
-    "summary": "Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest on observed data and whether failed calls are retried. We propose the Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time (19 changes in seven categories) and reads the TSR alongside four behaviours: the tools the agent calls (route), whether its values c",
-    "author": "Rohith Nama, Sai Muralidhar Jayanti, Mohammad Rostami, Rahul Nama, Subhrangshu Nandi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06911v1"
-    ]
-  },
-  {
-    "title": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
-    "link": "http://arxiv.org/abs/2612.06905v1",
-    "published": "2026-12-04T05:42:17+00:00",
-    "summary": "Prioritizing candidate genes is an important step in identifying disease-causing genes. While existing machine learning methods effectively learn disease-specific patterns, they require known disease genes and are trained per disease. Consequently, such methods fail on new or under-investigated diseases that lack this data. We therefore study zero-shot disease-gene prioritization, ranking genes for diseases the trained model has never encountered. NovaRank uses a disease-conditioned cross-attent",
-    "author": "Chathura J. Gamage, Asela Hevapathige, Yu Xia, Sachith Seneviratne, Saman Halgamuge",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06905v1"
-    ]
-  },
-  {
-    "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
-    "link": "http://arxiv.org/abs/2612.06903v1",
-    "published": "2026-12-04T05:41:43+00:00",
-    "summary": "Reliable action execution is increasingly important for task-oriented agents. Therefore, action-conditioned world models (AWMs) have been proposed to predict action outcomes for planning. Unfortunately, the environment dynamics in practical applications are usually changed, which makes it difficult for the agent to achieve adaptation during the employment time. Existing methods address this issue by continually recalibrating transition predictions from the observation under historical actions. H",
-    "author": "Hanrui Xu, Zongji Yu, Bo Peng, Yingjun Shang, Run Liu, Chen Gong, Chaochao Lu",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/Pegasus1012/PAIRS}{\\textcolor{blue}{https://github.com/Pegasus1012/PAIRS}}",
-      "http://arxiv.org/abs/2612.06903v1"
-    ]
-  },
-  {
-    "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
-    "link": "http://arxiv.org/abs/2612.06892v1",
-    "published": "2026-12-04T05:29:51+00:00",
-    "summary": "Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the reranker that selects which retrieved passages reach the reader often fails in this setting: standard cross-encoders and listwise LLM rerankers are unstable or even harmful on multi-hop queries. We trace this failure to the query-invisible bridge: a later-hop gold passage is relevant t",
-    "author": "Jeewoo Yoon, Seong Choi, Jinyoung Han",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06892v1"
-    ]
-  },
-  {
-    "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
-    "link": "http://arxiv.org/abs/2612.06886v1",
-    "published": "2026-12-04T05:14:48+00:00",
-    "summary": "As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capability. We introduce the Personalized Turing Test (PTT), a human-centered evaluation mechanism for assessing individual social simulation, in which authentic materials and AI-generated simulations of a named individual are distinguished through blinded comparison. To operationalize this mechanism in ",
-    "author": "Shuo Miao, Peizhen Sun, Yueyue Wu, Yiqun Liu",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06886v1"
-    ]
-  },
-  {
-    "title": "Reasoning on Demand for Production Multi-Agent Assistants",
-    "link": "http://arxiv.org/abs/2612.06883v1",
-    "published": "2026-12-04T05:11:25+00:00",
-    "summary": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes to live campaigns. Over identical agents, we compa",
-    "author": "Rohit Kumar, Eeshan Dhawan, Prateek Kulkarni",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06883v1"
-    ]
-  },
-  {
-    "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
-    "link": "http://arxiv.org/abs/2612.06880v1",
-    "published": "2026-12-04T05:09:00+00:00",
-    "summary": "LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing methods typically use LLMs to propose candidates, initialize the search, or provide preferences, but rarely validate or calibrate hypotheses against observations, potentially leaving hallucinated knowledge to undermine optimization performance and surrogate reliability. To address these challenges, we ",
-    "author": "Mingyuan Hou, Qiaozhu Zhai, Wenkai Zhang, Yuhang Zhu, Hongbin Pei, Haozhe Li, Xiaohong Guan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06880v1"
-    ]
-  },
-  {
-    "title": "Unifying Expert Distillation for Multimodal Understanding and Generation",
-    "link": "http://arxiv.org/abs/2612.06875v1",
-    "published": "2026-12-04T04:56:27+00:00",
-    "summary": "Can a model that already understands, generates, and edits images improve all three capabilities together? We introduce \\emph{IRIS-OPD}, a joint on-policy distillation method that consolidates task-specific teacher knowledge in one unified multimodal student. Each task is routed to its corresponding teacher, which predicts at states sampled by the current student. The student matches next-token distributions at autoregressive answer prefixes for understanding and flow velocities along diffusion ",
-    "author": "Quanfeng Lu, Yike Wang, Yuheng Lei, Haotian Liang, Jiayuan Guo, Sijun He, Ping Luo",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06875v1"
-    ]
-  },
-  {
-    "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
-    "link": "http://arxiv.org/abs/2612.06867v1",
-    "published": "2026-12-04T04:46:32+00:00",
-    "summary": "Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective alternative, while they frequently suffer from inadequate schema grounding, leading to incorrect column-table associations and hallucinated schema elements. Existing approaches attempt to mitigate these issues through large-scale supervision, which however incurs expensiv",
-    "author": "Qin Wang, Youhuan Li, Zihui Si, Quanqing Xu, Chuanhui Yang, Peng Peng",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06867v1"
-    ]
-  },
-  {
-    "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
-    "link": "http://arxiv.org/abs/2612.06865v1",
-    "published": "2026-12-04T04:45:55+00:00",
-    "summary": "Heterogeneous transfer can improve a recipient even when source parameters are not themselves portable: activations, teacher behavior, target replay, or recipient-side optimization may reconstruct the task. We formalize this ambiguity as carrier-conditional heterogeneous transferability. For source parameters $S$, route information $Z_r$, and required recipient behavior $B_t$, our theory distinguishes recovery from $S$, $Z_r$, and their combination. A linear specialization quantifies the source'",
-    "author": "Zijing Niu, Fanghui Sun, Yongzheng Lu, Yan Zou, Junjun Wu, Guoqi Li, Jianguo Wu, Ying Ma",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06865v1"
-    ]
-  },
-  {
-    "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
-    "link": "http://arxiv.org/abs/2612.06859v1",
-    "published": "2026-12-04T04:39:51+00:00",
-    "summary": "Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown ca",
-    "author": "Wannita Takerngsaksiri, Manya Mahajan, Scott Barnett",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06859v1"
-    ]
-  },
-  {
-    "title": "Finite-Inner-Loop Analysis for Bilevel Optimization",
-    "link": "http://arxiv.org/abs/2612.06854v1",
-    "published": "2026-12-04T04:32:45+00:00",
-    "summary": "Bilevel optimization models are mainly used for hierarchical learning problems, but when lower-level problems are nonconvex, the exact bilevel objective is often intractable and not well-defined. In practice, people circumvent this by using the unrolling method in a lower level for a finite number of steps before differentiating through the resulting trajectories. However, a complete complexity characterization of this procedure remains obscured when the lower-level problem is nonconvex. In part",
-    "author": "Yuqian Zhang, Meisam Razaviyayn",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.06854v1"
-    ]
-  },
-  {
-    "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
-    "link": "http://arxiv.org/abs/2612.06846v1",
-    "published": "2026-12-04T04:24:46+00:00",
-    "summary": "Multimodal large language models (MLLMs) are increasingly employed for 3D spatial understanding from multi-view inputs, yielding a large number of visual tokens and substantial overhead. Existing visual token pruning methods are mainly designed for the single-view setting. Transferring them directly to multi-view inputs exposes two challenges: (i) the neglect of spatial-support tokens that help the MLLM build spatial understanding through cross-view correspondence, and (ii) cross-view saliency r",
-    "author": "Yunfeng Fan, Zien Wang, Jinqiang Cui, Wenchao Xu, Jiankun Yang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/fanyunfeng-bit/SMVP",
-      "http://arxiv.org/abs/2612.06846v1"
     ]
   },
   {
@@ -491,18 +503,6 @@
     "category": "official",
     "references": [
       "https://openai.com/index/openai-aws-reinvent-2026"
-    ]
-  },
-  {
-    "title": "Building the next cognitive network",
-    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "published": "2026-12-01T15:00:00+00:00",
-    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
-    "author": "MIT Technology Review Insights",
-    "source": "MIT Tech Review",
-    "category": "media",
-    "references": [
-      "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
     ]
   },
   {
