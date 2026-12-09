@@ -1,5 +1,105 @@
 [
   {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "link": "http://arxiv.org/abs/2612.13684v1",
+    "published": "2026-12-08T18:56:50+00:00",
+    "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call ",
+    "author": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/AmphionTeam/AmphionLive",
+      "https://amphionlive.github.io",
+      "http://arxiv.org/abs/2612.13684v1"
+    ]
+  },
+  {
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "link": "http://arxiv.org/abs/2612.13678v1",
+    "published": "2026-12-08T18:55:21+00:00",
+    "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+    "author": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://program2video.github.io/",
+      "http://arxiv.org/abs/2612.13678v1"
+    ]
+  },
+  {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "link": "http://arxiv.org/abs/2612.13675v1",
+    "published": "2026-12-08T18:54:25+00:00",
+    "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction met",
+    "author": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13675v1"
+    ]
+  },
+  {
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "link": "http://arxiv.org/abs/2612.13673v1",
+    "published": "2026-12-08T18:53:15+00:00",
+    "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
+    "author": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13673v1"
+    ]
+  },
+  {
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+    "link": "http://arxiv.org/abs/2612.13645v1",
+    "published": "2026-12-08T18:28:55+00:00",
+    "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangli",
+    "author": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal, Hemang Jain, Ponnurangam Kumaraguru",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/sweta-98/RSAI_VLA_interp",
+      "http://arxiv.org/abs/2612.13645v1"
+    ]
+  },
+  {
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "link": "http://arxiv.org/abs/2612.13637v1",
+    "published": "2026-12-08T18:24:07+00:00",
+    "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE",
+    "author": "Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou, Qibing Ren, Xue Yang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13637v1"
+    ]
+  },
+  {
+    "title": "Noise Schedule Tuning for Flow Matching",
+    "link": "http://arxiv.org/abs/2612.13634v1",
+    "published": "2026-12-08T18:23:03+00:00",
+    "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work",
+    "author": "Maria-Florina Balcan, Nicholas M. Boffi, Andreas Kalavas, Weina Wang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13634v1"
+    ]
+  },
+  {
+    "title": "Safe Deployment-Time Learning from Untrusted Users",
+    "link": "http://arxiv.org/abs/2612.13633v1",
+    "published": "2026-12-08T18:23:03+00:00",
+    "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that",
+    "author": "Derda Kaymak, Bing Liu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13633v1"
+    ]
+  },
+  {
     "title": "Scaling a coordinated response to critical vulnerabilities",
     "link": "https://openai.com/index/vulnerability-response-with-ai",
     "published": "2026-12-08T18:00:00+00:00",
@@ -9,6 +109,91 @@
     "category": "official",
     "references": [
       "https://openai.com/index/vulnerability-response-with-ai"
+    ]
+  },
+  {
+    "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+    "link": "http://arxiv.org/abs/2612.13589v1",
+    "published": "2026-12-08T17:48:11+00:00",
+    "summary": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable for 15.04\\% of default errors on SimpleQA at a candidate depth of 20. However, we observe a temporal asymmetry: factual errors are easier to detect late in denoising, when corrective interventions hav",
+    "author": "Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13589v1"
+    ]
+  },
+  {
+    "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+    "link": "http://arxiv.org/abs/2612.13587v1",
+    "published": "2026-12-08T17:45:43+00:00",
+    "summary": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses",
+    "author": "Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng, Huan Sun, Florian Luisier, Honglong Cai",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13587v1"
+    ]
+  },
+  {
+    "title": "Training Language Models to Orchestrate Their Own Exploration",
+    "link": "http://arxiv.org/abs/2612.13552v1",
+    "published": "2026-12-08T17:24:48+00:00",
+    "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain fur",
+    "author": "Ian Wu, Yuxiao Qu, Amrith Setlur, Shilun Li, Xuandi Ren, Satyaki Chakraborty, Venkatesan Guruswami, Aviral Kumar",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13552v1"
+    ]
+  },
+  {
+    "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
+    "link": "http://arxiv.org/abs/2612.13547v1",
+    "published": "2026-12-08T17:22:37+00:00",
+    "summary": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer from prohibitive runtime, while heuristic RSMA methods are prone to falling into local optima. This paper proposes NeuralSkeleton, a learning-based RSMA construction method. Specifically, the RSMA skeleton is represented as a connection heatmap, and a generative model is trained to predict the heatmap given pin nets as inputs. Routing anchors are then extracted fr",
+    "author": "Zhiping Jin, Biao Liu, Qi Xu, Xingquan Li, Bo Yuan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13547v1"
+    ]
+  },
+  {
+    "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+    "link": "http://arxiv.org/abs/2612.13544v1",
+    "published": "2026-12-08T17:20:56+00:00",
+    "summary": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a r",
+    "author": "Ashutosh Adhikari, Florian Strub, Tom Hosking",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13544v1"
+    ]
+  },
+  {
+    "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+    "link": "http://arxiv.org/abs/2612.13543v1",
+    "published": "2026-12-08T17:20:20+00:00",
+    "summary": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this wo",
+    "author": "Ziqi Wang, Boyan Han, Yiwei Wang, Junsong Yuan, Yujun Cai",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/ziqiwang0908/Not-All-Audio-Counts",
+      "http://arxiv.org/abs/2612.13543v1"
+    ]
+  },
+  {
+    "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+    "link": "http://arxiv.org/abs/2612.13531v1",
+    "published": "2026-12-08T17:12:32+00:00",
+    "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% a",
+    "author": "Zhicheng Zheng, Cheng Zhang, Shengping Yu, Tianxiang Zhao",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.13531v1"
     ]
   },
   {
@@ -107,186 +292,6 @@
     "category": "official",
     "references": [
       "https://openai.com/index/millennium-expands-openai-access"
-    ]
-  },
-  {
-    "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-    "link": "http://arxiv.org/abs/2612.11716v1",
-    "published": "2026-12-07T18:59:56+00:00",
-    "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-condi",
-    "author": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11716v1"
-    ]
-  },
-  {
-    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-    "link": "http://arxiv.org/abs/2612.11717v1",
-    "published": "2026-12-07T18:59:56+00:00",
-    "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D",
-    "author": "Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng, Zilong Dong, Xiaowei Zhou",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11717v1"
-    ]
-  },
-  {
-    "title": "Action Decision Models for Computer Use",
-    "link": "http://arxiv.org/abs/2612.11711v1",
-    "published": "2026-12-07T18:59:22+00:00",
-    "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with loca",
-    "author": "Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He, Xunmei Liu, Arijit Ray, Shaoxuan Li, Linxin Song, Bryan A. Plummer, Kate Saenko, Zihan Wang, Jason Ren, Ranjay Krishna",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11711v1"
-    ]
-  },
-  {
-    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-    "link": "http://arxiv.org/abs/2612.11710v1",
-    "published": "2026-12-07T18:59:22+00:00",
-    "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.",
-    "author": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh, Chuan Li, Katerina Fragkiadaki, Deepak Pathak",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11710v1"
-    ]
-  },
-  {
-    "title": "Data-Aware Inductive Miner (Extended Version)",
-    "link": "http://arxiv.org/abs/2612.11704v1",
-    "published": "2026-12-07T18:58:19+00:00",
-    "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data n",
-    "author": "Margarida Ferreira, Inês Lynce, Ruben Martins, Alessandro Gianola",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11704v1"
-    ]
-  },
-  {
-    "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-    "link": "http://arxiv.org/abs/2612.11691v1",
-    "published": "2026-12-07T18:54:29+00:00",
-    "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions",
-    "author": "Liang Yue, Lekai Chen, Alvaro Velasquez, Eric A. Vance, Ashutosh Trivedi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11691v1"
-    ]
-  },
-  {
-    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-    "link": "http://arxiv.org/abs/2612.11688v1",
-    "published": "2026-12-07T18:54:03+00:00",
-    "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
-    "author": "Arjun Rao, Nishant Gopinath",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11688v1"
-    ]
-  },
-  {
-    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-    "link": "http://arxiv.org/abs/2612.11687v1",
-    "published": "2026-12-07T18:53:35+00:00",
-    "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
-    "author": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11687v1"
-    ]
-  },
-  {
-    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
-    "link": "http://arxiv.org/abs/2612.11677v1",
-    "published": "2026-12-07T18:51:25+00:00",
-    "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a given per-query inference budget should yield little improvement over the single",
-    "author": "Surbhi Goel, Meena Jagadeesan, Michael Kearns, Sophia Pi, Aaron Roth",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11677v1"
-    ]
-  },
-  {
-    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
-    "link": "http://arxiv.org/abs/2612.11675v1",
-    "published": "2026-12-07T18:50:24+00:00",
-    "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating distributed evidence in a persistent representation and directly modulating age",
-    "author": "Omer Haq",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11675v1"
-    ]
-  },
-  {
-    "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-    "link": "http://arxiv.org/abs/2612.11667v1",
-    "published": "2026-12-07T18:48:05+00:00",
-    "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about di",
-    "author": "Olivier Gandouet, Paul Kelendji, Armelle Jezequel, Philip Gendreau, Yuriy Bodjov, Mouloud Belbahri",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11667v1"
-    ]
-  },
-  {
-    "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
-    "link": "http://arxiv.org/abs/2612.11662v1",
-    "published": "2026-12-07T18:46:08+00:00",
-    "summary": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation. Whether constant-depth local sources under fixed-rate independent depolarization sustain a superpolynomial sample advantage at polynomial quantum copy cost, and whether it admits polynomial-time postprocessing, have remained open. Here, we resolve both questions and rigorously ",
-    "author": "Weikang Li, Qi Ye, Dong-Ling Deng",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11662v1"
-    ]
-  },
-  {
-    "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-    "link": "http://arxiv.org/abs/2612.11660v1",
-    "published": "2026-12-07T18:46:04+00:00",
-    "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examined. Based on analysis of 10 deployed systems and contextual interviews with 6 practitioners, we constructed an interaction design space of 6 layers and 16 dimensions. To make the space concrete, relat",
-    "author": "Ningzhi Tang, Runxiang Cheng, Alan Ross, Andrew Macvean, Tao Dong",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11660v1"
-    ]
-  },
-  {
-    "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-    "link": "http://arxiv.org/abs/2612.11651v1",
-    "published": "2026-12-07T18:40:21+00:00",
-    "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to frozen representations improved from 0.8605 to 0.9298 macro F1 for news and from 0.7066 to 0.7988 for sentiment, mostly by CPT. The natural language inference probe remained below baseline. Under prompt",
-    "author": "Mubashir Ali Jamali, Danish Mahdi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11651v1"
-    ]
-  },
-  {
-    "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
-    "link": "http://arxiv.org/abs/2612.11646v1",
-    "published": "2026-12-07T18:37:06+00:00",
-    "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise accurate response, so uniform negative updates penalize supported facts and valid syntax alongside the error span. We introduce Asymmetric-Reread-GRPO (ARG)",
-    "author": "Jinyuan Zhang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.11646v1"
     ]
   },
   {
