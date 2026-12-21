@@ -36,6 +36,152 @@
     ]
   },
   {
+    "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+    "link": "http://arxiv.org/abs/2612.30536v1",
+    "published": "2026-12-18T11:22:06+00:00",
+    "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1) classical poetry annotations and (2) LLM-generated texts incorporating allusions in novel contexts. By combining knowledge assessments, multiple-choice tasks, and open-ended recognition, we analyze whether failures stem from know",
+    "author": "Melika Nobakhtian, Yadollah Yaghoobzadeh, Mohammad Taher Pilehvar",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/MelikaNobakhtian/Allusion",
+      "http://arxiv.org/abs/2612.30536v1"
+    ]
+  },
+  {
+    "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+    "link": "http://arxiv.org/abs/2612.30512v1",
+    "published": "2026-12-18T11:03:10+00:00",
+    "summary": "A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. The audit must assess multiple visual dimensions quickly and cheaply, yet both natural designs fall short: one call per rule multiplies inference cost, and one joint call over-reports, flagging every suspected violation and rejecting benign images. Supervision adds a second obstacle: annotators label",
+    "author": "Chenxiao Liu, Jianhu Zhang, Tengteng Kong, Jie Tang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30512v1"
+    ]
+  },
+  {
+    "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
+    "link": "http://arxiv.org/abs/2612.30496v1",
+    "published": "2026-12-18T10:50:52+00:00",
+    "summary": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these questions, and audits of consumer assistants show that a problem exists without saying which model to use. We describe the method behind the NewsLabs Leaderboard, which measures models on the work itself. The test instances are requests that editors made in the Ne",
+    "author": "Bruno Nad, Paulo Sankovic, Ivan Muzic",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30496v1"
+    ]
+  },
+  {
+    "title": "Testing the Platonic Representation Hypothesis with Life-Event Models",
+    "link": "http://arxiv.org/abs/2612.30490v1",
+    "published": "2026-12-18T10:49:02+00:00",
+    "summary": "Do models trained on life histories and language learn similar relationships between events? We test the Platonic Representation Hypothesis by comparing (a) models trained on life-event histories, from nationwide Danish registries and from US hospital records, with (b) independently trained language models given descriptions of the same events. Across life models of increasing size, we measure local alignment, whether the two representation spaces agree on which events are neighbours, and global",
+    "author": "Louis Boucherie, Sune Lehmann",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30490v1"
+    ]
+  },
+  {
+    "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+    "link": "http://arxiv.org/abs/2612.30481v1",
+    "published": "2026-12-18T10:40:28+00:00",
+    "summary": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent",
+    "author": "Zhehao Yin, Yifei Li, Wencheng Wu, Yishuo Zhang, Jie Yan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30481v1"
+    ]
+  },
+  {
+    "title": "GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting",
+    "link": "http://arxiv.org/abs/2612.30480v1",
+    "published": "2026-12-18T10:40:14+00:00",
+    "summary": "3D scene inpainting aims to integrate completed backgrounds with the surrounding geometry and appearance. Yet underconstrained Gaussians can produce floating artifacts, while localized dark patches disrupt appearance continuity. Direct color smoothing also risks suppressing texture contrast. We propose GraftGS, based on the insight that Gaussians on the same local surface share their shape but not their color. Shape Inheritance transfers shape priors from compatible retained Gaussians for constr",
+    "author": "Ming Yang, Yaoxing Wang, Shuohui Shi, Jiaxu Tian, Chaowei Wang, Jingjun Sun, Shan Gao",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30480v1"
+    ]
+  },
+  {
+    "title": "Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval",
+    "link": "http://arxiv.org/abs/2612.30455v1",
+    "published": "2026-12-18T10:24:02+00:00",
+    "summary": "Generative retrieval replaces item IDs with Semantic IDs(SIDs) decoded autoregressively by a sequence model. Playing the role of tokenizer, the codebook largely determines the quality of generative retrieval. Existing codebook metrics, however, only characterize the global uniformity of code usage and do not reveal whether an individual SID correctly represents its item or separates it from others. To address this problem, we propose two metrics and a matching training objective. Firstly we buil",
+    "author": "Xiang Tan, Dongliang Liao, Junwu Du, Haijun Wu, Run He, Shuquan Man, Ziqian Zeng, Huiping Zhuang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30455v1"
+    ]
+  },
+  {
+    "title": "RIGI-1: Hill-Climbing Medicine",
+    "link": "http://arxiv.org/abs/2612.30445v1",
+    "published": "2026-12-18T10:14:57+00:00",
+    "summary": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluate, including one several times its size. On MEDEC, NOHARM, AgentClinic and SCT-Public, it scores hig",
+    "author": "Saikiran Akkapaka, Elias Baumann, Bogdan Danciu, Imant Daunhawer, Joost van Doorn, Alice Driessen, Nils Eckstein, Jonas Erb, Tomas Feith, Max Feucht, Zsombor Fülöp, Ioannis Gatopoulos, Polytimianna Gkotsi, Vansh Gupta, Nicolas Känzig, Pei Li, Emil Malmsten, Eric Marcus, Josef Nagelschmidt, Louis Niederlöhner, Leon Peric, Moritz Platscher, John Rahmon, Daan Schouten, Gijs Smit, Marie Stettler, Martynas Subonis, Fei Tang, Kiril Vasilev, Steffen Wolf",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30445v1"
+    ]
+  },
+  {
+    "title": "LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes",
+    "link": "http://arxiv.org/abs/2612.30442v1",
+    "published": "2026-12-18T10:11:29+00:00",
+    "summary": "Limit order book (LOB) forecasting models are often trained end to end for a single task, requiring substantial labeled data. We introduce LOBRE, a transformer encoder for irregular Nasdaq Level-3 message streams that represents each message as one token, and Aggregate Activity Forecasting (AAF), a label-free pretraining objective. AAF trains the pooled sequence representation used for frozen downstream adaptation to predict subsequent order-flow aggregates. We evaluate four short-horizon foreca",
+    "author": "Eljas Linna, Kestutis Baltakys, Juho Kanniainen",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30442v1"
+    ]
+  },
+  {
+    "title": "TinyCycle: Time-Series Forecasting in 30 Parameters with Closed-Form Fitting",
+    "link": "http://arxiv.org/abs/2612.30439v1",
+    "published": "2026-12-18T10:10:48+00:00",
+    "summary": "In long-term time-series forecasting, lightweight models can compare to those of complex models, but aggregate metrics reveal little about the information these models recover or the sources of their performance differences. Based on phase recurrence across cycles, we decompose both the true future and model predictions into Structure and Dynamics. We then use orthogonality to decompose MSE. Diagnostics across multiple models show that models recover Structure substantially better than Dynamics,",
+    "author": "Xiang Ao, Fanda Fan, Qian Chen, Yahui Wei, Boyan Yang, Chunjie Luo, Jianfeng Zhan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/Oryxo/TinyCycle",
+      "http://arxiv.org/abs/2612.30439v1"
+    ]
+  },
+  {
+    "title": "Cross Encoders for Natural Logic: Data and Models",
+    "link": "http://arxiv.org/abs/2612.30435v1",
+    "published": "2026-12-18T10:08:25+00:00",
+    "summary": "Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the denial of a sentence from a merely incompatible sentence, but there is almost no data to learn them from. We build a seven-way training corpus from existing three-way and paraphrase datasets. Each human annotation fixes a set of possible relations, and an LLM d",
+    "author": "Maximilian Petrowitsch, David Bourget, Chris Kapulkin",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30435v1"
+    ]
+  },
+  {
+    "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+    "link": "http://arxiv.org/abs/2612.30423v1",
+    "published": "2026-12-18T10:03:42+00:00",
+    "summary": "Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions at every turn. In agentic search this is costly, because each candidate can issue its own tool calls and grow a long trajectory. Much of this cost is wasted: models repeat themselves, so different trajectories often follow",
+    "author": "Philipp Schwartenbeck, Ke Tran, Srivani Kambhampati, Adrià de Gispert, Felix Hieber",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30423v1"
+    ]
+  },
+  {
     "title": "Why people aren’t always on board with longevity research",
     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
     "published": "2026-12-18T10:00:00+00:00",
@@ -57,6 +203,42 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    ]
+  },
+  {
+    "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+    "link": "http://arxiv.org/abs/2612.30417v1",
+    "published": "2026-12-18T09:57:35+00:00",
+    "summary": "Masked diffusion language models parallelize generation across positions, yet they trail autoregressive (AR) models at equal training compute and degrade when each step emits multiple tokens. Both costs stem from known properties: masked-diffusion training averages the AR loss over all decoding orders, and parallel emission errs by at least its conditional multi-information. We introduce DiffAR to separate these two roles within an AR architecture. A bidirectional encoder represents each masked ",
+    "author": "Peng Xu, Jingwei Zhang, Jiacheng Sun",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30417v1"
+    ]
+  },
+  {
+    "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+    "link": "http://arxiv.org/abs/2612.30413v1",
+    "published": "2026-12-18T09:54:51+00:00",
+    "summary": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and clinicians ask questions to uncover key case information to make a diagnosis i.e. a multi-turn conversation. Several works examine the drop in performance from exam-style benchmarks to realistic m",
+    "author": "Aniruddha Mukherjee, Adithya Ubaradka, Hrishikesh Haritas",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30413v1"
+    ]
+  },
+  {
+    "title": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
+    "link": "http://arxiv.org/abs/2612.30384v1",
+    "published": "2026-12-18T09:33:41+00:00",
+    "summary": "Metal--organic frameworks (MOFs) have demonstrated strong performance in gas adsorption, storage, and separation. However, their modular construction from diverse metal nodes, organic linkers, and framework topologies gives rise to a vast combinatorial design space, making efficient inverse design challenging. Existing MOF generative models can propose candidate structures, yet they often rely heavily on training distributions, underuse explicit scientific knowledge, and follow one-shot generate",
+    "author": "Hao Wang, Kehua Feng, Jiyu Cui, Qiang Zhang, Keyan Ding, Huajun Chen",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.30384v1"
     ]
   },
   {
@@ -129,187 +311,6 @@
     "category": "official",
     "references": [
       "https://openai.com/index/faster-inference-with-etched"
-    ]
-  },
-  {
-    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-    "link": "http://arxiv.org/abs/2612.29444v1",
-    "published": "2026-12-17T18:59:57+00:00",
-    "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outp",
-    "author": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29444v1"
-    ]
-  },
-  {
-    "title": "Joint Discrete Diffusion",
-    "link": "http://arxiv.org/abs/2612.29437v1",
-    "published": "2026-12-17T18:59:35+00:00",
-    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalizatio",
-    "author": "Andreas Bjerregaard, Ole Winther",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29437v1"
-    ]
-  },
-  {
-    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-    "link": "http://arxiv.org/abs/2612.29424v1",
-    "published": "2026-12-17T18:58:00+00:00",
-    "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic c",
-    "author": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, Yong Yan, Kaicheng Yang, Kaituo Feng, Mingju Gao, Zheng Jiang, Yizhe Chi, Youjie Zheng, Zhikai Wang, Jinxi Li, Cheng Qian, Shulin Tian, Bingxiang He, Xiangyang Wang, Lang Feng, Siqi Zhong, Qiran Liu, Calvin Xiao, Kaisen Yang, Huan-ang Gao",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29424v1"
-    ]
-  },
-  {
-    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-    "link": "http://arxiv.org/abs/2612.29421v1",
-    "published": "2026-12-17T18:57:40+00:00",
-    "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns",
-    "author": "Tommaso Galliena, Austin T. Wang, Angel X. Chang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29421v1"
-    ]
-  },
-  {
-    "title": "Executable annotations of SAE features",
-    "link": "http://arxiv.org/abs/2612.29416v1",
-    "published": "2026-12-17T18:56:59+00:00",
-    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate eve",
-    "author": "Aditya N. Singh",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/ansingh1214/feature-dissection",
-      "http://arxiv.org/abs/2612.29416v1"
-    ]
-  },
-  {
-    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-    "link": "http://arxiv.org/abs/2612.29411v1",
-    "published": "2026-12-17T18:56:28+00:00",
-    "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key ",
-    "author": "Tian Gao, Zhengxu Yan, Anubha Mahajan, Rohan Tan Bhowmik, Joey Hejna, Dorsa Sadigh, Chelsea Finn",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29411v1"
-    ]
-  },
-  {
-    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-    "link": "http://arxiv.org/abs/2612.29410v1",
-    "published": "2026-12-17T18:55:38+00:00",
-    "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use of lexical models based on semantic distance or word overlap has declined in favo",
-    "author": "Arnav Mantro, Leslie Barrett",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29410v1"
-    ]
-  },
-  {
-    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
-    "link": "http://arxiv.org/abs/2612.29405v1",
-    "published": "2026-12-17T18:54:10+00:00",
-    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits strictly more front-door adjustment sets. We study its algorithmic aspects and reduce it to d-separation statements. This yields linear-time algori",
-    "author": "Benito van der Zander, Esfandiar Mohammadi, Maciej Liśkiewicz",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29405v1"
-    ]
-  },
-  {
-    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-    "link": "http://arxiv.org/abs/2612.29403v1",
-    "published": "2026-12-17T18:53:52+00:00",
-    "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On ou",
-    "author": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhithya Ravichandran",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29403v1"
-    ]
-  },
-  {
-    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-    "link": "http://arxiv.org/abs/2612.29399v1",
-    "published": "2026-12-17T18:52:22+00:00",
-    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a ",
-    "author": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29399v1"
-    ]
-  },
-  {
-    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-    "link": "http://arxiv.org/abs/2612.29398v1",
-    "published": "2026-12-17T18:52:19+00:00",
-    "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model",
-    "author": "Matthew Gombolay",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29398v1"
-    ]
-  },
-  {
-    "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-    "link": "http://arxiv.org/abs/2612.29395v1",
-    "published": "2026-12-17T18:51:12+00:00",
-    "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. We model the system, its user, and its environment as a structural causal model and define loyalty an",
-    "author": "Sebastian Benthall",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29395v1"
-    ]
-  },
-  {
-    "title": "Benchmarking Embodied Fluid Intelligence",
-    "link": "http://arxiv.org/abs/2612.29393v1",
-    "published": "2026-12-17T18:51:00+00:00",
-    "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of th",
-    "author": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29393v1"
-    ]
-  },
-  {
-    "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
-    "link": "http://arxiv.org/abs/2612.29391v1",
-    "published": "2026-12-17T18:50:48+00:00",
-    "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodyn",
-    "author": "Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli, Thomas Bikias",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29391v1"
-    ]
-  },
-  {
-    "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
-    "link": "http://arxiv.org/abs/2612.29385v1",
-    "published": "2026-12-17T18:50:02+00:00",
-    "summary": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the representation change of an unseen input. We show that its movement is determined by cumulative normal-samp",
-    "author": "Puyu Wang, Marcio Monteiro, Dennis Wagner, Junyu Zhou, Boris Ndjia Njike, Sophie Fellenz, Marius Kloft",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.29385v1"
     ]
   },
   {
