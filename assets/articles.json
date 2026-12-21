@@ -1,5 +1,199 @@
 [
   {
+    "title": "The six worst technologies of 2026",
+    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "published": "2026-12-21T10:00:00+00:00",
+    "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+    "author": "Antonio Regalado",
+    "source": "MIT Tech Review",
+    "category": "media",
+    "references": [
+      "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+    ]
+  },
+  {
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "link": "http://arxiv.org/abs/2612.31345v1",
+    "published": "2026-12-18T18:53:37+00:00",
+    "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We furth",
+    "author": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31345v1"
+    ]
+  },
+  {
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "link": "http://arxiv.org/abs/2612.31328v1",
+    "published": "2026-12-18T18:47:47+00:00",
+    "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environme",
+    "author": "Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31328v1"
+    ]
+  },
+  {
+    "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+    "link": "http://arxiv.org/abs/2612.31313v1",
+    "published": "2026-12-18T18:40:03+00:00",
+    "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this task as constrained multiobjective dispatch engine evolution and propose DispatchEvolve. In each round, Trace-Grounded Local Policy Evolution di",
+    "author": "Zirui Yuan, Tongfei Lyu, Kai Wan, Xu Liu, Zhui Sun, Zihao Lu, Li Ma, Hao Liu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://dispatchevolve.github.io/",
+      "http://arxiv.org/abs/2612.31313v1"
+    ]
+  },
+  {
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "link": "http://arxiv.org/abs/2612.31309v1",
+    "published": "2026-12-18T18:38:11+00:00",
+    "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are viewed as acceptable, reinterpreted, and generalized by others. In this work, we initiate the analysis ",
+    "author": "Maria-Florina Balcan, Avrim Blum",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31309v1"
+    ]
+  },
+  {
+    "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+    "link": "http://arxiv.org/abs/2612.31275v1",
+    "published": "2026-12-18T18:20:50+00:00",
+    "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In multi-candidate speculative decoding, the draft model independently samples a group of candidates for the next token, and accepting any one of them lets decoding continue along its draft branch. We aim to maximize the probab",
+    "author": "Zhi-Kai Chen, Mo-Han Ding, Wen-Hao Guo, De-Chuan Zhan, Han-Jia Ye",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/Czzzk/QuotaAccept",
+      "http://arxiv.org/abs/2612.31275v1"
+    ]
+  },
+  {
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "link": "http://arxiv.org/abs/2612.31265v1",
+    "published": "2026-12-18T18:16:31+00:00",
+    "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight coding agents, two frontier and two open-weight models, five benchmarks, and two harnesses. We find that increased parallel activity",
+    "author": "Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao, Yang Li, Jiayu Wang, Shafiq Joty, Semih Yavuz",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31265v1"
+    ]
+  },
+  {
+    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "link": "http://arxiv.org/abs/2612.31262v1",
+    "published": "2026-12-18T18:15:53+00:00",
+    "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-",
+    "author": "Shangxu Ren, Qiguang Chen, Yao Lai, Jinhao Liu, Liangbo Lei, Ethan Qin, Carl Che, Fanqing Meng, Mengkang Hu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31262v1"
+    ]
+  },
+  {
+    "title": "Discovery of Adversarial Endgame Chess Positions",
+    "link": "http://arxiv.org/abs/2612.31237v1",
+    "published": "2026-12-18T17:59:10+00:00",
+    "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and errors are sparse, we study query-efficient discovery and analysis of such errors using endgame tablebases as a mathematical ground truth. Our core contribution is a data-driven characterization of the error landscape: adversarial positions are not uniformly distributed but instead form dense local clu",
+    "author": "Jonathan Rosenthal, Ananth Shreekumar, Ruoyu Song, Raymond Muller, Zengxiang Lei, Z. Berkay Celik",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31237v1"
+    ]
+  },
+  {
+    "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+    "link": "http://arxiv.org/abs/2612.31206v1",
+    "published": "2026-12-18T17:39:25+00:00",
+    "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affected not only by their own decisions but also by the data-sharing behaviors of others. As LLMs increasingly make privacy decisions, it is crucial to understand ",
+    "author": "Wesley H. Kwan, Fabiha Neaz, Dev Mayank Thakkar, Rakibul Hasan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31206v1"
+    ]
+  },
+  {
+    "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+    "link": "http://arxiv.org/abs/2612.31191v1",
+    "published": "2026-12-18T17:23:03+00:00",
+    "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientific tasks from research papers, code, and data. Paper2ALE adopts a multi-step, multi-shot approach to reproduce experiments, using execution logs to diagnose failures and verified intermediate results to repair and retry ",
+    "author": "Ruihua Luo, Yuan Guo, Jiaxuan Li, Yilong Chen, Jiani Wu, Jie Xu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31191v1"
+    ]
+  },
+  {
+    "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+    "link": "http://arxiv.org/abs/2612.31172v1",
+    "published": "2026-12-18T17:13:42+00:00",
+    "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evidence cannot justify a verdict. We introduce a certificate for threshold rules over a matched roster and an evidence planner with a fixed observation budget. Two local revision fences bound the observation window at each source. A dynamic program computes the strongest bounds the",
+    "author": "K. Bhargavi, Muralidhar Kurni",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31172v1"
+    ]
+  },
+  {
+    "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+    "link": "http://arxiv.org/abs/2612.31169v1",
+    "published": "2026-12-18T17:12:45+00:00",
+    "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file",
+    "author": "Jeffrey Kent, Robert Ronan, Gerasimos Lampouras",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31169v1"
+    ]
+  },
+  {
+    "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+    "link": "http://arxiv.org/abs/2612.31168v1",
+    "published": "2026-12-18T17:11:48+00:00",
+    "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out negotiations closely and serves as our laboratory: in it we bound traders' unobserved reservation prices, put frontier large language models (LLMs) in the place of human traders, and train a small nego",
+    "author": "Matt Backus, Dirk Bergemann, Soheil Ghili, Jianliang He, Xinyang Hu, Ralvi Isufaj, Nitzan Mekel-Bobrov, Alex Nus, Bruce Wen, Zhuoran Yang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31168v1"
+    ]
+  },
+  {
+    "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+    "link": "http://arxiv.org/abs/2612.31152v1",
+    "published": "2026-12-18T17:01:01+00:00",
+    "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipe",
+    "author": "Stefano Simonazzi, Kamyar Zeinalipour, Matteo Gabburo, Daniela Baiamonte, Elena Fano, Andrea Zugarini",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31152v1"
+    ]
+  },
+  {
+    "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+    "link": "http://arxiv.org/abs/2612.31144v1",
+    "published": "2026-12-18T16:52:20+00:00",
+    "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying white-box mechanisms across multi-provider agentic systems remains a challenge, as component providers",
+    "author": "Mark Chen, Andrés Fábrega, James Austgen, Samuel Breckenridge, Amy Zhao, Dani Vilardell, Sarah Allen, Giulia Fanti, Ari Juels",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.31144v1"
+    ]
+  },
+  {
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "published": "2026-12-18T16:00:00+00:00",
@@ -36,152 +230,6 @@
     ]
   },
   {
-    "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
-    "link": "http://arxiv.org/abs/2612.30536v1",
-    "published": "2026-12-18T11:22:06+00:00",
-    "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1) classical poetry annotations and (2) LLM-generated texts incorporating allusions in novel contexts. By combining knowledge assessments, multiple-choice tasks, and open-ended recognition, we analyze whether failures stem from know",
-    "author": "Melika Nobakhtian, Yadollah Yaghoobzadeh, Mohammad Taher Pilehvar",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/MelikaNobakhtian/Allusion",
-      "http://arxiv.org/abs/2612.30536v1"
-    ]
-  },
-  {
-    "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
-    "link": "http://arxiv.org/abs/2612.30512v1",
-    "published": "2026-12-18T11:03:10+00:00",
-    "summary": "A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. The audit must assess multiple visual dimensions quickly and cheaply, yet both natural designs fall short: one call per rule multiplies inference cost, and one joint call over-reports, flagging every suspected violation and rejecting benign images. Supervision adds a second obstacle: annotators label",
-    "author": "Chenxiao Liu, Jianhu Zhang, Tengteng Kong, Jie Tang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30512v1"
-    ]
-  },
-  {
-    "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
-    "link": "http://arxiv.org/abs/2612.30496v1",
-    "published": "2026-12-18T10:50:52+00:00",
-    "summary": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these questions, and audits of consumer assistants show that a problem exists without saying which model to use. We describe the method behind the NewsLabs Leaderboard, which measures models on the work itself. The test instances are requests that editors made in the Ne",
-    "author": "Bruno Nad, Paulo Sankovic, Ivan Muzic",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30496v1"
-    ]
-  },
-  {
-    "title": "Testing the Platonic Representation Hypothesis with Life-Event Models",
-    "link": "http://arxiv.org/abs/2612.30490v1",
-    "published": "2026-12-18T10:49:02+00:00",
-    "summary": "Do models trained on life histories and language learn similar relationships between events? We test the Platonic Representation Hypothesis by comparing (a) models trained on life-event histories, from nationwide Danish registries and from US hospital records, with (b) independently trained language models given descriptions of the same events. Across life models of increasing size, we measure local alignment, whether the two representation spaces agree on which events are neighbours, and global",
-    "author": "Louis Boucherie, Sune Lehmann",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30490v1"
-    ]
-  },
-  {
-    "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
-    "link": "http://arxiv.org/abs/2612.30481v1",
-    "published": "2026-12-18T10:40:28+00:00",
-    "summary": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent",
-    "author": "Zhehao Yin, Yifei Li, Wencheng Wu, Yishuo Zhang, Jie Yan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30481v1"
-    ]
-  },
-  {
-    "title": "GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting",
-    "link": "http://arxiv.org/abs/2612.30480v1",
-    "published": "2026-12-18T10:40:14+00:00",
-    "summary": "3D scene inpainting aims to integrate completed backgrounds with the surrounding geometry and appearance. Yet underconstrained Gaussians can produce floating artifacts, while localized dark patches disrupt appearance continuity. Direct color smoothing also risks suppressing texture contrast. We propose GraftGS, based on the insight that Gaussians on the same local surface share their shape but not their color. Shape Inheritance transfers shape priors from compatible retained Gaussians for constr",
-    "author": "Ming Yang, Yaoxing Wang, Shuohui Shi, Jiaxu Tian, Chaowei Wang, Jingjun Sun, Shan Gao",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30480v1"
-    ]
-  },
-  {
-    "title": "Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval",
-    "link": "http://arxiv.org/abs/2612.30455v1",
-    "published": "2026-12-18T10:24:02+00:00",
-    "summary": "Generative retrieval replaces item IDs with Semantic IDs(SIDs) decoded autoregressively by a sequence model. Playing the role of tokenizer, the codebook largely determines the quality of generative retrieval. Existing codebook metrics, however, only characterize the global uniformity of code usage and do not reveal whether an individual SID correctly represents its item or separates it from others. To address this problem, we propose two metrics and a matching training objective. Firstly we buil",
-    "author": "Xiang Tan, Dongliang Liao, Junwu Du, Haijun Wu, Run He, Shuquan Man, Ziqian Zeng, Huiping Zhuang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30455v1"
-    ]
-  },
-  {
-    "title": "RIGI-1: Hill-Climbing Medicine",
-    "link": "http://arxiv.org/abs/2612.30445v1",
-    "published": "2026-12-18T10:14:57+00:00",
-    "summary": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluate, including one several times its size. On MEDEC, NOHARM, AgentClinic and SCT-Public, it scores hig",
-    "author": "Saikiran Akkapaka, Elias Baumann, Bogdan Danciu, Imant Daunhawer, Joost van Doorn, Alice Driessen, Nils Eckstein, Jonas Erb, Tomas Feith, Max Feucht, Zsombor Fülöp, Ioannis Gatopoulos, Polytimianna Gkotsi, Vansh Gupta, Nicolas Känzig, Pei Li, Emil Malmsten, Eric Marcus, Josef Nagelschmidt, Louis Niederlöhner, Leon Peric, Moritz Platscher, John Rahmon, Daan Schouten, Gijs Smit, Marie Stettler, Martynas Subonis, Fei Tang, Kiril Vasilev, Steffen Wolf",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30445v1"
-    ]
-  },
-  {
-    "title": "LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes",
-    "link": "http://arxiv.org/abs/2612.30442v1",
-    "published": "2026-12-18T10:11:29+00:00",
-    "summary": "Limit order book (LOB) forecasting models are often trained end to end for a single task, requiring substantial labeled data. We introduce LOBRE, a transformer encoder for irregular Nasdaq Level-3 message streams that represents each message as one token, and Aggregate Activity Forecasting (AAF), a label-free pretraining objective. AAF trains the pooled sequence representation used for frozen downstream adaptation to predict subsequent order-flow aggregates. We evaluate four short-horizon foreca",
-    "author": "Eljas Linna, Kestutis Baltakys, Juho Kanniainen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30442v1"
-    ]
-  },
-  {
-    "title": "TinyCycle: Time-Series Forecasting in 30 Parameters with Closed-Form Fitting",
-    "link": "http://arxiv.org/abs/2612.30439v1",
-    "published": "2026-12-18T10:10:48+00:00",
-    "summary": "In long-term time-series forecasting, lightweight models can compare to those of complex models, but aggregate metrics reveal little about the information these models recover or the sources of their performance differences. Based on phase recurrence across cycles, we decompose both the true future and model predictions into Structure and Dynamics. We then use orthogonality to decompose MSE. Diagnostics across multiple models show that models recover Structure substantially better than Dynamics,",
-    "author": "Xiang Ao, Fanda Fan, Qian Chen, Yahui Wei, Boyan Yang, Chunjie Luo, Jianfeng Zhan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/Oryxo/TinyCycle",
-      "http://arxiv.org/abs/2612.30439v1"
-    ]
-  },
-  {
-    "title": "Cross Encoders for Natural Logic: Data and Models",
-    "link": "http://arxiv.org/abs/2612.30435v1",
-    "published": "2026-12-18T10:08:25+00:00",
-    "summary": "Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the denial of a sentence from a merely incompatible sentence, but there is almost no data to learn them from. We build a seven-way training corpus from existing three-way and paraphrase datasets. Each human annotation fixes a set of possible relations, and an LLM d",
-    "author": "Maximilian Petrowitsch, David Bourget, Chris Kapulkin",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30435v1"
-    ]
-  },
-  {
-    "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
-    "link": "http://arxiv.org/abs/2612.30423v1",
-    "published": "2026-12-18T10:03:42+00:00",
-    "summary": "Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions at every turn. In agentic search this is costly, because each candidate can issue its own tool calls and grow a long trajectory. Much of this cost is wasted: models repeat themselves, so different trajectories often follow",
-    "author": "Philipp Schwartenbeck, Ke Tran, Srivani Kambhampati, Adrià de Gispert, Felix Hieber",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30423v1"
-    ]
-  },
-  {
     "title": "Why people aren’t always on board with longevity research",
     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
     "published": "2026-12-18T10:00:00+00:00",
@@ -203,42 +251,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-    ]
-  },
-  {
-    "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
-    "link": "http://arxiv.org/abs/2612.30417v1",
-    "published": "2026-12-18T09:57:35+00:00",
-    "summary": "Masked diffusion language models parallelize generation across positions, yet they trail autoregressive (AR) models at equal training compute and degrade when each step emits multiple tokens. Both costs stem from known properties: masked-diffusion training averages the AR loss over all decoding orders, and parallel emission errs by at least its conditional multi-information. We introduce DiffAR to separate these two roles within an AR architecture. A bidirectional encoder represents each masked ",
-    "author": "Peng Xu, Jingwei Zhang, Jiacheng Sun",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30417v1"
-    ]
-  },
-  {
-    "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
-    "link": "http://arxiv.org/abs/2612.30413v1",
-    "published": "2026-12-18T09:54:51+00:00",
-    "summary": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and clinicians ask questions to uncover key case information to make a diagnosis i.e. a multi-turn conversation. Several works examine the drop in performance from exam-style benchmarks to realistic m",
-    "author": "Aniruddha Mukherjee, Adithya Ubaradka, Hrishikesh Haritas",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30413v1"
-    ]
-  },
-  {
-    "title": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
-    "link": "http://arxiv.org/abs/2612.30384v1",
-    "published": "2026-12-18T09:33:41+00:00",
-    "summary": "Metal--organic frameworks (MOFs) have demonstrated strong performance in gas adsorption, storage, and separation. However, their modular construction from diverse metal nodes, organic linkers, and framework topologies gives rise to a vast combinatorial design space, making efficient inverse design challenging. Existing MOF generative models can propose candidate structures, yet they often rely heavily on training distributions, underuse explicit scientific knowledge, and follow one-shot generate",
-    "author": "Hao Wang, Kehua Feng, Jiyu Cui, Qiang Zhang, Keyan Ding, Huajun Chen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.30384v1"
     ]
   },
   {
@@ -456,18 +468,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-    ]
-  },
-  {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "published": "2026-12-16T13:30:00+00:00",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
-    "author": "MIT Technology Review Insights",
-    "source": "MIT Tech Review",
-    "category": "media",
-    "references": [
-      "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
     ]
   },
   {
