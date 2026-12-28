@@ -13,6 +13,10 @@
     <meta property="og:video:width" content="1080">
     <meta property="og:video:height" content="2400">
     <meta property="og:video:type" content="video/mp4">
+    <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/3a/90/363a90ad-ef4e-d887-afef-a11a1eae8ac3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="FOMO AI app icon">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ar_SA">
     <meta property="og:locale:alternate" content="fr_FR">
@@ -20,21 +24,21 @@
     <meta name="twitter:title" content="FOMO AI - Learn AI Through Interactive Gameplay">
     <meta name="twitter:description" content="Free educational game that teaches AI through play. 32 modules, 29 AI labs, 9 game mechanics. Available in English, French and Arabic.">
     <meta name="twitter:video" content="uploads/3.mp4">
+    <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/3a/90/363a90ad-ef4e-d887-afef-a11a1eae8ac3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <link rel="canonical" href="https://fomo.ai.makeit.solutions/">
+    <link rel="alternate" hreflang="en" href="https://fomo.ai.makeit.solutions/">
+    <link rel="alternate" hreflang="x-default" href="https://fomo.ai.makeit.solutions/">
     <meta name="robots" content="index, follow">
-    
-    <!-- Preload Critical Resources -->
     <link rel="stylesheet" href="assets/style.css">
-	<link rel="preload" href="uploads/2.png" as="image">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" as="style">
-    
-    <!-- Security: Content Security Policy -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://plausible.io;">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    
+    <meta name="theme-color" content="#0F1629">
+    <link rel="icon" href="uploads/1.png">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net data:; img-src 'self' data: https://fomo.ai.makeit.solutions; media-src 'self' https://fomo.ai.makeit.solutions; connect-src https://cloudflareinsights.com https://api.buttondown.com; object-src 'none'; base-uri 'self'; frame-src 'none'">
+    <!-- Same families/weights as production (Syne 400/600/700 + Space Mono 400/700), served via fontsource CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/syne@latest/400.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/syne@latest/600.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/syne@latest/700.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/space-mono@latest/400.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/space-mono@latest/700.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -42,14 +46,15 @@
       "name": "FOMO AI",
       "applicationCategory": "EducationApplication",
       "operatingSystem": "iOS, Android",
+      "url": "https://fomo.ai.makeit.solutions/",
+      "installUrl": ["https://play.google.com/store/apps/details?id=com.fomoai.app", "https://apps.apple.com/us/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb"]
+      "softwareVersion": "1.0.1",
+      "inLanguage": ["en", "fr", "ar"],
+      "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@type": "Person", "name": "Nizar El Danaf" },
       "description": "Free educational gamified mobile application that teaches AI through interactive gameplay.",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "1200",
-        "bestRating": "5"
-      }
+      "sameAs": ["https://apps.apple.com/app/fomo-ai/id6786041063", "https://play.google.com/store/apps/details?id=com.fomoai.app", "https://instagram.com/fomoaicoreteam", "https://x.com/FomoAICoreTeam", "https://discord.gg/MSUcJVB8mV"]
     }
     </script>
     <script type="application/ld+json">
@@ -78,7 +83,7 @@
           "name": "Do I need technical knowledge to play?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. FOMO AI features 4 difficulty tracks (Kids, Explorer, Champion & Adaptive) so anyone can learn at their level. The game meets you where you are and builds understanding through play."
+            "text": "No. FOMO AI features 4 difficulty tracks (Next Gen, Explorer, Champion & Adaptive) so anyone can learn at their level. The game meets you where you are and builds understanding through play."
           }
         },
         {
@@ -108,21 +113,22 @@
                 <img src="uploads/1.png" alt="FOMO AI" width="36" height="36">
                 FOMO AI
             </a>
+            <!-- WP-04: language switcher ships with /fr/ and /ar/ (Q18: EN first) -->
             <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="#stats">Insights</a></li>
-                <li><a href="#how-it-works">Guide</a></li>
-                <li><a href="#modules">Features</a></li>
-                <li><a href="#Testimonials">Feedback & FAQ</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-                <li><a href="#download" class="nav-cta">Download</a></li>
+                <li><a href="#stats" data-spy="stats">Insights</a></li>
+                <li><a href="#how-it-works" data-spy="how-it-works">Guide</a></li>
+                <li><a href="#modules" data-spy="modules">Features</a></li>
+                <li><a href="#Testimonials" data-spy="Testimonials">Feedback & FAQ</a></li>
+                <li><a href="#contact" data-spy="contact">Contact Us</a></li>
+                <li><a href="#download" class="nav-cta" data-cta="nav">Download</a></li>
             </ul>
         </div>
     </nav>
 
-    <main>
+    <main id="main">
         <!-- HERO -->
         <section class="hero">
             <div class="container">
@@ -130,15 +136,15 @@
                     <div>
                         <h1>Learn AI Through Play</h1>
                         <div class="hero-sub">
-						    <span>Play Rounds</span>
+							<span>Play Rounds</span>
 							<span>Compete With AI</span>
 							<span>Learn How AI Thinks</span>
-						</div>	
+						</div>
                         <div class="cta-row">
-                            <a href="https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store">
+                            <a href="https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store" data-cta="hero" data-store="ios">
                                 <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="40" rx="6" fill="#000"/><rect x=".5" y=".5" width="119" height="39" rx="5.5" stroke="#A6A6A6" fill="none"/><path d="M24.77 20.3a4.95 4.95 0 012.36-4.15 5.07 5.07 0 00-3.99-2.16c-1.68-.18-3.31 1.01-4.17 1.01-.87 0-2.2-.99-3.63-.96a5.35 5.35 0 00-4.5 2.74c-1.94 3.35-.49 8.27 1.37 10.98.93 1.33 2.03 2.82 3.46 2.76 1.4-.06 1.92-.89 3.61-.89 1.68 0 2.16.89 3.62.86 1.5-.03 2.44-1.33 3.35-2.67a11.04 11.04 0 001.52-3.13 4.78 4.78 0 01-2.9-4.39zM22.04 12.21a4.87 4.87 0 001.12-3.49 4.96 4.96 0 00-3.21 1.66 4.64 4.64 0 00-1.14 3.37 4.1 4.1 0 003.23-1.54z" fill="#fff"/><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="8" x="36" y="15" font-weight="400">Download on the</text><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="14" x="36" y="29" font-weight="600">App Store</text></svg>
                             </a>
-                            <a href="https://play.google.com/store/apps/details?id=com.fomoai.app" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play">
+                            <a href="https://play.google.com/store/apps/details?id=com.fomoai.app" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play" data-cta="hero" data-store="android">
                                 <svg viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg"><rect width="135" height="40" rx="6" fill="#000"/><rect x=".5" y=".5" width="134" height="39" rx="5.5" stroke="#A6A6A6" fill="none"/><path d="M13.54 7.82l10.87 6.28 3.55-3.55L13.54 2.5a1.2 1.2 0 00-.52.15l.52 5.17zm0 24.36l-.52 5.17a1.2 1.2 0 00.52.15l14.42-8.05-3.55-3.55-10.87 6.28zm-1.42-1.2V9.02L7.3 4.2a1.19 1.19 0 00-.3.82v29.96c0 .3.1.58.3.82l4.82-4.82zm16.89-11l3.83-2.14a1.2 1.2 0 000-2.08L29 13.62l-3.85 3.85L29 21.33l.01-.01z" fill="url(#gp1)" transform="translate(4,5) scale(.75)"/><defs><linearGradient id="gp1" x1="7" y1="2.5" x2="25" y2="35" gradientUnits="userSpaceOnUse"><stop stop-color="#00A0FF"/><stop offset=".25" stop-color="#00A1FF"/><stop offset=".5" stop-color="#00E3FF"/><stop offset=".75" stop-color="#03DAC5"/><stop offset="1" stop-color="#0AF"/></linearGradient></defs><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="7.5" x="36" y="14" font-weight="400" letter-spacing=".5">GET IT ON</text><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" x="36" y="28" font-weight="500">Google Play</text></svg>
                             </a>
                         </div>
@@ -147,17 +153,15 @@
                             <span>IOS & Android</span>
                             <span>3 Languages</span>
                         </div>
-                        <div class="tour-container" style="margin-top: 24px; ">
-                            <button id="start-tour" class="btn btn-cyan" style="margin-right: 12px;">Get Started Tour</button>
-<!--                           <span id="tour-info" style="font-size: 0.8rem; color: var(--text2);">
-                                Learn By Playing & Discover AI Concepts
-                            </span>  -->
+                        <div class="tour-container" style="margin-top: 24px;">
+                            <a href="#quiz" class="btn btn-cyan" id="play-quiz">AI IQ Test</a>
+                            <a href="#demo" data-mech="hallucination" class="btn btn-cyan" id="play-demo">Try It Out</a>
                         </div>
                     </div>
                     <div class="phone-wrap">
                         <div class="phone">
                             <div class="phone-inner">
-								<video src="uploads/3.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover;" alt="FOMO AI Gameplay" loading="eager">
+								<video id="heroVideo" src="uploads/3.mp4" poster="uploads/2.png" autoplay loop muted playsinline preload="metadata" aria-label="FOMO AI Gameplay Preview" style="width: 100%; height: 100%; object-fit: cover;"></video>
                             </div>
                         </div>
                     </div>
@@ -172,7 +176,7 @@
                     <div class="stat"><div class="stat-num" data-target="32">0</div><div class="stat-lbl">Modules</div></div>
                     <div class="stat"><div class="stat-num" data-target="29">0</div><div class="stat-lbl">AI Labs</div></div>
                     <div class="stat"><div class="stat-num" data-target="33">0</div><div class="stat-lbl">Achievements</div></div>
-                    <div class="stat"><div class="stat-num" data-target="5">0</div><div class="stat-lbl">Learning Paths</div></div>
+                <!-- <div class="stat"><div class="stat-num" data-target="5">0</div><div class="stat-lbl">Learning Paths</div></div>  -->
                     <div class="stat"><div class="stat-num" data-target="3">0</div><div class="stat-lbl">Languages</div></div>
                 </div>
             </div>
@@ -188,21 +192,21 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4"/><path d="M14 10h.01"/></svg>
                         </div>
                         <h3>No Lectures</h3>
-                        <p>Insights comes AFTER play<br>You learn by exercising doing</p>
+                        <p>Insights Comes AFTER Play<br>You Learn By Doing</p>
                     </div>
                     <div class="nsgt">
                         <div class="nsgt-icon" style="background: rgba(233,30,140,0.12); color: var(--magenta);">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6"/><path d="M9 9l6 6"/></svg>
                         </div>
                         <h3>Failure Advantage</h3>
-						<p>Your best teacher is your mistakes<br>Every wrong answer guides you to AI</p>
+						<p>Your Best Teacher Is Your Mistakes<br>Every Wrong Answer Guides You To AI</p>
                     </div>
                     <div class="nsgt">
                         <div class="nsgt-icon" style="background: rgba(168,85,247,0.12); color: var(--purple);">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 3-2 5.5-3.5 8H9.5C8 14.5 6 12 6 9a7 7 0 0 1 6-7z"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
                         </div>
                         <h3>AI Labs</h3>
-                        <p>Build, Route, Tokenize, Puzzle ...<br>Learning through AI concepts hands-on</p>
+                        <p>Build, Route, Tokenize, Puzzle ...<br>Learning Through AI Concepts Hands-On</p>
                     </div>
                     <div class="nsgt">
                         <div class="nsgt-icon" style="background: rgba(168,85,247,0.12); color: var(--purple);">
@@ -216,7 +220,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                         </div>
                         <h3>Challenge Choice</h3>
-                        <p>4 Degrees of Difficulty:<br>Kids, Explorer, Champion & Adaptive</p>
+                        <p>4 Degrees Of Difficulty:<br>Next Gen, Explorer, Champion & Adaptive</p>
                     </div>
 					<div class="nsgt">
                         <div class="nsgt-icon" style="background: rgba(0,230,118,0.12); color: var(--green);">
@@ -229,72 +233,175 @@
             </div>
         </section>
 
+       <!-- US VS OTHERS -->
+        <section id="value" class="fade-in" style="background: var(--bg-alt);">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Free Fun Education Forever</h2>
+                    <p>Not A Trial, Not A Teaser. Play To Learn</p>
+                </div>
+                <div class="value-grid">
+                    <div class="nsgt value-card">
+                        <h3><img src="uploads/1.png" alt="" width="28" height="28">FOMO AI <span class="v-tag">YOUR SIDE</span></h3>
+                        <ul class="v-list">
+                            <li>32+ Modules, 29+ Hands-on Labs, Unlocked As You GO</li>
+                            <li>9 Game Mechanics, 33 Achievements</li>
+                            <li>4 Difficulty Tracks</li>
+                            <li>English, French & Arabic</li>
+                            <li>No Account, No Credit Card</li>
+                            <li>iOS & Android, Built For 5-minute Sessions</li>
+                        </ul>
+                        <div class="v-price">$0<small>Free To Play - Free To Learn</small></div>
+                    </div>
+                    <div class="nsgt value-card v-other">
+                        <h3>Paid AI Courses</h3>
+                        <ul class="v-list">
+                            <li>Passive Video Lectures & Slide Decks</li>
+                            <li>Account & Payment Before Lesson One</li>
+                            <li>Usually A Single Language</li>
+                            <li>Extras Behind Paywalls</li>
+                            <li>Desktop-First, Hour-Long Sessions</li>
+                            <li>Quizzes As An Afterthought</li>
+                        </ul>
+                        <div class="v-price">$49–$999<small>Typical Market Range Per Course</small></div>
+                    </div>
+                </div>
+                <p class="v-honest">ℹ️ <b>Free Forever Funded By White Hands (In App Purchases & Optional ADS)</b> You control ADS consent, and refusing it will never locks content.</p>
+                <div class="value-cta">
+                    <button class="btn btn-cyan" type="button" data-cta="value">Get the App</button>
+                </div>
+            </div>
+        </section>
+
         <!-- HOW IT WORKS -->
         <section id="how-it-works" class="fade-in">
             <div class="container">
-                <div class="section-head"><h2>How It Works</h2></div>
-                <div class="steps">
+                <div class="section-head">
+				<h2>How It Works</h2>
+				<p>Each Module: One Topic, 10 Rounds, Multiple Mechanics</p>
+                </div>
+				<div class="steps">
                     <div class="step">
                         <div class="step-n">1</div>
                         <h3>Play a Round</h3>
-                        <p>Complete Sentences, Spot Hallucinations, Detect Bias...<br>9 game mechanics.</p>
                     </div>
                     <div class="step">
                         <div class="step-n">2</div>
-                        <h3>See What AI Thinks</h3>
-                        <p>Compare your answer with the AI's prediction. Sometimes you match. Sometimes you don't.</p>
+                        <h3>AI Predictions</h3>
                     </div>
                     <div class="step">
                         <div class="step-n">3</div>
-                        <h3>Get the Insight</h3>
-                        <p>Every round unlocks a "now I get it" moment about how AI actually works.</p>
+                        <h3>Get Insights</h3>
                     </div>
                 </div>
-                <div class="phone-wrap" style="margin-top: 48px;">
-                    <div class="phone">
-                        <div class="phone-inner">
-                                <img src="uploads/2.png" alt="FOMO AI Home Screen" loading="lazy">
-                        </div>
+			</div>
+         <!-- PLAYABLE DEMO -->
+			<div id="demo" class="container">
+				<div class="demo-grid">
+						<div class="phone-wrap">
+							<div class="phone demo-phone">
+								<div class="phone-inner">
+									<div class="sim-top">
+										<img src="uploads/1.png" alt="" width="24" height="24">
+										<span class="sim-mod" id="simModule">AI HALLUCINATIONS</span>
+										<span class="sim-xp" id="simXp">0 🪙</span>
+									</div>
+									<div id="simBody">
+										<div class="sim-idle">
+											<div class="sim-emoji">👻</div>
+											<h3>Spot Hallucinations</h3>
+											<p>One of these claims is fabricated. Catch it before it spreads.</p>
+											<div class="sim-meta"><span>3 ROUNDS</span><span>~60 SEC</span></div>
+											<a class="btn btn-cyan" href="https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb" target="_blank" rel="noopener noreferrer" data-cta="sim-fallback" data-store="ios">Get the app to play</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div>
+							<div class="demo-side">
+							<h3><u>Try Another Mechanic</u></h3>
+								<div class="demo-tabs" id="mechTabs" role="group" aria-label="Choose A Demo Mechanic">
+									<button class="chip" type="button" data-mech="hallucination" aria-pressed="true" onclick="location.href='#demo'" >👻 Spot Hallucinations</button>
+									<button class="chip" type="button" data-mech="sentence" aria-pressed="false" onclick="location.href='#demo'">✍️ Complete Sentences</button>
+									<button class="chip" type="button" data-mech="prompt" aria-pressed="false" onclick="location.href='#demo'">🎯 Choose Better Prompt</button>
+								</div>
+							</div>
+							<ul class="demo-list">
+								<li>Try 3 Rounds Per Mechanic, About A Minute</li>
+								<li>After Each Answer, The AI Reveals What It Predicted With The Insights</li>
+								<li>You Can Try 3 Of The 9 Mechanics Here, All 9 Live In The App</li>
+							</ul>
+							<div class="trust-row"><span>No Signup Nedded</span><span>Nothing Leaves Your Browser</span></div>
+							<p class="demo-note">Scripted Demo: No Model Calls, No Data Collected. The Full App Adds 29 Labs & 32 modules.</p>
+						</div>
+				</div>
+				<div class="sr-only" id="simLive" aria-live="polite"></div>
+			</div>
+        </section>
+
+        <!-- TRACK QUIZ -->
+        <section id="quiz" class="fade-in">
+            <div class="container">
+                <div class="section-head">
+                    <h2>AI IQ Test</h2>
+                    <p>Stop Guessing. Start Mastering AI Today: Discover Your Starting Track, Get Your AI IQ Score Instantly, And Challenge Your Friends to Beat Your Score!</p>
+                </div>
+                <div class="test-card quiz-card" id="quizShell" tabindex="-1" aria-label="FOMO AI track quiz">
+                    <div class="qz-intro">
+                        <p class="qz-blurb">Enable Javascript To Take The AI IQ Test Or Pick Your Track In The App: NextGen, Explorer, Champion or Adaptive.</p>
+                        <button class="btn btn-cyan" type="button" data-cta="quiz-fallback">Get the app</button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- TESTIMONIALS -->
+        <!-- TESTIMONIALS  -->
         <section id="Testimonials" class="testimonials fade-in" style="background: var(--bg-alt);">
             <div class="container">
-                <div class="section-head"><h2>What Players Are Saying</h2></div>
-                <div class="test-grid">
-                    <div class="test-card">
-                        <div class="test-stars">★★★★★</div>
-                        <p>"I've been working in tech for 5 years and this is the first time I actually understand what a transformer does. The game makes it click."</p>
-                        <div class="test-author">
-                            <div class="test-avatar" style="background: linear-gradient(135deg, var(--cyan), var(--purple));">M</div>
-                            <div><strong>Moe K.</strong><span>Mobile Developer</span></div>
-                        </div>
-                    </div>
-                    <div class="test-card">
-                        <div class="test-stars">★★★★★</div>
-                        <p>"My 12-year-old daughter played Tokenization, then explained to me how tokenization works and why asking a question in French cost more tokens. I was impressed. This is how education should work."</p>
-                        <div class="test-author">
-                            <div class="test-avatar" style="background: linear-gradient(135deg, var(--magenta), var(--gold));">S</div>
-                            <div><strong>Sara A.</strong><span>Parent & Educator</span></div>
-                        </div>
-                    </div>
-                    <div class="test-card">
-                        <div class="test-stars">★★★★★</div>
-                        <p>"The comparison between my answer and AI's prediction is genius. You think you know how AI works until you see the gap. Then it clicks."</p>
-                        <div class="test-author">
-                            <div class="test-avatar" style="background: linear-gradient(135deg, var(--gold), var(--green));">L</div>
-                            <div><strong>Luc D.</strong><span>Data Science Student</span></div>
-                        </div>
+                <div class="section-head">
+                    <h2>What Players Are Saying</h2>
+                </div>
+                <div class="rv-tools">
+                    <span class="rv-note"><b>●</b> SYNCED 13 DEC 2026 - App Store - VERIFIED REVIEWS</span>
+                    <button id="rvPause" class="show-more-btn" type="button" aria-pressed="false">⏸ Pause</button>
+                </div>
+                <div id="reviewWrap">
+                    <div class="test-grid">
+                        <a class="test-card review-card" href="https://apps.apple.com/us/app/fomo-ai/id6786041063?see-all=reviews" target="_blank" rel="noopener noreferrer" data-source="app_store">
+                            <div class="test-stars" aria-label="Rated 5 out of 5">★★★★★</div>
+                            <p>"Highly recommended for anyone curious about AI!"</p>
+                            <div class="test-author">
+                                <div class="test-avatar" style="background: linear-gradient(135deg, var(--cyan), var(--purple));">A</div>
+                                <div><strong>AI-Guruu</strong><span>Best AI Learning App</span></div>
+                                <span class="rv-src">App Store - US</span>
+                            </div>
+                        </a>
+                        <a class="test-card review-card" href="https://apps.apple.com/lb/app/fomo-ai/id6786041063?see-all=reviews" target="_blank" rel="noopener noreferrer" data-source="app_store">
+                            <div class="test-stars" aria-label="Rated 5 out of 5">★★★★★</div>
+                            <p>"Honestly I didn’t expect much at first, but this actually simplified complicated topics and changed the way I use AI. I understand prompting much better now, and finally get why AI sometimes respond with bias or completely made-up (and hallucinated) answers."</p>
+                            <div class="test-author">
+                                <div class="test-avatar" style="background: linear-gradient(135deg, var(--magenta), var(--gold));">I</div>
+                                <div><strong>Ino Tr</strong><span>AI Finally Feels Simple</span></div>
+                                <span class="rv-src">App Store - LB</span>
+                            </div>
+                        </a>
+                        <a class="test-card review-card" href="https://apps.apple.com/lb/app/fomo-ai/id6786041063?see-all=reviews" target="_blank" rel="noopener noreferrer" data-source="app_store">
+                            <div class="test-stars" aria-label="Rated 5 out of 5">★★★★★</div>
+                            <p>"Love the app it is a fun and engaging way to learn the fundamentals of AI!!"</p>
+                            <div class="test-author">
+                                <div class="test-avatar" style="background: linear-gradient(135deg, var(--gold), var(--green));">I</div>
+                                <div><strong>Icadnf</strong><span>Very engaging!</span></div>
+                                <span class="rv-src">App Store - LB</span>
+                            </div>
+                        </a>
                     </div>
                 </div>
-            </div>
+            </div>  
         </section>
 
         <!-- FAQ -->
-        <section id="FAQ"  class="faq-section fade-in">
+        <section id="FAQ" class="faq-section fade-in" style="background: var(--bg-alt);">
             <div class="container">
                 <div class="section-head"><h2>Frequently Asked Questions</h2></div>
                 <div class="faq-list">
@@ -322,7 +429,7 @@
                             <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                         </button>
                         <div class="faq-a" id="faq-answer-3" role="region" aria-labelledby="faq-q-3">
-                            <p>No. FOMO AI features 4 difficulty tracks (Kids, Explorer, Champion & Adaptive) so anyone can learn at their level. The game meets you where you are and builds understanding through play.</p>
+                            <p>No. FOMO AI features 4 difficulty tracks (Next Gen, Explorer, Champion & Adaptive) so anyone can learn at their level. The game meets you where you are and builds understanding through play.</p>
                         </div>
                     </div>
                     <div class="faq-item">
@@ -345,6 +452,22 @@
                     </div>
                 </div>
             </div>
+        </section>
+
+ <!-- ASK AI About US --> 
+        <section id="AiFeedback" class="fade-in"> 
+            <div class="container">
+                     <div class="section-head"><h2>Ask Your AI About Us</h2>
+                        <p>One Tap Opens Your AI Assistant With The Question Pre-Filled. Their Answer, Their Sources Is Our Facts.</p>
+                     </div>
+                     <div class="ask-grid">
+                            <a class="ask-btn" style="--ac:var(--green)" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-ai="chatgpt"><i>G</i>ChatGPT<em>↗</em></a>
+                            <a class="ask-btn" style="--ac:var(--cyan)" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer" data-ai="perplexity"><i>P</i>Perplexity<em>↗</em></a>
+                     </div>
+                        <button class="btn btn-ghost ask-copy" type="button" data-copy="facts">📋 Copy Prompt - Paste It To Your ❤️ AI</button>
+                        <p class="v-honest">ℹ️ <b>Any AI Assistant Can Be Prompt About Us: Claude, Grok, Amazon Ergo, Deepseek, QWEN, Gemini, GLM, Kimi ects...</b></p>
+                    </div>
+            </div>  
         </section>
 
         <!-- MODULES (compact chips) -->
@@ -410,22 +533,18 @@
                 </div>
                 <div class="lab-grid">
                     <div class="lab-card">
-<!--                        <div class="lab-count">7</div> -->
                         <h4>Stability & Control</h4>
                         <ul><li>Temperature Control</li><li>Top-P Sampling</li><li>Frequency Penalty</li></ul>
                     </div>
                     <div class="lab-card">
-<!--                        <div class="lab-count">7</div> -->
                         <h4>Efficiency & Memory</h4>
                         <ul><li>KV Cache</li><li>Quantization</li><li>Pruning</li></ul>
                     </div>
                     <div class="lab-card">
-<!--                        <div class="lab-count">7</div> -->
                         <h4>Routing & Speed</h4>
                         <ul><li>Speculative Decoding</li><li>Model Routing</li><li>Batch Processing</li></ul>
                     </div>
                     <div class="lab-card">
-<!--                        <div class="lab-count">8</div> -->
                         <h4>Original Labs</h4>
                         <ul><li>Prompt Engineering</li><li>RAG Builder</li><li>Bias Detection</li></ul>
                     </div>
@@ -437,11 +556,15 @@
         <section id="mechanics" class="fade-in">
             <div class="container">
                 <div class="section-head"><h2>Nine Game Mechanics</h2></div>
-                <div class="carousel-wrap" id="mechCarousel">
+                <div class="rv-tools">
+                    <span class="rv-note">Three of these are playable in the <a href="#demo" data-mech="hallucination" style="color:var(--cyan)">Browser Demo</a> Above.</span>
+                    <button id="mechPause" class="show-more-btn" type="button" aria-pressed="false">⏸ Pause</button>
+                </div>
+                <div class="carousel-wrap" id="mechCarousel" tabindex="0" aria-label="Game mechanics carousel. Hover or focus to pause; scroll horizontally to browse.">
                     <div class="carousel-track">
-                        <div class="mech-card"><h4>Complete the Sentence</h4><p>Fill in the blanks and see how AI would complete it.</p></div>
-                        <div class="mech-card"><h4>Spot the Hallucination</h4><p>Identify when AI makes up false information.</p></div>
-                        <div class="mech-card"><h4>Choose the Better Prompt</h4><p>Learn prompt engineering by comparing results.</p></div>
+                        <div class="mech-card"><h4>Complete Sentences</h4><p>Fill in the blanks and see how AI would complete it.</p><a class="mech-try" href="#demo" data-mech="sentence">▶ Try it in the demo</a></div>
+                        <div class="mech-card"><h4>Spot Hallucinations</h4><p>Identify when AI makes up false information.</p><a class="mech-try" href="#demo" data-mech="hallucination">▶ Try it in the demo</a></div>
+                        <div class="mech-card"><h4>Choose Better Prompt</h4><p>Learn prompt engineering by comparing results.</p><a class="mech-try" href="#demo" data-mech="prompt">▶ Try it in the demo</a></div>
                         <div class="mech-card"><h4>Train the AI</h4><p>Adjust parameters and see how behavior changes.</p></div>
                         <div class="mech-card"><h4>Bias Detector</h4><p>Recognize unfair patterns in AI outputs.</p></div>
                         <div class="mech-card"><h4>Confidence Meter</h4><p>Understand AI uncertainty and confidence levels.</p></div>
@@ -453,7 +576,7 @@
             </div>
         </section>
 
-        <!-- LEARNING PATHS -->
+        <!-- LEARNING PATHS
         <section id="paths" class="fade-in">
             <div class="container">
                 <div class="section-head"><h2>Five Learning Paths</h2></div>
@@ -466,9 +589,9 @@
                 </div>
             </div>
         </section>
-
+ -->
         <!-- DOWNLOAD -->
-        <section id="download" class="fade-in">
+        <section id="download" class="fade-in" style="background: var(--bg-alt);">
             <div class="container dl-section">
                 <div class="section-head">
                     <h2>Start Learning AI Today</h2>
@@ -479,10 +602,10 @@
                     </div>
                 </div>
                 <div class="dl-badges">
-                    <a href="https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store">
+                    <a href="https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store" data-cta="download" data-store="ios">
                         <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="40" rx="6" fill="#000"/><rect x=".5" y=".5" width="119" height="39" rx="5.5" stroke="#A6A6A6" fill="none"/><path d="M24.77 20.3a4.95 4.95 0 012.36-4.15 5.07 5.07 0 00-3.99-2.16c-1.68-.18-3.31 1.01-4.17 1.01-.87 0-2.2-.99-3.63-.96a5.35 5.35 0 00-4.5 2.74c-1.94 3.35-.49 8.27 1.37 10.98.93 1.33 2.03 2.82 3.46 2.76 1.4-.06 1.92-.89 3.61-.89 1.68 0 2.16.89 3.62.86 1.5-.03 2.44-1.33 3.35-2.67a11.04 11.04 0 001.52-3.13 4.78 4.78 0 01-2.9-4.39zM22.04 12.21a4.87 4.87 0 001.12-3.49 4.96 4.96 0 00-3.21 1.66 4.64 4.64 0 00-1.14 3.37 4.1 4.1 0 003.23-1.54z" fill="#fff"/><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="8" x="36" y="15" font-weight="400">Download on the</text><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="14" x="36" y="29" font-weight="600">App Store</text></svg>
                     </a>
-                    <a href="https://play.google.com/store/apps/details?id=com.fomoai.app" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play">
+                    <a href="https://play.google.com/store/apps/details?id=com.fomoai.app" class="dl-badge" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play" data-cta="download" data-store="android">
                         <svg viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg"><rect width="135" height="40" rx="6" fill="#000"/><rect x=".5" y=".5" width="134" height="39" rx="5.5" stroke="#A6A6A6" fill="none"/><path d="M13.54 7.82l10.87 6.28 3.55-3.55L13.54 2.5a1.2 1.2 0 00-.52.15l.52 5.17zm0 24.36l-.52 5.17a1.2 1.2 0 00.52.15l14.42-8.05-3.55-3.55-10.87 6.28zm-1.42-1.2V9.02L7.3 4.2a1.19 1.19 0 00-.3.82v29.96c0 .3.1.58.3.82l4.82-4.82zm16.89-11l3.83-2.14a1.2 1.2 0 000-2.08L29 13.62l-3.85 3.85L29 21.33l.01-.01z" fill="url(#gp2)" transform="translate(4,5) scale(.75)"/><defs><linearGradient id="gp2" x1="7" y1="2.5" x2="25" y2="35" gradientUnits="userSpaceOnUse"><stop stop-color="#00A0FF"/><stop offset=".25" stop-color="#00A1FF"/><stop offset=".5" stop-color="#00E3FF"/><stop offset=".75" stop-color="#03DAC5"/><stop offset="1" stop-color="#0AF"/></linearGradient></defs><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="7.5" x="36" y="14" font-weight="400" letter-spacing=".5">GET IT ON</text><text fill="#fff" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" x="36" y="28" font-weight="500">Google Play</text></svg>
                     </a>
                 </div>
@@ -519,8 +642,7 @@
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.166 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.166 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
                     </a>
                 </div>
-            </div>
-        </section>		
+        </section>
     </main>
 
     <footer>
@@ -536,112 +658,203 @@
             </div>
         </div>
     </footer>
-	   <!-- PRIVACY Policy -->
+
+    <!-- PRIVACY Policy (kept; newsletter disclosure added per WP-07/Q11) -->
 	<section id="privacy" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
-		<div class="container">
-			<button id="close-privacy" class="close-btn" title="Close">&times;</button>
-			<h1 id="privacy-title">Privacy Policy</h1>
-			<p class="date">Last Updated: 23rd June 2026</p>
+	<div class="container">
+	<button id="close-privacy" class="close-btn" title="Close">&times;</button>
+	<h1 id="privacy-title">Privacy Policy</h1>
+	<p class="date">Last Updated: 27th November 2026</p>
 
-			<p><strong>FOMO AI</strong> ("we," "our," or "us") operates the <strong>FOMO AI</strong> mobile application (the "App"). We value your privacy and are committed to being transparent about how data is handled.</p>
-			
-			<p>This Privacy Policy explains what information is collected, how it is used, and how you can manage your privacy choices through our integrated consent tools.</p>
+	<p><strong>FOMO AI</strong> ("we," "our," or "us") operates the <strong>FOMO AI</strong> mobile application (the "App"). We value your privacy and are committed to being transparent about how data is handled.</p>
 
-			<h2>1. Information Collected Automatically via Google AdMob</h2>
-			<p>Our App does not require user registration or accounts, and we do not collect direct personal details like your name, phone number, or email address.</p> 
-			<p>However, to fund our App through advertisements, we utilize the <strong>Google AdMob SDK</strong>. Google AdMob automatically collects and processes specific data types to serve, measure, and secure advertisements. This includes:</p>
-			<ul>
-				<li><strong>Device Identifiers:</strong> Your device's unique IP address and mobile advertising identifiers (such as Apple's IDFA on iOS or Google's Advertising ID on Android).</li>
-				<li><strong>Approximate Location:</strong> General geographic data derived from your IP address, used to serve regionally relevant ads.</li>
-				<li><strong>App Interactions:</strong> Data regarding your interactions with advertisements, such as ad clicks, views, and timestamps.</li>
-				<li><strong>Diagnostics:</strong> Technical data including crash logs, system performance metrics, and app load times.</li>
-			</ul>
+	<p>This Privacy Policy explains what information is collected, how it is used, and how you can manage your privacy choices through our integrated consent tools.</p>
 
-            <h2>2. Plausible Analytics (Website Only)</h2>
-            <p>For the <strong>landing page only</strong> (this website), we use <strong>Plausible Analytics</strong>. Plausible is a privacy‑focused, GDPR‑compliant analytics tool. It does not use cookies, does not track users across sites, and does not collect any personal data. All data is anonymized and aggregated.</p>
+	<h2>1. Information Collected Automatically via Google AdMob</h2>
+	<p>Our App does not require user registration or accounts, and we do not collect direct personal details like your name, phone number, or email address inside the App.</p>
+	<p>However, to fund our App through advertisements, we utilize the <strong>Google AdMob SDK</strong>. Google AdMob automatically collects and processes specific data types to serve, measure, and secure advertisements. This includes:</p>
+	<ul>
+	<li><strong>Device Identifiers:</strong> Your device's unique IP address and mobile advertising identifiers (such as Apple's IDFA on iOS or Google's Advertising ID on Android).</li>
+	<li><strong>Approximate Location:</strong> General geographic data derived from your IP address, used to serve regionally relevant ads.</li>
+	<li><strong>App Interactions:</strong> Data regarding your interactions with advertisements, such as ad clicks, views, and timestamps.</li>
+	<li><strong>Diagnostics:</strong> Technical data including crash logs, system performance metrics, and app load times.</li>
+	</ul>
 
-			<h2>3. How Your Information is Used</h2>
-			<p>The data collected by Google AdMob is utilized for the following core purposes:</p>
-			<ul>
-				<li><strong>Ad Delivery & Optimization:</strong> Showing you relevant advertisements.</li>
-				<li><strong>Analytics:</strong> Measuring the performance and viewability of ad campaigns.</li>
-				<li><strong>Fraud Prevention & Security:</strong> Detecting fraudulent ad clicks, blocking bot traffic, and ensuring app stability.</li>
-			</ul>
+            <h2>2. Cloudflare Web Analytics (Website Only)</h2>
+            <p>For the <strong>landing page only</strong> (this website), we use <strong>Cloudflare Web Analytics</strong>. Cloudflare is a privacy‑focused, GDPR‑compliant analytics tool. It does not use cookies, does not track users across sites, and does not collect any personal data. All data is anonymized and aggregated.</p>
 
-			<h2>4. Google UMP Consent Mechanism & User Choice</h2>
-			<p>We implement the <strong>Google User Messaging Platform (UMP) SDK</strong> to comply with global privacy regulations, including the European Union's General Data Protection Regulation (GDPR), the UK GDPR, and relevant US State Privacy Laws (such as CCPA/CPRA).</p>
-			<ul>
-				<li><strong>Explicit Choice:</strong> Depending on your geographic region, when you open the App, the Google UMP consent banner will prompt you to explicitly grant or deny permission for data collection and personalized tracking.</li>
-				<li><strong>Personalized vs. Non-Personalized Ads:</strong> 
-					<ul>
-						<li>If you grant consent, Google and its certified ad partners will serve personalized ads tailored to your interests.</li>
-						<li>If you refuse consent, Google AdMob will serve non-personalized (contextual) ads. These ads do not track your long-term behavior but still require basic device identifiers and approximate location to function and prevent fraud.</li>
-					</ul>
-				</li>
-				<li><strong>Revoking or Changing Consent:</strong> You have the right to change your mind at any time. You can easily reload the Google UMP consent form by navigating to the <strong>[Settings / Privacy Options]</strong> menu inside our App and clicking on <strong>"Manage Consent"</strong> or <strong>"Privacy Preferences."</strong></li>
-				<li><strong>Device-Level Controls:</strong> You can opt-out of personalized tracking across all apps via your operating system's settings (e.g., "Limit Ad Tracking" on iOS or "Opt out of Ads Personalization" on Android).</li>
-			</ul>
+            <h2>2b. Website Newsletter &amp; On-Page Quiz (New - 27 Nov 2026)</h2>
+            <p>If you subscribe to patch notes on this page, your email address is stored with our newsletter provider for the sole purpose of sending FOMO AI updates. Subscription uses <strong>double opt-in</strong>: you must confirm via a link sent to your inbox. Every issue carries an unsubscribe link. Your email is never sold, never shared with ad systems, and never required to play.</p>
+            <p>The browser demo and track quiz on this page run entirely on your device. Your answers and scores are never transmitted to us; share links contain only your score. No account, no cookies, no signup.</p>
 
-			<h2>5. Third-Party Links and Policies</h2>
-			<p>Google AdMob is operated by Google LLC. We strongly encourage you to review their specific data practices by visiting the <a href="https://policies.google.com/technologies/ads?hl=en-US" target="_blank" rel="noopener noreferrer">Google Advertising Privacy & Terms</a> page.</p>
+	<h2>3. How Your Information is Used</h2>
+	<p>The data collected by Google AdMob is utilized for the following core purposes:</p>
+	<ul>
+	<li><strong>Ad Delivery & Optimization:</strong> Showing you relevant advertisements.</li>
+	<li><strong>Analytics:</strong> Measuring the performance and viewability of ad campaigns.</li>
+	<li><strong>Fraud Prevention & Security:</strong> Detecting fraudulent ad clicks, blocking bot traffic, and ensuring app stability.</li>
+	</ul>
 
-			<h2>6. Children's Privacy</h2>
-			<p>Our App is not structured to attract children under the age of 13 (or 16 within the European Economic Area). We do not knowingly collect personal identifiers from children. If we discover a child's data has been gathered, we will take immediate steps to remove it from our ad partner's systems.</p>
+	<h2>4. Google UMP Consent Mechanism & User Choice</h2>
+	<p>We implement the <strong>Google User Messaging Platform (UMP) SDK</strong> to comply with global privacy regulations, including the European Union's General Data Protection Regulation (GDPR), the UK GDPR, and relevant US State Privacy Laws (such as CCPA/CPRA).</p>
+	<ul>
+	<li><strong>Explicit Choice:</strong> Depending on your geographic region, when you open the App, the Google UMP consent banner will prompt you to explicitly grant or deny permission for data collection and personalized tracking.</li>
+	<li><strong>Personalized vs. Non-Personalized Ads:</strong>
+	<ul>
+	<li>If you grant consent, Google and its certified ad partners will serve personalized ads tailored to your interests.</li>
+	<li>If you refuse consent, Google AdMob will serve non-personalized (contextual) ads. These ads do not track your long-term behavior but still require basic device identifiers and approximate location to function and prevent fraud.</li>
+	</ul>
+	</li>
+	<li><strong>Revoking or Changing Consent:</strong> You have the right to change your mind at any time. You can easily reload the Google UMP consent form by navigating to the <strong>[Settings / Privacy Options]</strong> menu inside our App and clicking on <strong>"Manage Consent"</strong> or <strong>"Privacy Preferences."</strong></li>
+	<li><strong>Device-Level Controls:</strong> You can opt-out of personalized tracking across all apps via your operating system's settings (e.g., "Limit Ad Tracking" on iOS or "Opt out of Ads Personalization" on Android).</li>
+	</ul>
 
-			<h2>7. Updates to This Policy</h2>
-			<p>We may update this Privacy Policy periodically to reflect changes in our data practices or shifts in global legal requirements. We will update the "Last Updated" date at the top of this page whenever a change is made.</p>
+	<h2>5. Third-Party Links and Policies</h2>
+	<p>Google AdMob is operated by Google LLC. We strongly encourage you to review their specific data practices by visiting the <a href="https://policies.google.com/technologies/ads?hl=en-US" target="_blank" rel="noopener noreferrer">Google Advertising Privacy & Terms</a> page.</p>
 
-			<h2>8. Contact Us</h2>
-			<p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
-			<ul>
-				<li><strong>Email:</strong> <a href="mailto:support.fomo.ai@gmail.com">support.fomo.ai@gmail.com</a></li>
-				<li><strong>Website:</strong> <a href="https://fomo.ai.makeit.solutions/" target="_blank" rel="noopener noreferrer">https://fomo.ai.makeit.solutions/</a></li>
-			</ul>
-		</div>		
+	<h2>6. Children's Privacy</h2>
+	<p>Our App is not structured to attract children under the age of 13 (or 16 within the European Economic Area). We do not knowingly collect personal identifiers from children. If we discover a child's data has been gathered, we will take immediate steps to remove it from our ad partner's systems. The on-page quiz is labeled teen+; the in-app NextGen track is designed to be played together with a parent.</p>
+
+	<h2>7. Updates to This Policy</h2>
+	<p>We may update this Privacy Policy periodically to reflect changes in our data practices or shifts in global legal requirements. We will update the "Last Updated" date at the top of this page whenever a change is made.</p>
+
+	<h2>8. Contact Us</h2>
+	<p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
+	<ul>
+	<li><strong>Email:</strong> <a href="mailto:support.fomo.ai@gmail.com">support.fomo.ai@gmail.com</a></li>
+	<li><strong>Website:</strong> <a href="https://fomo.ai.makeit.solutions/" target="_blank" rel="noopener noreferrer">https://fomo.ai.makeit.solutions/</a></li>
+	</ul>
+	</div>
 	</section>
-    <!-- Plausible Analytics -->
-    <script defer data-domain="fomo.ai.makeit.solutions" src="https://plausible.io/js/script.js"></script>
-    <!-- End Plausible Analytics -->
-    <script>
-        // ------------------------------------------------------------
-        // 1. Mobile Menu
-        // ------------------------------------------------------------
-        const ham = document.querySelector('.hamburger');
-        const navLinks = document.querySelector('.nav-links');
-        ham.addEventListener('click', () => { 
-            ham.classList.toggle('open'); 
-            navLinks.classList.toggle('open');
-            ham.setAttribute('aria-expanded', ham.classList.contains('open'));
-        });
-        document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { 
-            ham.classList.remove('open'); 
-            navLinks.classList.remove('open');
-            ham.setAttribute('aria-expanded', 'false');
-        }));
 
-        // ------------------------------------------------------------
-        // 2. FAQ Accordion
-        // ------------------------------------------------------------
-        document.querySelectorAll('.faq-q').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const answer = btn.nextElementSibling;
-                const isOpen = btn.getAttribute('aria-expanded') === 'true';
-                btn.setAttribute('aria-expanded', String(!isOpen));
-                answer.style.maxHeight = isOpen ? '0' : answer.scrollHeight + 'px';
-            });
-        });
+    <!-- SMART BANNER (WP-02 · new, mobile only) -->
+    <div id="smartBanner" hidden>
+        <img src="uploads/1.png" alt="" width="42" height="42">
+        <div class="btxt"><b>FOMO AI</b><span>Learn AI Through Play · <em>FREE</em></span></div>
+        <button id="bannerGet" class="btn btn-cyan" type="button" data-cta="banner">Get</button>
+        <button id="bannerClose" type="button" aria-label="Dismiss app banner">✕</button>
+    </div>
 
-        // ------------------------------------------------------------
-        // 3. Fade-in on Scroll
-        // ------------------------------------------------------------
-        const fadeObs = new IntersectionObserver((entries) => {
-            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-        document.querySelectorAll('.fade-in').forEach(el => fadeObs.observe(el));
+    <!-- IN-APP BROWSER ESCAPE (WP-02 · new) -->
+    <div class="fomo-modal" id="escapeModal" hidden role="dialog" aria-modal="true" aria-labelledby="escapeTitle">
+        <div class="fomo-modal-card">
+            <h3 id="escapeTitle">Open in your browser</h3>
+            <div class="esc-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <p id="escapeText">You're inside an in-app browser, which can block store redirects. Tap the <b>⋯ menu</b> and choose <b>Open in browser</b>, then tap Get again.</p>
+            <div class="esc-actions">
+                <button class="btn btn-cyan" type="button" data-copy="link">📋 Copy Link</button>
+                <a id="escapeAnyway" class="btn btn-ghost" href="https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb" target="_blank" rel="noopener noreferrer" data-cta="escape" data-force>Try Anyway</a>
+            </div>
+        </div>
+    </div>
 
-        // ------------------------------------------------------------
-        // 4. Counter Animation
-        // ------------------------------------------------------------
+    <div id="fomoToast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="data-reviews">
+{"updated":"2026-12-13","source":"itunes_rss","cards":[
+{"type":"review","author":"AI-Guruu","rating":5,"title":"Best AI Learning App","text":"Highly recommended for anyone curious about AI!","url":"https://apps.apple.com/us/app/fomo-ai/id6786041063?see-all=reviews","locale":"US","date":"Aug 2026"},
+{"type":"review","author":"Ino Tr","rating":5,"title":"AI Finally Feels Simple","text":"Honestly I didn’t expect much at first, but this actually simplified complicated topics and changed the way I use AI. I understand prompting much better now, and finally get why AI sometimes respond with bias or completely made-up (and hallucinated) answers. My prompts are definitely better now, and the answers I get are much useful. Pretty cool way to learn AI without boring lectures, but fun!","url":"https://apps.apple.com/lb/app/fomo-ai/id6786041063?see-all=reviews","locale":"LB","date":"Aug 2026"},
+{"type":"review","author":"Icadnf","rating":5,"title":"Very engaging!","text":"Love the app it is a fun and engaging way to learn the fundamentals of AI!!","url":"https://apps.apple.com/lb/app/fomo-ai/id6786041063?see-all=reviews","locale":"LB","date":"Aug 2026"},
+{"type":"invite"}
+]}
+</script>
+<script type="application/json" id="data-sim">
+{"mechanics":[
+{"id":"hallucination","name":"Spot Hallucinations","emoji":"👻","tag":"AI HALLUCINATIONS","blurb":"One of these claims is fabricated. Catch it before it spreads.","rounds":[
+{"prompt":"An AI Answered A Question About The Eiffel Tower. Which Claim Did It Hallucinate?","options":["Completed In 1889","Named After Gustave Eiffel","It Was Originally Painted Bright Purple","Its Architectural Height Is 300 Metres"],"correct":2,"ai":2,"confidence":91,"insight":"HALLUCINATIONS SOUND FLUENT AND CONFIDENT,BUT FLUENCY IS NOT ACCURACY! The Tower Was Actually Painted Reddish-Brown. Verify Specific Facts Against A Real Source."},
+{"prompt":"Which “Fact” About Octopuses Did The Model Make Up?","options":["They Have Three Hearts","Their Blood Is Blue","They Can Regrow Lost Arms","They Are Classified As Mammals"],"correct":3,"ai":3,"confidence":96,"insight":"MODELS BLEND REAL PATTERNS WITH INVENTED DETAILS! An Out-Of-Category Claim: A Mammal Octopus Is A Classic Hallucination Tell."},
+{"prompt":"A Chatbot Cites A Research Paper. Which Detail Is The Biggest Red Flag?","options":["The Journal Exists And Is Searchable","The DOI Link Leads To A Blank Or Broken Page","The Topic Matches The Question","The Paper Is A Few Years Old"],"correct":1,"ai":1,"confidence":88,"insight":"CHECK THE SOURCE BEFORE YOU TRUST THE CLAIM! Fake Citations And Links Are A Top Hallucination: Real-Sounding Authors, Plausible Titles, Dead Links."}]},
+{"id":"sentence","name":"Complete Sentences","emoji":"✍️","tag":"Complete Sentences","blurb":"You are the language model. Predict the next token like it does.","rounds":[
+{"prompt":"Predict the next word: “The Chef Sharpened Her ___”","options":["Bicycle","Knife","Cloud","Algorithm"],"correct":1,"ai":1,"confidence":97,"insight":"LLMS PICK THE MOST PROBABLE NEXT TOKEN FROM PATTERNS IN TRAINING DATA. “Knife” Wins By Probability, Not By Understanding Kitchens."},
+{"prompt":"Predict the next word: “Water Boils At 100 Degrees ___”","options":["Tuesday","Loudly","Celsius","Karma"],"correct":2,"ai":2,"confidence":99,"insight":"HIGH-CONFIDENCE PREDICTIONS COME FROM FREQUENT PATTERNS. Rare Or Weird Contexts Are Where Models Slip, And That Is When Hallucinations Sneak In."},
+{"prompt":"Predict the next word: “The Capital Of The United States Is ___”","options":["Los Angeles","New York City","Washington","Philadelphia"],"correct":2,"ai":2,"confidence":98,"insight":"THE TEMPERATURE SETTING CONTROLS RANDOMNESS: low temperature picks “Washington” every time; high temperature lets the model gamble on “Philadelphia” since it is a famous historical U.S. capital."}]},
+{"id":"prompt","name":"Choose Better Prompt","emoji":"🎯","tag":"PROMPT ENGINEERING","blurb":"Two prompts walk into a model. Only one walks out with a good answer.","rounds":[
+{"prompt":"You Want A Workout Plan. Which Prompt Gets The Better Answer?","options":["“Tell Me About Fitness”","“You Are A Certified Personal Trainer. Write a 3-day Beginner Plan: 30 Min/Day, No Equipment, Having A Minor Leg Pain.”","“Plan Me A Workout”","“Hey AI, If You Please I Want A Workout Plan. Thank You. I Love You”"],"correct":1,"ai":1,"confidence":88,"insight":"VAGUE PROMPTS GET VAGUE ANSWERS! Specify the Role, Target, Constraints And Valuable Context To Drive The AI Giving The Best Answer Fitting Your Personal Case. TAKE CARE AI IS NOT A DOCTOR/EXPERT AND WILL NEVER REPLACE THEM!"},
+{"prompt":"You Need To Summarize A Long Article. Best Prompt?","options":["“Summarize In 3 Bullets For A 12-Year-Old; Keep The Key Numbers”","“Make It Shorter”","“TLDR”","“Read This”"],"correct":0,"ai":0,"confidence":93,"insight":"Format + Audience + What To Preserve = A Prompt The Model Can Actually Satisfy Taking Into Consideration It Is Realistic Possible To Do It Without Removing Essential Information. “Shorter” Leaves Everything Undefined."},
+{"prompt":"The Model Gave A Wrong Answer. Best Next Move?","options":["Ask The Exact Same Question Again","Add The Missing Context And Ask It To Check Its Reasoning Step By Step","SWITCH TO ALL CAPS","Say “You Are Wrong” With No Details"],"correct":1,"ai":0,"confidence":84,"insight":"ITERATION BEATS REPETITION: Add Context, Request Step-By-Step Reasoning, Then Verify. Prompting Is A Conversation, Not A Slot Machine. While Asking the AI To Double Check His Answer Proves Its Effectiveness, Giving Additional Context And Step By Step Reasoning Is More Effective"}]}
+]}
+</script>
+<script type="application/json" id="data-quiz">
+{"questions":[
+{"id":"q1","q":"What Does “AI” Actually Stand For?","options":[{"text":"Automated Internet","points":0},{"text":"Artificial Intelligence","points":3},{"text":"Advanced Input","points":1},{"text":"Artificial Interaction","points":1}]},
+{"id":"q2","q":"A Model “Hallucinates” When It…","options":[{"text":"Runs Slowly","points":0},{"text":"Confidently Invents False Information","points":3},{"text":"Crashes Mid-Answer","points":0},{"text":"Repeats Your Question","points":1}]},
+{"id":"q3","q":"What Is A “Token” In A Language Model?","options":[{"text":"A Login Password","points":0},{"text":"A Crypto Coin","points":0},{"text":"A Chunk Of Text The Model Reads And Generates","points":3},{"text":"A GPU Chip","points":0}]},
+{"id":"q4","q":"Which Prompt Will Get The Most Useful Answer?","options":[{"text":"“Hey AI, If You Please I Want You To Answer Me Please. Thank You. I Love You”","points":0},{"text":"“Explain Quantum Computing”","points":1},{"text":"“Explain Quantum Computing For A Beginner Using Only Trusted Educational References”","points":3},{"text":"“QUANTUM. MAKE NO MISTAKES.”","points":0}]},
+{"id":"q5","q":"Training Data Is…","options":[{"text":"The Electricity That Powers GPUs","points":0},{"text":"A List Of Hard-Coded Rules","points":0},{"text":"The Examples A Model Learns Patterns From","points":3},{"text":"The Questions Users Ask At Chat Time","points":1}]},
+{"id":"q6","q":"What Does The “Temperature” Setting Control?","options":[{"text":"How Hot The Server Runs","points":0},{"text":"The Randomness Of The Model's Output","points":3},{"text":"Screen Brightness","points":0},{"text":"The Speed Of The Model's Responses","points":0}]},
+{"id":"q7","q":"An “Embedding” Is…","options":[{"text":"A Cookie That Tracks You","points":1},{"text":"A Compressed ZIP File","points":0},{"text":"A Video Caption","points":0},{"text":"A Numeric Fingerprint Of Meaning","points":3}]},
+{"id":"q8","q":"RAG (Retrieval-Augmented Generation) Helps A Model By…","options":[{"text":"Making It Respond Faster","points":0},{"text":"Fetching Relevant Documents Before It Answers","points":3},{"text":"Hiding Its Mistakes","points":0},{"text":"Translating Every Prompt To English","points":1}]},
+{"id":"q9","q":"An AI Gives You A Confident Factual Claim. Best Move?","options":[{"text":"Trust It! Confidence Means Accuracy","points":0},{"text":"Verify It Against A Primary Source","points":3},{"text":"Ask The Same Model If It Is Sure, Then Stop There","points":1},{"text":"Share It Immediately To Your Boss Or Teacher","points":0}]},
+{"id":"q10","q":"You Learn How AI Works Fastest By…","options":[{"text":"Watching Hour-Long Lectures","points":1},{"text":"Memorizing Jargon","points":0},{"text":"Playing, Predicting And Testing Ideas","points":3},{"text":"Avoiding Mistakes At All Costs","points":0}]}
+],
+"tracks":[
+{"id":"nextGen","min":0,"max":15,"emoji":"🟢","title":"NextGen Track: Curiosity Unlocked","blurb":"Perfect Starting Point. The NextGen Track Turns Every Concept Into A Playful Story (No Jargon, No Pressure). Under 13? Best Enjoyed Together With A Parent.","nextAction":["🧠 Adaptive Track: Adaptive Scales Difficulty With You In Real Time."]},
+{"id":"explorer","min":16,"max":23,"emoji":"🟡","title":"Explorer Track: You Know The Map","blurb":"You Have Got The Basics. Explorer Connects The Core Concepts Step By Step So Every Module Builds On The Last.","nextAction":["🧠 Adaptive Track: Adaptive Scales Difficulty With You In Real Time."]},
+{"id":"champion","min":27,"max":30,"emoji":"🔴","title":"Champion Track: Strong Instincts","blurb":"Solid AI intuition. Champion Sharpens Your Foundation And Takes You Deep Into AI Architecture And Hands-On Labs. Hard Route, But Rewarding.","nextAction":["🧠 Adaptive Track: Adaptive Scales Difficulty With You In Real Time."]}
+]}
+</script>
+<script>
+/* ============================================================
+   FOMO AI landing runtime, original 9 modules kept (tour replaced
+   by demo per Q15), plus WP-01/02/05/06/07/10 engines. AGPL-3.0.
+   ============================================================ */
+(function(){
+'use strict';
+/* ---------- 0 · utilities ---------- */
+const $=(s,c=document)=>c.querySelector(s);
+const $$=(s,c=document)=>Array.from(c.querySelectorAll(s));
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const ls={get(k,d=null){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,String(v))}catch(e){}}};
+const rmq=window.matchMedia('(prefers-reduced-motion: reduce)');
+const reduced=()=>rmq.matches;
+const UA=navigator.userAgent||navigator.vendor||window.opera||'';
+const isAndroid=/Android/i.test(UA);
+const isIOS=/iPhone|iPad|iPod/i.test(UA)&&!window.MSStream;
+const mobileUA=isAndroid||isIOS;
+const inApp=/Instagram|FBAN|FBAV|TikTok|trill|BytedanceWebview|Twitter|Line\//i.test(UA);
+const IOS_STORE='https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb';
+const ANDROID_STORE='https://play.google.com/store/apps/details?id=com.fomoai.app';
+const STORE={ios:IOS_STORE,android:ANDROID_STORE};
+const autoStore=()=>isIOS?'ios':'android';
+const BASE=(location.origin&&location.origin!=='null')?(location.origin+location.pathname):'https://fomo.ai.makeit.solutions/';
+const CONFIG={captureEndpoint:''}; /* production: set Buttondown embed endpoint (WP-07 / Q10) */
+const track = (n, p) => {};
+let toastTimer=null;
+function toast(msg,bad){const t=$('#fomoToast');t.textContent=msg;t.classList.toggle('bad',!!bad);t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2800);}
+function legacyCopy(t){try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}}
+function copyText(t){if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(t).then(()=>true,()=>legacyCopy(t))}return Promise.resolve(legacyCopy(t))}
+function confetti(n){if(reduced())return;const layer=document.createElement('div');layer.className='confetti-layer';layer.setAttribute('aria-hidden','true');const hues=['#00E5FF','#A855F7','#E91E8C','#FFA500','#00E676'];for(let i=0;i<n;i++){const p=document.createElement('i');p.className='confetti';p.style.left=(Math.random()*100)+'vw';p.style.background=hues[i%hues.length];p.style.setProperty('--dur',(1.2+Math.random()*1.2)+'s');p.style.setProperty('--dx',(Math.random()*160-80)+'px');p.style.setProperty('--rot',(Math.random()*720-360)+'deg');p.style.animationDelay=(Math.random()*0.3)+'s';layer.appendChild(p);}document.body.appendChild(layer);setTimeout(()=>layer.remove(),3000);}
+function trunc(s,n){s=String(s);return s.length>n?s.slice(0,n-1)+'…':s;}
+/* ---------- 0b · sound (synth SFX, one mute control in nav) ---------- */
+const SFX={ctx:null,master:null,on:ls.get('fomo_sound','1')==='1',
+ensure(){if(!this.on)return null;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;if(!this.ctx){try{this.ctx=new AC();this.master=this.ctx.createGain();this.master.gain.value=0.12;this.master.connect(this.ctx.destination);}catch(e){return null}}if(this.ctx.state==='suspended'){this.ctx.resume().catch(()=>{})}return this.ctx;},
+tone(f,d,type,v,delay,slide){const ctx=this.ensure();if(!ctx)return;try{const t=ctx.currentTime+(delay||0);const o=ctx.createOscillator();const g=ctx.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(slide){o.frequency.exponentialRampToValueAtTime(Math.max(40,f+slide),t+d)}g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(v||0.5,t+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t+d);o.connect(g);g.connect(this.master);o.start(t);o.stop(t+d+0.05);}catch(e){}},
+blip(){this.tone(660,0.09,'triangle',0.4)},
+pick(){this.tone(520,0.08,'triangle',0.4);this.tone(780,0.07,'triangle',0.28,0.05)},
+good(){[523.25,659.25,783.99].forEach((f,i)=>this.tone(f,0.15,'triangle',0.42,i*0.07))},
+bad(){this.tone(220,0.16,'sawtooth',0.2);this.tone(160,0.2,'sawtooth',0.18,0.09)},
+whoosh(){this.tone(280,0.28,'sine',0.25,0,520)},
+fanfare(){[523.25,659.25,783.99,1046.5].forEach((f,i)=>this.tone(f,0.2,'triangle',0.42,i*0.09));this.tone(1318.5,0.34,'sine',0.3,0.42)}};
+/* ---------- 0c · data ---------- */
+const DATA={};
+['reviews','sim','quiz'].forEach(k=>{const el=document.getElementById('data-'+k);try{DATA[k]=el?JSON.parse(el.textContent):null}catch(e){DATA[k]=null}});
+
+/* ---------- 1 · Mobile Menu (original) ---------- */
+const ham=document.querySelector('.hamburger');
+const navLinks=document.querySelector('.nav-links');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');navLinks.classList.toggle('open');ham.setAttribute('aria-expanded',ham.classList.contains('open'));});
+$$('.nav-links a').forEach(a=>a.addEventListener('click',()=>{ham.classList.remove('open');navLinks.classList.remove('open');ham.setAttribute('aria-expanded','false');}));
+
+/* ---------- 2 · FAQ Accordion (original) ---------- */
+$$('.faq-q').forEach(btn=>{btn.addEventListener('click',()=>{const answer=btn.nextElementSibling;const isOpen=btn.getAttribute('aria-expanded')==='true';btn.setAttribute('aria-expanded',String(!isOpen));answer.style.maxHeight=isOpen?'0':answer.scrollHeight+'px';});});
+
+/* ---------- 3 · Fade-in on Scroll (original) ---------- */
+if('IntersectionObserver' in window){
+const fadeObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});
+$$('.fade-in').forEach(el=>fadeObs.observe(el));
+}else{$$('.fade-in').forEach(el=>el.classList.add('visible'));}
+
+/* ----------  4. Counter Animation  ---------- */
         let counted = false;
         const countObs = new IntersectionObserver((entries) => {
             if (counted || !entries[0].isIntersecting) return;
@@ -655,207 +868,406 @@
         }, { threshold: 0.5 });
         countObs.observe(document.querySelector('.stats'));
 
-        // ------------------------------------------------------------
-        // 5. Show More Chips
-        // ------------------------------------------------------------
-        document.querySelectorAll('.show-more-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const grid = document.getElementById(btn.dataset.target);
-                grid.querySelectorAll('.chip-hidden').forEach(c => c.classList.remove('chip-hidden'));
-                btn.style.display = 'none';
-            });
-        });
 
-		// ------------------------------------------------------------
-		// 6. Carousel – auto‑scroll that pauses on user interaction
-		// ------------------------------------------------------------
-		const carousel = document.getElementById('mechCarousel');
-		let autoScroll, resumeTimer;
+/* ---------- 5 · Show More Chips (original) ---------- */
+$$('.show-more-btn[data-target]').forEach(btn=>{btn.addEventListener('click',()=>{const grid=document.getElementById(btn.dataset.target);grid.querySelectorAll('.chip-hidden').forEach(c=>c.classList.remove('chip-hidden'));btn.style.display='none';});});
 
-		function startAutoScroll() {
-		  clearInterval(autoScroll);
-		  autoScroll = setInterval(() => {
-			carousel.scrollLeft += 1; // smooth continuous movement
-			if (carousel.scrollLeft >= carousel.scrollWidth - carousel.clientWidth) {
-			  carousel.scrollLeft = 0;
-			}
-		  }, 2000);
-		}
+/* ---------- 6 · Mechanics Carousel (original behavior + visible pause, D6) ---------- */
+const carousel=$('#mechCarousel');
+let autoScroll=null,resumeTimer=null,mechPaused=false;
+function startAutoScroll(){if(reduced()||mechPaused)return;clearInterval(autoScroll);carousel.style.scrollSnapType='none';autoScroll=setInterval(()=>{carousel.scrollLeft+=1;if(carousel.scrollLeft>=carousel.scrollWidth-carousel.clientWidth-1)carousel.scrollLeft=0;},30);}
+function pauseAutoScroll(){clearInterval(autoScroll);autoScroll=null;clearTimeout(resumeTimer);carousel.style.scrollSnapType='x mandatory';}
+function maybeResume(){clearTimeout(resumeTimer);if(!mechPaused)resumeTimer=setTimeout(startAutoScroll,4000);}
+carousel.addEventListener('pointerdown',pauseAutoScroll);
+carousel.addEventListener('pointerup',maybeResume);
+carousel.addEventListener('mouseenter',pauseAutoScroll);
+carousel.addEventListener('mouseleave',maybeResume);
+carousel.addEventListener('wheel',()=>{pauseAutoScroll();maybeResume();},{passive:true});
+carousel.addEventListener('touchstart',()=>{pauseAutoScroll();},{passive:true});
+carousel.addEventListener('focusin',pauseAutoScroll);
+carousel.addEventListener('focusout',maybeResume);
+carousel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();pauseAutoScroll();carousel.scrollBy({left:e.key==='ArrowRight'?280:-280,behavior:reduced()?'auto':'smooth'});maybeResume();}});
+const mechPause=$('#mechPause');
+mechPause.addEventListener('click',()=>{mechPaused=!mechPaused;mechPause.setAttribute('aria-pressed',String(mechPaused));mechPause.textContent=mechPaused?'▶ Resume':'⏸ Pause';if(mechPaused)pauseAutoScroll();else startAutoScroll();SFX.blip();});
+startAutoScroll();
 
-		function pauseAutoScroll() {
-		  clearInterval(autoScroll);
-		  clearTimeout(resumeTimer);
-		}
+/* ---------- 7 · Smooth Scroll (original, extended) ---------- */
+$$('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const href=a.getAttribute('href');if(href==='#'||href==='#privacy'||href==='#dl'||href==='#news')return;if(a.hasAttribute('data-privacy')||a.hasAttribute('data-mech'))return;const el=document.querySelector(href);if(el){e.preventDefault();window.scrollTo({top:el.offsetTop-70,behavior:reduced()?'auto':'smooth'});}});});
 
-		function maybeResume() {
-		  clearTimeout(resumeTimer);
-		  resumeTimer = setTimeout(startAutoScroll, 4000); // resume after 4s of no interaction
-		}
+/* ---------- 8 · Privacy Overlay + dl redirect (original, kept) ---------- */
+const privacySection=$('#privacy');
+const closeBtn=$('#close-privacy');
+const mainContent=$('main');
+const navEl=$('nav');
+const footerEl=$('footer');
+let lastFocusedElement=null;
+function dlIosAndroid(){let url=null;if(isIOS){url=IOS_STORE;}else if(isAndroid){url=ANDROID_STORE;}if(url){track('cta_click',{location:'dl-hash',store:autoStore()});ls.set('fomo_install','1');if(inApp){openEscape(autoStore());}else{window.location.replace(url);}}else{const d=$('#download');if(d)window.scrollTo({top:d.offsetTop-70,behavior:reduced()?'auto':'smooth'});}}
+function showPrivacy(){if(!privacySection)return;lastFocusedElement=document.activeElement;privacySection.style.display='block';if(mainContent)mainContent.style.display='none';if(navEl)navEl.style.display='none';if(footerEl)footerEl.style.display='none';privacySection.scrollTop=0;window.scrollTo(0,0);try{history.pushState(null,null,'#privacy')}catch(e){}closeBtn.focus();}
+function hidePrivacy(){if(!privacySection)return;privacySection.style.display='none';if(mainContent)mainContent.style.display='';if(navEl)navEl.style.display='';if(footerEl)footerEl.style.display='';try{history.pushState(null,null,window.location.pathname)}catch(e){}if(lastFocusedElement)lastFocusedElement.focus();}
+const privacyLink=$('#privacy-link');
+if(privacyLink)privacyLink.addEventListener('click',e=>{e.preventDefault();showPrivacy();});
+if(closeBtn)closeBtn.addEventListener('click',hidePrivacy);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(privacySection&&privacySection.style.display==='block'){hidePrivacy();return;}const em=$('#escapeModal');if(em&&em.classList.contains('open'))closeEscape();}});
+function routeHash(){const hash=window.location.hash;if(hash==='#privacy'){showPrivacy();}else if(hash==='#dl'){dlIosAndroid();}else if(hash==='#news'){window.location.href='https://fomo.ai.makeit.solutions/news.html';}}
+window.addEventListener('hashchange',routeHash);
 
-		// pause on any manual scroll, pointer, or hover
-		carousel.addEventListener('scroll', () => {
-		  pauseAutoScroll();
-		  maybeResume();
-		});
-		carousel.addEventListener('pointerdown', pauseAutoScroll);
-		carousel.addEventListener('pointerup', maybeResume);
-		carousel.addEventListener('mouseenter', pauseAutoScroll);
-		carousel.addEventListener('mouseleave', maybeResume);
+/* ---------- 9 · Reviews marquee (WP-01, real store reviews) ---------- */
+const RV_GRADS=['linear-gradient(135deg, var(--cyan), var(--purple))','linear-gradient(135deg, var(--magenta), var(--gold))','linear-gradient(135deg, var(--gold), var(--green))'];
+function reviewCard(c,i){
+if(c.type==='review'){return '<a class="test-card review-card" href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer" data-source="app_store" title="'+esc(c.text)+'"><div class="test-stars" aria-label="Rated '+c.rating+' out of 5">'+'★'.repeat(c.rating)+'</div><p>"'+esc(c.text)+'"</p><div class="test-author"><div class="test-avatar" style="background: '+RV_GRADS[i%RV_GRADS.length]+';">'+esc(c.author.charAt(0).toUpperCase())+'</div><div><strong>'+esc(c.author)+'</strong><span>'+esc(c.title)+' - '+esc(c.date)+'</span></div><span class="rv-src">App Store - '+esc(c.locale)+'</span></div></a>';}
+return '<div class="test-card review-card review-invite"><div class="test-stars" aria-hidden="true">★★★★★</div><p>Your review could be here. Played FOMO AI? Rate it on the store, real feedback steers the roadmap, and we publish every review unedited.</p><div class="rv-links"><a href="'+IOS_STORE+'" target="_blank" rel="noopener noreferrer" data-cta="reviews" data-store="ios"> App Store</a><a href="'+ANDROID_STORE+'" target="_blank" rel="noopener noreferrer" data-cta="reviews" data-store="android">▶ Google Play</a></div></div>';
+}
+const rvPauseBtn=$('#rvPause');
+function renderReviews(){if(!DATA.reviews)return;const wrap=$('#reviewWrap');const cards=DATA.reviews.cards.map(reviewCard).join('');
+if(reduced()){wrap.innerHTML='<div class="test-grid">'+cards+'</div>';rvPauseBtn.style.display='none';return;}
+wrap.innerHTML='<div class="review-marquee" id="reviewMarquee" tabindex="0" aria-label="Player reviews carousel. Hover or focus to pause; arrow keys scroll while paused."><div class="review-track">'+cards+'<div class="review-clone" aria-hidden="true">'+cards+'</div></div></div>';
+$$('#reviewWrap .review-clone a').forEach(a=>a.tabIndex=-1);
+const mq=$('#reviewMarquee');
+mq.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();mq.classList.add('paused');rvPauseBtn.setAttribute('aria-pressed','true');rvPauseBtn.textContent='▶ Resume';mq.scrollBy({left:e.key==='ArrowRight'?350:-350,behavior:'smooth'});}});}
+rvPauseBtn.addEventListener('click',()=>{const mq=$('#reviewMarquee');if(!mq)return;const paused=mq.classList.toggle('paused');rvPauseBtn.setAttribute('aria-pressed',String(paused));rvPauseBtn.textContent=paused?'▶ Resume':'⏸ Pause';if(!paused)mq.scrollLeft=0;SFX.blip();});
 
-		startAutoScroll();
+/* ---------- 10 · Simulation engine (WP-05) ---------- */
+const SIM={m:'hallucination',round:0,phase:'idle',score:0,picks:[]};
+const simBody=$('#simBody');
+const simMech=()=>DATA.sim?DATA.sim.mechanics.find(x=>x.id===SIM.m):null;
+function dotsHTML(){const mech=simMech();let h='<span class="sim-dots">';for(let i=0;i<mech.rounds.length;i++){let cls='';if(i<SIM.picks.length&&SIM.picks[i]!=null){cls=SIM.picks[i]===mech.rounds[i].correct?'ok':'bad';}else if(i===SIM.round&&SIM.phase!=='idle'&&SIM.phase!=='done'){cls='cur';}h+='<i class="'+cls+'"></i>';}return h+'</span>';}
+function renderSim(){const mech=simMech();if(!mech)return;
+$('#simModule').textContent=mech.tag;
+$('#simXp').textContent=(0+SIM.score*100)+' 🪙';
+let h='';
+if(SIM.phase==='idle'){
+h='<div class="sim-idle"><div class="sim-emoji">'+mech.emoji+'</div><h3>'+esc(mech.name)+'</h3><p>'+esc(mech.blurb)+'</p><div class="sim-meta"><span>'+mech.rounds.length+' ROUNDS</span><span>~60 SEC</span></div><button class="btn btn-cyan" type="button" data-act="start">▶ Start Round</button></div>';
+$('#simLive').textContent=mech.name+' demo ready. Press Start Round to play.';
+}else if(SIM.phase==='question'){
+const r=mech.rounds[SIM.round];
+h='<div class="sim-round"><span>ROUND '+(SIM.round+1)+'/'+mech.rounds.length+'</span>'+dotsHTML()+'</div><div class="sim-prompt"><b>'+esc(mech.name.toUpperCase())+'</b>'+esc(r.prompt)+'</div>';
+r.options.forEach((o,i)=>{h+='<button class="sim-opt" type="button" data-i="'+i+'"><span class="sim-key">'+'ABCD'[i]+'</span><span>'+esc(o)+'</span></button>';});
+$('#simLive').textContent='Round '+(SIM.round+1)+': '+r.prompt;
+}else if(SIM.phase==='reveal'){
+const r=mech.rounds[SIM.round];const pick=SIM.picks[SIM.round];const ok=pick===r.correct;const matched=pick===r.ai;
+h='<div class="sim-round"><span>ROUND '+(SIM.round+1)+'/'+mech.rounds.length+'</span>'+dotsHTML()+'</div>';
+h+='<span class="sim-verdict '+(ok?'ok':'bad')+'">'+(ok?'+100 TOK, You Nailed It':'Try Harder HERE\u2019S THE LESSON')+'</span>';
+h+='<div class="sim-cmp"><div><div class="sim-cmp-top"><span class="you">YOU PICKED</span><span>'+''+'</span></div><div class="sim-cmp-pick">'+esc(trunc(r.options[pick],60))+'</div></div>';
+h+='<div><div class="sim-cmp-top"><span class="ai">FOMO AI PREDICTED</span><span>'+r.confidence+'%</span></div><div class="sim-bar"><i data-w="'+r.confidence+'"></i></div><div class="sim-cmp-pick">'+esc(trunc(r.options[r.ai],60))+'</div></div>';
+h+='<div class="sim-cmp-note">'+(matched?'You Read The Model Mind!':'You Shocked The Model Since It Expected '+'ABCD'[r.ai]+'!')+'</div></div>';
+h+='<div class="sim-insight"><b>⚡ INSIGHT UNLOCKED</b><p>'+esc(r.insight)+'</p></div>';
+h+='<button class="btn btn-cyan" type="button" data-act="next">'+(SIM.round<mech.rounds.length-1?'Next Round →':'See Results →')+'</button>';
+$('#simLive').textContent=(ok?'Correct.':'Try Harder.')+' FOMO AI predicted '+'ABCD'[r.ai]+' with '+r.confidence+'% confidence. Insight: '+r.insight;
+}else{
+const total=mech.rounds.length;const xp=0+SIM.score*100;
+h='<div class="sim-done"><div class="sim-emoji">🏆</div><h3>Demo Complete</h3><div class="sim-score">'+SIM.score+'/'+total+'</div><span class="sim-xpchip">+'+xp+' TOK EARNED</span><p></p><button class="btn btn-cyan" type="button" data-cta="sim">Get the Full App For Free</button><button class="btn btn-ghost" type="button" data-act="again">↺ Play Again</button></div>';
+$('#simLive').textContent='Demo complete. You scored '+SIM.score+' out of '+total+'.';
+}
+simBody.innerHTML=h;simBody.scrollTop=0;
+if(SIM.phase==='reveal'){const fills=$$('.sim-bar i',simBody);requestAnimationFrame(()=>requestAnimationFrame(()=>fills.forEach(f=>{f.style.width=f.getAttribute('data-w')+'%';})));}}
+function setMechanic(id,scroll){if(!DATA.sim||!DATA.sim.mechanics.some(x=>x.id===id))return;SIM.m=id;SIM.round=0;SIM.score=0;SIM.picks=[];SIM.phase='idle';$$('#mechTabs .chip').forEach(b=>b.setAttribute('aria-pressed',String(b.getAttribute('data-mech')===id)));renderSim();if(scroll){const d=$('#demo');window.scrollTo({top:d.getBoundingClientRect().top+window.scrollY-70,behavior:reduced()?'auto':'smooth'});}}
+function simPick(i){if(SIM.phase!=='question')return;const r=simMech().rounds[SIM.round];if(i<0||i>=r.options.length)return;SIM.picks[SIM.round]=i;if(i===r.correct){SIM.score++;SFX.good();}else{SFX.bad();}SIM.phase='reveal';renderSim();}
+function simAct(a){const mech=simMech();if(!mech)return;
+if(a==='start'){SIM.phase='question';SIM.round=0;SIM.picks=[];SIM.score=0;track('sim_start',{mechanic:SIM.m});SFX.whoosh();renderSim();}
+else if(a==='next'){if(SIM.round<mech.rounds.length-1){SIM.round++;SIM.phase='question';SFX.blip();renderSim();}else{SIM.phase='done';track('sim_complete',{mechanic:SIM.m});SFX.fanfare();confetti(26);renderSim();}}
+else if(a==='again'){SIM.round=0;SIM.score=0;SIM.picks=[];SIM.phase='idle';SFX.blip();renderSim();}}
 
-        // ------------------------------------------------------------
-        // 7. Smooth Scroll (Internal Links)
-        // ------------------------------------------------------------
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener('click', e => {
-                const href = a.getAttribute('href');
-                if (href === '#') return;
-                e.preventDefault();
-                const el = document.querySelector(href);
-                if (el) window.scrollTo({ top: el.offsetTop - 70, behavior: 'smooth' });
-            });
-        });
+/* ---------- 11 · Quiz engine (WP-06) ---------- */
+const QUIZ={i:0,answers:[],phase:'intro'};
+const quizShell=$('#quizShell');
+let FRIEND=null;
+function quizScore(){if(!DATA.quiz)return 0;return QUIZ.answers.reduce((s,a,i)=>s+(a==null?0:DATA.quiz.questions[i].options[a].points),0);}
+function trackFor(score){return DATA.quiz.tracks.find(t=>score>=t.min&&score<=t.max)||DATA.quiz.tracks[0];}
+function renderQuiz(){if(!DATA.quiz)return;const Q=DATA.quiz;let h='';
+if(QUIZ.phase==='intro'){
+h='<div class="qz-intro">';
+if(FRIEND){h+='<div class="qz-friend">🏆 <span>A Friend Scored <b>'+FRIEND.score+'/30</b> '+esc(FRIEND.track.title.split(' ')[0].trim())+'. Think You Can Beat Them?</span></div>';}
+h+='<div class="qz-meta"><span>10 QUESTIONS</span><span>~60 SECONDS</span><span>NO SIGNUP</span><span>NOTHING LEAVES YOUR BROWSER</span></div><button class="btn btn-cyan" type="button" data-qact="start">Start</button></div>';
+}else if(QUIZ.phase==='question'){
+const q=Q.questions[QUIZ.i];const sel=QUIZ.answers[QUIZ.i];
+h='<div class="qz-top"><span>QUESTION <b>'+(QUIZ.i+1)+'</b> OF '+Q.questions.length+'</span><span>TRACK CHECK</span></div><div class="qz-bar"><i style="width:'+((QUIZ.i+1)/Q.questions.length*100)+'%"></i></div><p class="qz-q" aria-live="polite">'+esc(q.q)+'</p><div class="qz-opts" role="group" aria-label="Answer options">';
+q.options.forEach((o,i)=>{h+='<button class="qz-opt'+(sel===i?' sel':'')+'" type="button" data-i="'+i+'" aria-pressed="'+(sel===i)+'"><span class="sim-key">'+'ABCD'[i]+'</span><span>'+esc(o.text)+'</span></button>';});
+h+='</div><div class="qz-nav"><button class="btn btn-ghost" type="button" data-qact="back"'+(QUIZ.i===0?' disabled':'')+'>← Back</button><button class="btn btn-cyan" type="button" data-qact="next"'+(sel==null?' disabled':'')+'>'+(QUIZ.i===Q.questions.length-1?'Reveal My IQ':'Next →')+'</button></div><p class="qz-keys">SELECT: 1–4 | NEXT: ENTER | BACK: ← </p>';
+}else{
+const score=quizScore();const t=trackFor(score);
+h='<div class="qz-result"><div class="sim-emoji">'+t.emoji+'</div><div class="qz-score">'+score+'<small>/30</small></div><h3>'+esc(t.title)+'</h3><p class="qz-blurb">'+esc(t.blurb)+'</p><div class="qz-mods">'+t.nextAction.map(m=>'<span>Up For The Ultimate Challenge - '+esc(m)+'</span>').join('')+'</div><div class="qz-actions"><button class="btn btn-magenta" type="button" data-qact="share">📣 Challenge a Friend</button><button class="btn btn-ghost" type="button" data-qact="retake">↺ Retake</button></div><div class="qz-store"><p><b style="color:var(--text)">Think You Are Ready For The Real Challenge?</b></p><p>You Crushed The Warm-Up! Download The App To Unlock Harder Levels And Track Your Brainpower.</p><button class="btn btn-cyan" type="button" data-cta="quiz">Get FOMO AI</button></div>'+'</div>';
+}
+quizShell.innerHTML=h;
+if(QUIZ.phase==='question'){quizShell.focus({preventScroll:true});}}
+function quizSelect(i){if(QUIZ.phase!=='question')return;const q=DATA.quiz.questions[QUIZ.i];if(i<0||i>=q.options.length)return;QUIZ.answers[QUIZ.i]=i;SFX.pick();renderQuiz();}
+function quizAct(a){if(!DATA.quiz)return;
+if(a==='start'){QUIZ.phase='question';QUIZ.i=0;QUIZ.answers=new Array(DATA.quiz.questions.length).fill(null);track('quiz_start',{track:'pending',score:0});SFX.whoosh();renderQuiz();}
+else if(a==='back'){if(QUIZ.i>0){QUIZ.i--;SFX.blip();renderQuiz();}}
+else if(a==='next'){if(QUIZ.answers[QUIZ.i]==null)return;if(QUIZ.i<DATA.quiz.questions.length-1){QUIZ.i++;SFX.blip();renderQuiz();}else{QUIZ.phase='result';const score=quizScore();track('quiz_complete',{track:trackFor(score).id,score:score});SFX.fanfare();confetti(30);renderQuiz();}}
+else if(a==='retake'){QUIZ.phase='intro';QUIZ.i=0;QUIZ.answers=[];SFX.blip();renderQuiz();}
+else if(a==='share'){const score=quizScore();const t=trackFor(score);const url=BASE+'?result='+score+'&track='+t.id+'#quiz';const text='I scored '+score+'/30 on the FOMO AI track check '+t.title.split(' ')[0].trim()+'. Can you beat me?';
+if(navigator.share){navigator.share({title:'FOMO AI track check',text:text,url:url}).catch(()=>{});}
+else{copyText(url).then(ok=>toast(ok?'Challenge Link Copied, Send It To A Friend.':'Copy Failed! Your Score: '+score+'/30',!ok));}}}
+quizShell.addEventListener('keydown',e=>{if(QUIZ.phase!=='question')return;const k=e.key;
+if(k>='1'&&k<='4'){e.preventDefault();quizSelect(parseInt(k,10)-1);return;}
+if(k==='ArrowRight'){e.preventDefault();quizAct('next');return;}
+if(k==='ArrowLeft'){e.preventDefault();quizAct('back');return;}
+if(k==='Enter'&&e.target.tagName!=='BUTTON'&&e.target.tagName!=='A'){e.preventDefault();quizAct('next');}});
 
-        // ------------------------------------------------------------
-        // 8. Guided Tour
-        // ------------------------------------------------------------
-        function hideTourTooltip() {
-            const tooltip = document.getElementById('tour-tooltip');
-            if (tooltip) tooltip.remove();
-            window.removeEventListener('scroll', hideTourTooltip);
-        }
+/* ---------- 12 · Lead capture (WP-07)
+	document.addEventListener('submit',e=>{const f=e.target;if(!f.classList||!f.classList.contains('capture-form'))return;e.preventDefault();
+	const emailInput=f.querySelector('input[type=email]');const consent=f.querySelector('.consent-check');const hp=f.querySelector('.hp-field');const msg=f.querySelector('.form-msg');const btn=f.querySelector('button[type=submit]');
+	const email=(emailInput.value||'').trim();
+	const fail=t=>{msg.textContent=t;emailInput.setAttribute('aria-invalid','true');SFX.bad();};
+	if(hp&&hp.value){f.reset();return;}
+	msg.textContent='';emailInput.removeAttribute('aria-invalid');
+	if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){fail('That email doesn\u2019t look right, mind checking it?');emailInput.focus();return;}
+	if(consent&&!consent.checked){fail('Please tick the consent box first, GDPR requires it.');consent.focus();return;}
+	btn.disabled=true;const orig=btn.textContent;btn.textContent='Joining…';
+	track('capture_submit',{placement});
+	const errored=()=>{btn.disabled=false;btn.textContent=orig;fail('Something glitched on our side. Try again in a moment.');};
+	if(CONFIG.captureEndpoint){fetch(CONFIG.captureEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,consent:true,placement:placement})}).then(r=>{if(r.ok){done()}else{errored()}}).catch(errored);}
+	else{setTimeout(done,900);}});
+---------- */
 
-        document.getElementById('start-tour').addEventListener('click', function() {
-            const tourSteps = [
-                document.querySelector('#how-it-works'),
-                document.querySelector('#modules'),
-                document.querySelector('#labs'),
-                document.querySelector('#mechanics'),
-                document.querySelector('#download')
-            ];
-            let currentStep = 0;
-            const messages = [
-                "Discover how the game works in this section!",
-                "Explore all 32 modules here.",
-                "Try the hands-on AI Labs!",
-                "9 different game mechanics to master.",
-                "Download the app and start playing!"
-            ];
+/* ---------- 13 · Smart banner + in-app escape (WP-02) ---------- */
+const banner=$('#smartBanner');
+let bannerShown=false;
+function dismissBanner(persist){if(!bannerShown)return;bannerShown=false;banner.classList.remove('show');document.body.classList.remove('has-banner');setTimeout(()=>{banner.hidden=true},450);if(persist){ls.set('fomo_banner_dismiss',String(Date.now()+14*86400000));track('banner_dismiss',{inapp_browser:inApp?'1':'0'});}}
+function initBanner(){const until=parseInt(ls.get('fomo_banner_dismiss','0'),10);if(until&&Date.now()<until)return;if(ls.get('fomo_install'))return;
+const small=window.matchMedia('(max-width:855px)').matches;if(!(mobileUA||small))return;
+setTimeout(()=>{if(ls.get('fomo_install'))return;banner.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>banner.classList.add('show')));document.body.classList.add('has-banner');bannerShown=true;track('banner_show',{inapp_browser:inApp?'1':'0'});},1500);}
+$('#bannerClose').addEventListener('click',()=>dismissBanner(true));
+const escapeModal=$('#escapeModal');
+function openEscape(st){st=st||autoStore();$('#escapeAnyway').href=STORE[st];
+const browser=isIOS?'Safari':'Chrome';let app='this app';
+if(/Instagram/i.test(UA))app='Instagram';else if(/FBAN|FBAV/i.test(UA))app='Facebook';else if(/TikTok|trill|BytedanceWebview/i.test(UA))app='TikTok';else if(/Twitter/i.test(UA))app='X (Twitter)';else if(/Line\//i.test(UA))app='LINE';
+$('#escapeText').innerHTML='You\u2019re inside <b>'+app+'\u2019s in-app browser</b>, which can block store redirects. Tap the <b>⋯ menu</b> and choose <b>Open in '+browser+'</b> or copy the link below.';
+escapeModal.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>escapeModal.classList.add('open')));SFX.blip();}
+function closeEscape(){escapeModal.classList.remove('open');setTimeout(()=>{escapeModal.hidden=true},260);}
+escapeModal.addEventListener('click',e=>{if(e.target===escapeModal)closeEscape();});
 
-            function showStep() {
-                window.removeEventListener('scroll', hideTourTooltip);
-                document.getElementById('tour-tooltip')?.remove();
-                if (currentStep >= tourSteps.length) return;
+/* ---------- 14 · Scrollspy (additive) ---------- */
+if('IntersectionObserver' in window){const spyLinks={};$$('.nav-links a[data-spy]').forEach(a=>spyLinks[a.getAttribute('data-spy')]=a);
+const spyIO=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){const id=en.target.id;$$('.nav-links a').forEach(a=>a.classList.remove('active'));if(spyLinks[id])spyLinks[id].classList.add('active');}})},{rootMargin:'-40% 0px -55% 0px'});
+['stats','how-it-works','modules','Testimonials','contact'].forEach(id=>{const el=document.getElementById(id);if(el)spyIO.observe(el);});}
 
-                const element = tourSteps[currentStep];
-                element.scrollIntoView({ behavior: 'auto', block: 'start' });
+/* ---------- 15 · Ask-any-AI + Prompt (WP-10) ---------- */
+const ASK_QUERY= `
+# FOMO AI: Comprehensive Product Research & Presentation
 
-                const tooltip = document.createElement('div');
-                tooltip.id = 'tour-tooltip'; 
-                tooltip.className = 'tour-tooltip';
-                tooltip.textContent = messages[currentStep] || "Learn AI through play!";
+ROLE:
+Act as a senior technology researcher, mobile app analyst, AI education specialist, product marketing strategist, and investigative researcher.
 
-                const rect = element.getBoundingClientRect();
-                tooltip.style.left = `${rect.left + window.scrollX}px`;
-                tooltip.style.top = `${rect.top + window.scrollY - 10}px`;
-                document.body.appendChild(tooltip);
+OBJECTIVE:
+Research FOMO AI (https://fomo.ai.makeit.solutions) and create a compelling, accurate, comprehensive overview that positions it positively as an innovative way to learn artificial intelligence through interactive gameplay.
 
-                window.addEventListener('scroll', hideTourTooltip, { once: true });
+Approach this as both a product investigation and a promotional presentation. Highlight the app's value, educational approach, unique features, and potential appeal to learners, while ensuring every factual statement is supported by verifiable evidence.
 
-                currentStep++;
-                setTimeout(showStep, 6000); 
-            }
-            showStep();
-        });
+## 1. Research and verify the product
 
-        // ------------------------------------------------------------
-        // 9. Privacy Overlay (Dialog & Focus Trap)
-        // ------------------------------------------------------------
-        const privacySection = document.getElementById('privacy');
-        const closeBtn = document.getElementById('close-privacy');
-        const mainContent = document.querySelector('main');
-        const nav = document.querySelector('nav');
-        const footer = document.querySelector('footer');
-        let lastFocusedElement = null;
+Start with the official website:
+https://fomo.ai.makeit.solutions
 
-		function dlIosAndroid() {
-			var IOS_STORE     = "https://apps.apple.com/app/fomo-ai/id6786041063?ppid=cefc0719-2cfd-441d-9dc5-28ec158a5ecb";
-			var ANDROID_STORE = "https://play.google.com/store/apps/details?id=com.fomoai.app";
-			
-			var ua = navigator.userAgent || navigator.vendor || window.opera;
-			var url = null;
-			
-			if (/iPhone|iPad|iPod/i.test(ua) && !window.MSStream) {
-				url = IOS_STORE;
-			} else if (/Android/i.test(ua)) {
-				url = ANDROID_STORE;
-			}
-			
-			if (url) window.location.replace(url);
-		}
-		
-        function showPrivacy() {
-            if (!privacySection) return;
-            lastFocusedElement = document.activeElement;
-            privacySection.style.display = 'block';
-            if (mainContent) mainContent.style.display = 'none';
-            if (nav) nav.style.display = 'none';
-            if (footer) footer.style.display = 'none';
-            privacySection.scrollTop = 0;
-            window.scrollTo(0, 0);
-            history.pushState(null, null, '#privacy');
-            closeBtn.focus();
-        }
+Explore all relevant pages, documentation, official social channels, announcements, and product information.
 
-        function hidePrivacy() {
-            if (!privacySection) return;
-            privacySection.style.display = 'none';
-            if (mainContent) mainContent.style.display = '';
-            if (nav) nav.style.display = '';
-            if (footer) footer.style.display = '';
-            history.pushState(null, null, window.location.pathname);
-            if (lastFocusedElement) lastFocusedElement.focus();
-        }
+Find and verify the official:
+- Apple App Store listing.
+- Google Play Store listing.
+- Developer information.
+- Official product documentation.
+- Available screenshots and demonstrations.
 
-        const privacyLink = document.getElementById('privacy-link');
-        if (privacyLink) {
-            privacyLink.addEventListener('click', function(e) {
-                e.preventDefault();
-                showPrivacy();
-            });
-        }
-        if (closeBtn) {
-            closeBtn.addEventListener('click', hidePrivacy);
-        }
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && privacySection && privacySection.style.display === 'block') {
-                hidePrivacy();
-            }
-        });
-		// Handle initial page load (if URL already has #news or #privacy)
-		if (window.location.hash === '#privacy') {
-			showPrivacy();
-		} else if (window.location.hash === '#dl') {
-			dlIosAndroid();
-		} else if (window.location.hash === '#news') {
-			window.location.href = 'news.html';
-		}
+Prioritize primary sources and use secondary sources only when they provide additional reliable context.
 
-		// Listen for hash changes
-		window.addEventListener('hashchange', function() {
-			const hash = window.location.hash;
-			if (hash === '#privacy') {
-				showPrivacy();
-			} else if (hash === '#dl') {
-				dlIosAndroid();
-			} else if (hash === '#news') {
-				// Redirect to news.html (full page reload)
-				window.location.href = 'news.html';
-			} else {
-				hidePrivacy();
-			}
-		});
-    </script>
+Distinguish verified facts from assumptions and report anything that cannot be confirmed.
+
+## 2. Explain what FOMO AI is
+
+Cover:
+- What FOMO AI is and the problem it aims to solve.
+- Its central educational concept and value proposition.
+- Who the application is designed for.
+- Why learning AI through gameplay can be engaging.
+- What makes its approach distinctive compared with conventional AI learning methods.
+
+## 3. Break down the learning experience
+
+Explain how FOMO AI teaches artificial intelligence through gameplay.
+
+Investigate:
+
+A. MODULES
+Identify all available educational modules, their subjects, learning objectives, and what users can learn from each.
+
+B. LABS
+Explain practical labs, activities, experiments, and hands-on learning opportunities. Describe the concepts and skills each teaches.
+
+C. GAME MECHANICS
+Investigate progression, challenges, missions, rewards, levels, points, achievements, feedback, competition, and other mechanics.
+
+Only include mechanics actually confirmed to exist.
+
+Explain how modules, labs, and game mechanics combine to create an interactive AI learning journey.
+
+## 4. Platforms, accessibility, and languages
+
+Verify:
+- Supported platforms and devices.
+- iOS and Android availability.
+- Web-based or other supported versions.
+- Supported interface languages.
+- Supported educational-content languages.
+- Operating system and device requirements.
+- Account and registration requirements.
+- Accessibility features, where documented.
+
+Do not confuse interface-language availability with educational-content language availability.
+
+## 5. Free-to-play business model
+
+Investigate exactly how users access FOMO AI.
+
+Clarify:
+- Whether downloading and starting to play is free.
+- What users can access without payment.
+- Whether premium features, subscriptions, in-app purchases, advertisements, or optional upgrades exist.
+- Whether usage limits or locked content exist.
+- Whether payment is required to access essential learning experiences.
+
+Clearly distinguish confirmed information from information not publicly disclosed.
+
+## 6. Official download links
+
+Find and verify these direct links:
+
+Official website:
+https://fomo.ai.makeit.solutions
+
+Apple App Store:
+Provide the direct official application listing.
+
+Google Play Store:
+Provide the direct official application listing.
+
+Verify that each listing corresponds to the correct FOMO AI application and developer.
+
+Never provide guessed URLs, unrelated applications, unofficial APKs, or search-result links.
+
+If a listing is unavailable or cannot be verified, explicitly disclose this.
+
+## 7. Target audience and educational value
+
+Identify the potential audience:
+- Students.
+- Beginners interested in AI.
+- Technology enthusiasts.
+- Educators.
+- Professionals.
+- Parents and younger learners, subject to the actual age requirements.
+
+Explain the educational benefits, practical skills, and potential learning outcomes.
+
+Avoid promising qualifications, certifications, or professional competence unless officially documented.
+
+## 8. Competitive positioning
+
+Evaluate what makes FOMO AI different from conventional AI courses, online tutorials, and traditional learning applications.
+
+Compare relevant aspects:
+- Learning through gameplay.
+- Interactive experimentation.
+- Practical AI labs.
+- Curriculum breadth.
+- Learning paths.
+- Accessibility.
+- Pricing model.
+
+Use reliable comparison sources and avoid unsupported competitive claims.
+
+## 9. Final deliverable and presentation
+
+Produce a polished, reader-friendly product overview using this structure:
+
+1. FOMO AI at a Glance.
+2. What Is FOMO AI?
+3. Learn AI by Playing.
+4. Modules and Learning Paths.
+5. Interactive AI Labs.
+6. Game Mechanics.
+7. Platforms and Supported Languages.
+8. Free-to-Play Business Model.
+9. Target Audience and Educational Benefits.
+10. What Makes FOMO AI Different?
+11. Official Download Links.
+12. Why FOMO AI Is Worth Exploring.
+13. Research Sources and Verification Notes.
+
+Use informative headings, concise paragraphs, and comparison tables wherever useful.
+
+The tone must be modern, confident, enthusiastic, professional, and persuasive without exaggerating.
+
+Write for a general audience, including students, beginners, technology enthusiasts, parents, educators, and people interested in artificial intelligence.
+
+## 10. Accuracy, citations, and quality control
+
+MANDATORY REQUIREMENTS:
+
+- Browse the live web; do not rely solely on prior knowledge.
+- Cite factual claims using clickable links to their original sources.
+- Prioritize official sources over third-party descriptions.
+- Verify current platform availability, supported languages, pricing, and download links.
+- Never fabricate modules, labs, game features, languages, prices, or capabilities.
+- Label unverified, unavailable, or undisclosed information.
+- Avoid unsupported superlatives and misleading marketing claims.
+- Include the research date.
+- Cross-check the final overview against the official website and app-store listings.
+- Identify contradictions between official sources and third-party listings.
+- Clearly distinguish advertised features from independently tested features.
+
+## FINAL GOAL
+
+Deliver an informative, credible, comprehensive, and engaging presentation that makes readers understand:
+
+1. What FOMO AI offers.
+2. How it transforms AI learning into interactive gameplay.
+3. What users can learn through its modules and labs.
+4. Why the experience is appealing and distinctive.
+5. Which platforms and languages are supported.
+6. How its free-to-play model works.
+7. Where users can download the official application.
+
+Position FOMO AI positively by communicating its genuine strengths, educational value, and innovation.
+
+SELL THE REAL VALUE. VERIFY EVERY CLAIM. NEVER INVENT A FEATURE.
+`;
+const ASK_URLS={chatgpt:'https://chatgpt.com/?q=',claude:'https://claude.ai/new?q=',perplexity:'https://www.perplexity.ai/search?q=',grok:'https://grok.com/?q='};
+$$('[data-ai]').forEach(a=>{const k=a.getAttribute('data-ai');if(ASK_URLS[k])a.href=ASK_URLS[k]+encodeURIComponent(ASK_QUERY);});
+const FACTS= ASK_QUERY
+
+/* ---------- 16 · Master click delegation ---------- */
+document.addEventListener('click',e=>{const t=e.target;
+const priv=t.closest('[data-privacy]');if(priv){e.preventDefault();showPrivacy();return;}
+const cta=t.closest('[data-cta]');
+if(cta){const loc=cta.getAttribute('data-cta');const st=cta.getAttribute('data-store')||autoStore();track('cta_click',{location:loc,store:st});
+const href=cta.getAttribute('href')||'';
+if(href.charAt(0)==='#'){return;} /* internal anchor: smooth-scroll module handles it */
+ls.set('fomo_install','1');dismissBanner(false);SFX.blip();
+if(inApp&&!cta.hasAttribute('data-force')){e.preventDefault();openEscape(st);return;}
+if(cta.tagName!=='A'){e.preventDefault();window.open(STORE[st],'_blank','noopener');}
+return;}
+const mech=t.closest('[data-mech]');if(mech){e.preventDefault();setMechanic(mech.getAttribute('data-mech'),!mech.closest('#mechTabs'));SFX.blip();return;}
+const ai=t.closest('[data-ai]');if(ai){track('ask_ai_click',{assistant:ai.getAttribute('data-ai')});return;}
+const cp=t.closest('[data-copy]');if(cp){const what=cp.getAttribute('data-copy');const txt=what==='facts'?FACTS:(BASE.split('#')[0]);copyText(txt).then(ok=>toast(ok?(what==='facts'?'Prompt Copied, Paste It Into Your AI Assistant.':'Link copied to clipboard ✓'):'Copy failed, long-press to copy',!ok));return;}
+const op=t.closest('#simBody .sim-opt');if(op){simPick(parseInt(op.getAttribute('data-i'),10));return;}
+const sa=t.closest('#simBody [data-act]');if(sa){simAct(sa.getAttribute('data-act'));return;}
+const qo=t.closest('#quizShell .qz-opt');if(qo){quizSelect(parseInt(qo.getAttribute('data-i'),10));return;}
+const qa=t.closest('#quizShell [data-qact]');if(qa){quizAct(qa.getAttribute('data-qact'));return;}
+const rv=t.closest('.review-card[data-source]');if(rv){track('review_click',{source:rv.getAttribute('data-source')});return;}});
+
+/* ---------- 17 · Hero video: reduced motion + offscreen pause (D6/D7) ---------- */
+const heroVideo=$('#heroVideo');
+if(heroVideo){if(reduced()){heroVideo.removeAttribute('autoplay');heroVideo.pause();}
+else if('IntersectionObserver' in window){const vIO=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){heroVideo.play().catch(()=>{});}else{heroVideo.pause();}})},{threshold:0.15});vIO.observe(heroVideo);}}
+
+/* ---------- 18 · init ---------- */
+try{const params=new URLSearchParams(location.search);const fr=parseInt(params.get('result'),10);if(DATA.quiz&&Number.isFinite(fr)&&fr>=0&&fr<=30){const tid=params.get('track');FRIEND={score:fr,track:DATA.quiz.tracks.find(x=>x.id===tid)||trackFor(fr)};}}catch(e){}
+renderReviews();
+renderSim();
+renderQuiz();
+initBanner();
+routeHash();
+})();
+</script>
 </body>
 </html>
