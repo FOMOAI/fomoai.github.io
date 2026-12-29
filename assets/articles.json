@@ -12,6 +12,151 @@
     ]
   },
   {
+    "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+    "link": "http://arxiv.org/abs/2612.44684v1",
+    "published": "2026-12-28T11:33:28+00:00",
+    "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., the agents, that build them. Therefore, there is a potential mismatch between the agent-centric desig",
+    "author": "Raoul Raftopoulos, Giacomo Morabito",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44684v1"
+    ]
+  },
+  {
+    "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+    "link": "http://arxiv.org/abs/2612.44678v1",
+    "published": "2026-12-28T11:27:49+00:00",
+    "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains achieved by current low-complexity predictors are limited by error propagation, requiring frequent p",
+    "author": "Bruno De Filippo, Carla Amatetti, Alessandro Vanelli-Coralli",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44678v1"
+    ]
+  },
+  {
+    "title": "ModuleFit: Preserving Module Composition in Model Merge",
+    "link": "http://arxiv.org/abs/2612.44671v1",
+    "published": "2026-12-28T11:25:56+00:00",
+    "summary": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an expert to its base weights barely changes its scores, whereas resetting a whole component causes a huge d",
+    "author": "Ziheng Peng, Yan Hong, Jun Lan, Huijia Zhu, Weiqiang Wang, Xiting Wang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44671v1"
+    ]
+  },
+  {
+    "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+    "link": "http://arxiv.org/abs/2612.44651v1",
+    "published": "2026-12-28T11:07:18+00:00",
+    "summary": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\\times 19$ Go. We score board reading and move prediction on these positions and test board updates on separate games. We also release nested training cohorts ",
+    "author": "Jiaqing Xie, Ziheng Chi, Shifan Zhao",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44651v1"
+    ]
+  },
+  {
+    "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+    "link": "http://arxiv.org/abs/2612.44629v1",
+    "published": "2026-12-28T10:46:39+00:00",
+    "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines reveals that much of the suppressed probability mass consistently flows toward the model's original top-$k$ preferences, which may continue to reveal forgotten knowledge through similar expressions. We identify that the root",
+    "author": "Peng Cui, Xiaotian Lin, Hongcheng Gao, Luqing Wang, Yuyu Luo, Lijie Hu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/Peng-Cui-2003/Safe-Anchored-Relocation",
+      "http://arxiv.org/abs/2612.44629v1"
+    ]
+  },
+  {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "link": "http://arxiv.org/abs/2612.44628v1",
+    "published": "2026-12-28T10:45:10+00:00",
+    "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-ma",
+    "author": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44628v1"
+    ]
+  },
+  {
+    "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+    "link": "http://arxiv.org/abs/2612.44623v1",
+    "published": "2026-12-28T10:41:20+00:00",
+    "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured and traces require auditing for both path adherence and rule compliance. We present AgentGo, the first path-directed testing framework for directive-following LLM agents. Building on ",
+    "author": "Jincheng Wang, Min Zheng",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44623v1"
+    ]
+  },
+  {
+    "title": "Inverse Forcing for World Action Modeling",
+    "link": "http://arxiv.org/abs/2612.44619v1",
+    "published": "2026-12-28T10:38:57+00:00",
+    "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without capturing the physical processes underlying the observed changes. We introduce Inverse Forcing (IF), a simple and broadly applicable training principle that promotes representations grounded in real-world dynamics. IF trains ",
+    "author": "Lihong Lin, Kaining Ying, Guanglu Wan, Jie Hu, Henghui Ding",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44619v1"
+    ]
+  },
+  {
+    "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+    "link": "http://arxiv.org/abs/2612.44616v1",
+    "published": "2026-12-28T10:34:10+00:00",
+    "summary": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, w",
+    "author": "Peng Ying, Zhongnian Li, Xinzheng Xu, Zhixiao Wang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44616v1"
+    ]
+  },
+  {
+    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+    "link": "http://arxiv.org/abs/2612.44595v1",
+    "published": "2026-12-28T10:13:13+00:00",
+    "summary": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suffer serial decoding bottlenecks, whereas fixed-depth parallel policies spend uniform compute regardless of ambiguity. We present GameLoop, a 1B recurrent VLA controller pairing a weight-shared Loop Transformer with a schema-portable, non-autoregressive grouped pointer readout to predict multi-step ac",
+    "author": "Jiacheng Sui, Zhongxu Sun, Zhicheng Liu, Wenlin Liu, Ting-Bing Xu, Huilin Deng, Kangning Niu, Junjun Hu, Zhongliang Zhang, Hongyu Pan, Fan Jiang, Mu Xu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44595v1"
+    ]
+  },
+  {
+    "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
+    "link": "http://arxiv.org/abs/2612.44591v1",
+    "published": "2026-12-28T10:10:20+00:00",
+    "summary": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, large-scale noise can outrank weak steady signals and damping raw momentum suppresses the wrong modes. AdaPolar follows one principle: equalize gradient scales first, then shape the singular spectrum. Short-axis preconditioning ($k = \\min(m,n)$) remov",
+    "author": "Mingyu Gao, Yijun Liu, Changhong Cai, Youxin Jiang, Yilin Wang, Qingfu Zhu, Wanxiang Che",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44591v1"
+    ]
+  },
+  {
+    "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+    "link": "http://arxiv.org/abs/2612.44590v1",
+    "published": "2026-12-28T10:09:54+00:00",
+    "summary": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable. We introduce Agentic Flow Optimization via Reflective Tree Search (AFORTS), a framework for evidence-g",
+    "author": "Viet Anh Nguyen, Tue Minh Truong, Gia Nam Vu, Thi Ha Nguyen, Vu Tuan Dat Pham",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44590v1"
+    ]
+  },
+  {
     "title": "This invisible light could make indoor air safer",
     "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
     "published": "2026-12-28T10:00:00+00:00",
@@ -36,6 +181,42 @@
     ]
   },
   {
+    "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+    "link": "http://arxiv.org/abs/2612.44558v1",
+    "published": "2026-12-28T09:46:29+00:00",
+    "summary": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We pre",
+    "author": "Honggang Jiang, Wen Tian, Zhihao Xu, Wenzhuo Xue, Hongru Hua, Yanjian Zou, Donghai Shi",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44558v1"
+    ]
+  },
+  {
+    "title": "When Do World Models Get \"What If\" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE",
+    "link": "http://arxiv.org/abs/2612.44547v1",
+    "published": "2026-12-28T09:38:02+00:00",
+    "summary": "World models aim to simulate \"what if\" futures under interventions, yet standard benchmarks grade only factual trajectories -- missing models that forecast realized paths accurately while misjudging unforeseen exogenous interventions. We introduce a checkpoint-forked Rung-2 CATE audit for model-in-the-loop agents: freezing a pretrained agent's environment state, internal state, observation context, and RNG at step $t$, we fork paired futures under exogenous $W_t \\in \\{0,1\\}$ across disjoint seed",
+    "author": "Junichiro Niimi",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44547v1"
+    ]
+  },
+  {
+    "title": "GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations",
+    "link": "http://arxiv.org/abs/2612.44541v1",
+    "published": "2026-12-28T09:31:34+00:00",
+    "summary": "The rising penetration of converter-interfaced renewables and deepening cyber-physical coupling make power system operations increasingly complex and costly. Recent advances in large language models (LLMs) offer promising opportunities to automate these operational workflows. However, existing LLM tools mainly act as passive generators or translators of static and predefined models, rather than enabling LLMs to actively and autonomously operate power grids. In this paper, we develop PyCPSim, an ",
+    "author": "Qiliang Jiang, Yitian Zhou, Shiyi Zhao, Mengxiang Liu, Ruilong Deng",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.44541v1"
+    ]
+  },
+  {
     "title": "Tiny trackers are unlocking the lives of insects",
     "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
     "published": "2026-12-25T10:00:00+00:00",
@@ -45,188 +226,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-    ]
-  },
-  {
-    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-    "link": "http://arxiv.org/abs/2612.41455v1",
-    "published": "2026-12-24T18:59:54+00:00",
-    "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world",
-    "author": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41455v1"
-    ]
-  },
-  {
-    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-    "link": "http://arxiv.org/abs/2612.41454v1",
-    "published": "2026-12-24T18:59:52+00:00",
-    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA a",
-    "author": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Weihao Yu",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/iPPLab/WAM-vs-VLA",
-      "http://arxiv.org/abs/2612.41454v1"
-    ]
-  },
-  {
-    "title": "Strongly Language-Centric Causal World Models",
-    "link": "http://arxiv.org/abs/2612.41447v1",
-    "published": "2026-12-24T18:59:21+00:00",
-    "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is ",
-    "author": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41447v1"
-    ]
-  },
-  {
-    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-    "link": "http://arxiv.org/abs/2612.41437v1",
-    "published": "2026-12-24T18:58:11+00:00",
-    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone ",
-    "author": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng, Hao Lin, Chunyang Zhu, Zhen Guo, Zhanpeng Huang, Ranwen Jia, Caizimu Shen, Jialin Zhang, Xu Fu, Lei Ke, Zhijun Chen, Yanghao Li, Wenhao Tang, Wenbo Li, Yinuo Chen, Qi Yao, Ke Yang, Weiyang Wang, Shengbang Liu, Yufan Chen, Haoyang Yu, Tianlin Li, Quanlu Zhang, Boxun Li, Feng Gao, Chao Yu, Yu Wang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41437v1"
-    ]
-  },
-  {
-    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-    "link": "http://arxiv.org/abs/2612.41435v1",
-    "published": "2026-12-24T18:57:07+00:00",
-    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a ",
-    "author": "Guanlin Mo, Kangke Cheng, Hu Ding",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41435v1"
-    ]
-  },
-  {
-    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-    "link": "http://arxiv.org/abs/2612.41432v1",
-    "published": "2026-12-24T18:56:31+00:00",
-    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, tr",
-    "author": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/mbzuai-oryx/LoopedWSP",
-      "http://arxiv.org/abs/2612.41432v1"
-    ]
-  },
-  {
-    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-    "link": "http://arxiv.org/abs/2612.41428v1",
-    "published": "2026-12-24T18:55:17+00:00",
-    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candid",
-    "author": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41428v1"
-    ]
-  },
-  {
-    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-    "link": "http://arxiv.org/abs/2612.41423v1",
-    "published": "2026-12-24T18:54:27+00:00",
-    "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and aut",
-    "author": "Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41423v1"
-    ]
-  },
-  {
-    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-    "link": "http://arxiv.org/abs/2612.41408v1",
-    "published": "2026-12-24T18:43:56+00:00",
-    "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never",
-    "author": "Hazel Mak",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41408v1"
-    ]
-  },
-  {
-    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-    "link": "http://arxiv.org/abs/2612.41406v1",
-    "published": "2026-12-24T18:43:14+00:00",
-    "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it ",
-    "author": "Mehmet Iscan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41406v1"
-    ]
-  },
-  {
-    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-    "link": "http://arxiv.org/abs/2612.41397v1",
-    "published": "2026-12-24T18:37:23+00:00",
-    "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together ",
-    "author": "Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41397v1"
-    ]
-  },
-  {
-    "title": "Waterproof River: An AI Tutor for Waterproof",
-    "link": "http://arxiv.org/abs/2612.41392v1",
-    "published": "2026-12-24T18:33:29+00:00",
-    "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a ",
-    "author": "Dick Arends, Pim Otte, Mikołaj Pujanek, Jim Portegies",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41392v1"
-    ]
-  },
-  {
-    "title": "CoreCalc: A Core Sequent Calculus Tool",
-    "link": "http://arxiv.org/abs/2612.41391v1",
-    "published": "2026-12-24T18:33:08+00:00",
-    "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
-    "author": "Jørgen Villadsen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41391v1"
-    ]
-  },
-  {
-    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-    "link": "http://arxiv.org/abs/2612.41368v1",
-    "published": "2026-12-24T18:21:59+00:00",
-    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - ",
-    "author": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao, Lele Yang, Chunyang Li, Xikai Liu, Xiaohui Chen, Bin Wen, Tingting Gao",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41368v1"
-    ]
-  },
-  {
-    "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-    "link": "http://arxiv.org/abs/2612.41344v1",
-    "published": "2026-12-24T18:00:43+00:00",
-    "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to unders",
-    "author": "Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams, Linda O. Nichols, Sharon Bowland, Yunhe Feng, Xiaopeng Zhao, Wenjun Zhou",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.41344v1"
     ]
   },
   {
