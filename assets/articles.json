@@ -1,5 +1,211 @@
 [
   {
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "published": "2026-12-29T10:00:00+00:00",
+    "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+    "author": "Michael Marshall",
+    "source": "MIT Tech Review",
+    "category": "media",
+    "references": [
+      "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+    ]
+  },
+  {
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "published": "2026-12-29T10:00:00+00:00",
+    "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+    "author": "Matthew King",
+    "source": "MIT Tech Review",
+    "category": "media",
+    "references": [
+      "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    ]
+  },
+  {
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "link": "http://arxiv.org/abs/2612.45391v1",
+    "published": "2026-12-28T18:59:43+00:00",
+    "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, a",
+    "author": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://reelvolve.github.io/",
+      "http://arxiv.org/abs/2612.45391v1"
+    ]
+  },
+  {
+    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "link": "http://arxiv.org/abs/2612.45385v1",
+    "published": "2026-12-28T18:59:05+00:00",
+    "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexic",
+    "author": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/woominsong/LexA",
+      "http://arxiv.org/abs/2612.45385v1"
+    ]
+  },
+  {
+    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+    "link": "http://arxiv.org/abs/2612.45373v1",
+    "published": "2026-12-28T18:56:11+00:00",
+    "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall p",
+    "author": "Yilun Hua, Yoav Artzi",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45373v1"
+    ]
+  },
+  {
+    "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+    "link": "http://arxiv.org/abs/2612.45357v1",
+    "published": "2026-12-28T18:49:10+00:00",
+    "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines dis",
+    "author": "Jeremias Shadbolt, Henri Hansen, Juho Kanniainen",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45357v1"
+    ]
+  },
+  {
+    "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+    "link": "http://arxiv.org/abs/2612.45349v1",
+    "published": "2026-12-28T18:46:47+00:00",
+    "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete ",
+    "author": "Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre, Jaqueline Vasconcelos Braga, Claudio Reis Rodrigues, Wellington Jonathan de Souza Rodrigues",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45349v1"
+    ]
+  },
+  {
+    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "link": "http://arxiv.org/abs/2612.45343v1",
+    "published": "2026-12-28T18:43:47+00:00",
+    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that",
+    "author": "Erfan Darzi, Aliasghar Pourghani, Shahab Rahimirad, Sheng He",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45343v1"
+    ]
+  },
+  {
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "link": "http://arxiv.org/abs/2612.45335v1",
+    "published": "2026-12-28T18:35:53+00:00",
+    "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional",
+    "author": "Maxwell Nickell, Zhi Tu, Jimson Huang, Tianyi Zhang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45335v1"
+    ]
+  },
+  {
+    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "link": "http://arxiv.org/abs/2612.45306v1",
+    "published": "2026-12-28T18:23:32+00:00",
+    "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which a",
+    "author": "Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45306v1"
+    ]
+  },
+  {
+    "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+    "link": "http://arxiv.org/abs/2612.45303v1",
+    "published": "2026-12-28T18:23:00+00:00",
+    "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for learning symbolic world models from successive documents. As a language model builds a knowledge grap",
+    "author": "Aniruddha Chattopadhyay, Ashraf Abdul-Muumin, Kaushik Roy",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45303v1"
+    ]
+  },
+  {
+    "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+    "link": "http://arxiv.org/abs/2612.45280v1",
+    "published": "2026-12-28T18:06:01+00:00",
+    "summary": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on its own and still guarantee, with high probability, that the total harm of its mistakes stays below a budget at all times. If the agent faces one kind of decision with a steady error rate, and its reviewers are always right, a single test at the start can be enough. If its errors can change unpredicta",
+    "author": "Kavya Saluja, Ehsan Aghazadeh, Hossein Pishro-Nik",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45280v1"
+    ]
+  },
+  {
+    "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+    "link": "http://arxiv.org/abs/2612.45269v1",
+    "published": "2026-12-28T18:00:38+00:00",
+    "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent personas, which define communication. However, current methods of defining possible configurations make the search space intractable and obscure the effects of any given design choi",
+    "author": "Anthony Baez, Max Holschneider, Tawab Safi",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45269v1"
+    ]
+  },
+  {
+    "title": "An $H$-space structure on $S^7$ in homotopy type theory",
+    "link": "http://arxiv.org/abs/2612.45268v1",
+    "published": "2026-12-28T18:00:15+00:00",
+    "summary": "We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
+    "author": "Perry Hart",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45268v1"
+    ]
+  },
+  {
+    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "link": "http://arxiv.org/abs/2612.45266v1",
+    "published": "2026-12-28T17:59:54+00:00",
+    "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic programming (GP) to generate behavior tree (BT)-based robot task plans from natural-language instructions and improve planning performance through fine-tuning. The framework integrates and automates task-pl",
+    "author": "Azizjon Kobilov, Peizhuo Yu, Jianglin Lan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45266v1"
+    ]
+  },
+  {
+    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+    "link": "http://arxiv.org/abs/2612.45258v1",
+    "published": "2026-12-28T17:57:00+00:00",
+    "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a hi",
+    "author": "Xinping Lei, Kefan Yu, Jiajun Shi, Enlin Zhu, Yibo Tan, Weiren Guo, Minghao Liu, Yaqian Wang, Hejia Zhao, Yunfeng Shi, Enduo Zhao, Min Hu, Libo Qin, Min Ye, Zixian Wang, Jian Yang, Yu Ke, Xiaoqing Zhang, Jiyan He, Weihao Xuan, Jiaheng Liu, Ge Zhang, Wenhao Huang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45258v1"
+    ]
+  },
+  {
+    "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+    "link": "http://arxiv.org/abs/2612.45247v1",
+    "published": "2026-12-28T17:49:44+00:00",
+    "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, followed by a cross-check of the document's claim against the data. On a geoscience corpus, retrieval takes 7.33 ms on average and a complete answer 880 to 1,076 ms. Under 1% of late",
+    "author": "Marawan Yakout, Tannistha Maiti",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.45247v1"
+    ]
+  },
+  {
     "title": "6 ways to stick to your 2027 resolutions with Search",
     "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
     "published": "2026-12-28T16:00:00+00:00",
@@ -9,151 +215,6 @@
     "category": "official",
     "references": [
       "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-    ]
-  },
-  {
-    "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
-    "link": "http://arxiv.org/abs/2612.44684v1",
-    "published": "2026-12-28T11:33:28+00:00",
-    "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., the agents, that build them. Therefore, there is a potential mismatch between the agent-centric desig",
-    "author": "Raoul Raftopoulos, Giacomo Morabito",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44684v1"
-    ]
-  },
-  {
-    "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
-    "link": "http://arxiv.org/abs/2612.44678v1",
-    "published": "2026-12-28T11:27:49+00:00",
-    "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains achieved by current low-complexity predictors are limited by error propagation, requiring frequent p",
-    "author": "Bruno De Filippo, Carla Amatetti, Alessandro Vanelli-Coralli",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44678v1"
-    ]
-  },
-  {
-    "title": "ModuleFit: Preserving Module Composition in Model Merge",
-    "link": "http://arxiv.org/abs/2612.44671v1",
-    "published": "2026-12-28T11:25:56+00:00",
-    "summary": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an expert to its base weights barely changes its scores, whereas resetting a whole component causes a huge d",
-    "author": "Ziheng Peng, Yan Hong, Jun Lan, Huijia Zhu, Weiqiang Wang, Xiting Wang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44671v1"
-    ]
-  },
-  {
-    "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
-    "link": "http://arxiv.org/abs/2612.44651v1",
-    "published": "2026-12-28T11:07:18+00:00",
-    "summary": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\\times 19$ Go. We score board reading and move prediction on these positions and test board updates on separate games. We also release nested training cohorts ",
-    "author": "Jiaqing Xie, Ziheng Chi, Shifan Zhao",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44651v1"
-    ]
-  },
-  {
-    "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
-    "link": "http://arxiv.org/abs/2612.44629v1",
-    "published": "2026-12-28T10:46:39+00:00",
-    "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines reveals that much of the suppressed probability mass consistently flows toward the model's original top-$k$ preferences, which may continue to reveal forgotten knowledge through similar expressions. We identify that the root",
-    "author": "Peng Cui, Xiaotian Lin, Hongcheng Gao, Luqing Wang, Yuyu Luo, Lijie Hu",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/Peng-Cui-2003/Safe-Anchored-Relocation",
-      "http://arxiv.org/abs/2612.44629v1"
-    ]
-  },
-  {
-    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-    "link": "http://arxiv.org/abs/2612.44628v1",
-    "published": "2026-12-28T10:45:10+00:00",
-    "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-ma",
-    "author": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44628v1"
-    ]
-  },
-  {
-    "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
-    "link": "http://arxiv.org/abs/2612.44623v1",
-    "published": "2026-12-28T10:41:20+00:00",
-    "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured and traces require auditing for both path adherence and rule compliance. We present AgentGo, the first path-directed testing framework for directive-following LLM agents. Building on ",
-    "author": "Jincheng Wang, Min Zheng",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44623v1"
-    ]
-  },
-  {
-    "title": "Inverse Forcing for World Action Modeling",
-    "link": "http://arxiv.org/abs/2612.44619v1",
-    "published": "2026-12-28T10:38:57+00:00",
-    "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without capturing the physical processes underlying the observed changes. We introduce Inverse Forcing (IF), a simple and broadly applicable training principle that promotes representations grounded in real-world dynamics. IF trains ",
-    "author": "Lihong Lin, Kaining Ying, Guanglu Wan, Jie Hu, Henghui Ding",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44619v1"
-    ]
-  },
-  {
-    "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
-    "link": "http://arxiv.org/abs/2612.44616v1",
-    "published": "2026-12-28T10:34:10+00:00",
-    "summary": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, w",
-    "author": "Peng Ying, Zhongnian Li, Xinzheng Xu, Zhixiao Wang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44616v1"
-    ]
-  },
-  {
-    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
-    "link": "http://arxiv.org/abs/2612.44595v1",
-    "published": "2026-12-28T10:13:13+00:00",
-    "summary": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suffer serial decoding bottlenecks, whereas fixed-depth parallel policies spend uniform compute regardless of ambiguity. We present GameLoop, a 1B recurrent VLA controller pairing a weight-shared Loop Transformer with a schema-portable, non-autoregressive grouped pointer readout to predict multi-step ac",
-    "author": "Jiacheng Sui, Zhongxu Sun, Zhicheng Liu, Wenlin Liu, Ting-Bing Xu, Huilin Deng, Kangning Niu, Junjun Hu, Zhongliang Zhang, Hongyu Pan, Fan Jiang, Mu Xu",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44595v1"
-    ]
-  },
-  {
-    "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
-    "link": "http://arxiv.org/abs/2612.44591v1",
-    "published": "2026-12-28T10:10:20+00:00",
-    "summary": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, large-scale noise can outrank weak steady signals and damping raw momentum suppresses the wrong modes. AdaPolar follows one principle: equalize gradient scales first, then shape the singular spectrum. Short-axis preconditioning ($k = \\min(m,n)$) remov",
-    "author": "Mingyu Gao, Yijun Liu, Changhong Cai, Youxin Jiang, Yilin Wang, Qingfu Zhu, Wanxiang Che",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44591v1"
-    ]
-  },
-  {
-    "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
-    "link": "http://arxiv.org/abs/2612.44590v1",
-    "published": "2026-12-28T10:09:54+00:00",
-    "summary": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable. We introduce Agentic Flow Optimization via Reflective Tree Search (AFORTS), a framework for evidence-g",
-    "author": "Viet Anh Nguyen, Tue Minh Truong, Gia Nam Vu, Thi Ha Nguyen, Vu Tuan Dat Pham",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44590v1"
     ]
   },
   {
@@ -178,42 +239,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
-    ]
-  },
-  {
-    "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
-    "link": "http://arxiv.org/abs/2612.44558v1",
-    "published": "2026-12-28T09:46:29+00:00",
-    "summary": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We pre",
-    "author": "Honggang Jiang, Wen Tian, Zhihao Xu, Wenzhuo Xue, Hongru Hua, Yanjian Zou, Donghai Shi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44558v1"
-    ]
-  },
-  {
-    "title": "When Do World Models Get \"What If\" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE",
-    "link": "http://arxiv.org/abs/2612.44547v1",
-    "published": "2026-12-28T09:38:02+00:00",
-    "summary": "World models aim to simulate \"what if\" futures under interventions, yet standard benchmarks grade only factual trajectories -- missing models that forecast realized paths accurately while misjudging unforeseen exogenous interventions. We introduce a checkpoint-forked Rung-2 CATE audit for model-in-the-loop agents: freezing a pretrained agent's environment state, internal state, observation context, and RNG at step $t$, we fork paired futures under exogenous $W_t \\in \\{0,1\\}$ across disjoint seed",
-    "author": "Junichiro Niimi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44547v1"
-    ]
-  },
-  {
-    "title": "GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations",
-    "link": "http://arxiv.org/abs/2612.44541v1",
-    "published": "2026-12-28T09:31:34+00:00",
-    "summary": "The rising penetration of converter-interfaced renewables and deepening cyber-physical coupling make power system operations increasingly complex and costly. Recent advances in large language models (LLMs) offer promising opportunities to automate these operational workflows. However, existing LLM tools mainly act as passive generators or translators of static and predefined models, rather than enabling LLMs to actively and autonomously operate power grids. In this paper, we develop PyCPSim, an ",
-    "author": "Qiliang Jiang, Yitian Zhou, Shiyi Zhao, Mengxiang Liu, Ruilong Deng",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.44541v1"
     ]
   },
   {
@@ -289,18 +314,6 @@
     ]
   },
   {
-    "title": "This astrophysicist’s techniques could reveal the very first stars",
-    "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-    "published": "2026-12-23T10:00:00+00:00",
-    "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a postdoctoral&#8230;",
-    "author": "Jonathan O'Callaghan",
-    "source": "MIT Tech Review",
-    "category": "media",
-    "references": [
-      "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
-    ]
-  },
-  {
     "title": "Animating worlds",
     "link": "https://openai.com/index/animating-worlds",
     "published": "2026-12-23T00:00:00+00:00",
@@ -334,18 +347,6 @@
     "category": "official",
     "references": [
       "https://openai.com/index/chatgpt-financial-services-updates"
-    ]
-  },
-  {
-    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-    "published": "2026-12-22T13:10:00+00:00",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
-    "author": "Thomas Macaulay",
-    "source": "MIT Tech Review",
-    "category": "media",
-    "references": [
-      "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
     ]
   },
   {
