@@ -1,5 +1,188 @@
 [
   {
+    "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+    "link": "http://arxiv.org/abs/2612.47187v1",
+    "published": "2026-12-29T18:59:37+00:00",
+    "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive bias",
+    "author": "Yuxuan Wu, Gus Xia",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47187v1"
+    ]
+  },
+  {
+    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+    "link": "http://arxiv.org/abs/2612.47170v1",
+    "published": "2026-12-29T18:53:44+00:00",
+    "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight ",
+    "author": "Dongda Li, Senem Velipasalar",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://github.com/dongdongbh/selection-regret",
+      "http://arxiv.org/abs/2612.47170v1"
+    ]
+  },
+  {
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "link": "http://arxiv.org/abs/2612.47164v1",
+    "published": "2026-12-29T18:51:40+00:00",
+    "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt",
+    "author": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://worv-ai.github.io/worv-0",
+      "http://arxiv.org/abs/2612.47164v1"
+    ]
+  },
+  {
+    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+    "link": "http://arxiv.org/abs/2612.47157v1",
+    "published": "2026-12-29T18:48:09+00:00",
+    "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe",
+    "author": "Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47157v1"
+    ]
+  },
+  {
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "link": "http://arxiv.org/abs/2612.47153v1",
+    "published": "2026-12-29T18:47:22+00:00",
+    "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve de",
+    "author": "Niccolò Ronchetti",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47153v1"
+    ]
+  },
+  {
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "link": "http://arxiv.org/abs/2612.47147v1",
+    "published": "2026-12-29T18:44:12+00:00",
+    "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int",
+    "author": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47147v1"
+    ]
+  },
+  {
+    "title": "Grounding Video Understanding in 4D Motion Evidence",
+    "link": "http://arxiv.org/abs/2612.47136v1",
+    "published": "2026-12-29T18:35:23+00:00",
+    "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while o",
+    "author": "Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao, Hui Ren, Heng Ji",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://xuejunzhang2002.github.io/4d-motion-evidence/",
+      "http://arxiv.org/abs/2612.47136v1"
+    ]
+  },
+  {
+    "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+    "link": "http://arxiv.org/abs/2612.47113v1",
+    "published": "2026-12-29T18:25:06+00:00",
+    "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while",
+    "author": "Hamid Saeedi, Ali Nouruzi",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47113v1"
+    ]
+  },
+  {
+    "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+    "link": "http://arxiv.org/abs/2612.47111v1",
+    "published": "2026-12-29T18:23:06+00:00",
+    "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what ",
+    "author": "Raffaele Marco Carbone, Marco D'Ambra",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47111v1"
+    ]
+  },
+  {
+    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+    "link": "http://arxiv.org/abs/2612.47105v1",
+    "published": "2026-12-29T18:18:49+00:00",
+    "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding,",
+    "author": "Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, Jimmy Lin, Hong Zhang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47105v1"
+    ]
+  },
+  {
+    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+    "link": "http://arxiv.org/abs/2612.47086v1",
+    "published": "2026-12-29T18:10:01+00:00",
+    "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary outpu",
+    "author": "Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47086v1"
+    ]
+  },
+  {
+    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+    "link": "http://arxiv.org/abs/2612.47083v1",
+    "published": "2026-12-29T18:08:07+00:00",
+    "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally",
+    "author": "Darpan Aswal",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47083v1"
+    ]
+  },
+  {
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "link": "http://arxiv.org/abs/2612.47064v1",
+    "published": "2026-12-29T17:59:47+00:00",
+    "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numer",
+    "author": "Kai Ruan, Hao Sun",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47064v1"
+    ]
+  },
+  {
+    "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+    "link": "http://arxiv.org/abs/2612.47046v1",
+    "published": "2026-12-29T17:53:27+00:00",
+    "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this challenge, we propose a comprehensive evaluation suite called DyBenchEval, including a novel seed datase",
+    "author": "Pei Ke, Jingye Wang, Maolin Sun, Lan Wang, Haitao Peng, Bosi Wen, Enping Hu, Ruyi Luo, Minlie Huang, Ke Qin",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47046v1"
+    ]
+  },
+  {
+    "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+    "link": "http://arxiv.org/abs/2612.47039v1",
+    "published": "2026-12-29T17:49:21+00:00",
+    "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spa",
+    "author": "Anubhav Pandey",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.47039v1"
+    ]
+  },
+  {
     "title": "60 of our biggest announcements in 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
     "published": "2026-12-29T15:00:00+00:00",
@@ -45,188 +228,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-    ]
-  },
-  {
-    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-    "link": "http://arxiv.org/abs/2612.45391v1",
-    "published": "2026-12-28T18:59:43+00:00",
-    "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, a",
-    "author": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://reelvolve.github.io/",
-      "http://arxiv.org/abs/2612.45391v1"
-    ]
-  },
-  {
-    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-    "link": "http://arxiv.org/abs/2612.45385v1",
-    "published": "2026-12-28T18:59:05+00:00",
-    "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexic",
-    "author": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/woominsong/LexA",
-      "http://arxiv.org/abs/2612.45385v1"
-    ]
-  },
-  {
-    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-    "link": "http://arxiv.org/abs/2612.45373v1",
-    "published": "2026-12-28T18:56:11+00:00",
-    "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall p",
-    "author": "Yilun Hua, Yoav Artzi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45373v1"
-    ]
-  },
-  {
-    "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-    "link": "http://arxiv.org/abs/2612.45357v1",
-    "published": "2026-12-28T18:49:10+00:00",
-    "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines dis",
-    "author": "Jeremias Shadbolt, Henri Hansen, Juho Kanniainen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45357v1"
-    ]
-  },
-  {
-    "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-    "link": "http://arxiv.org/abs/2612.45349v1",
-    "published": "2026-12-28T18:46:47+00:00",
-    "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete ",
-    "author": "Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre, Jaqueline Vasconcelos Braga, Claudio Reis Rodrigues, Wellington Jonathan de Souza Rodrigues",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45349v1"
-    ]
-  },
-  {
-    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-    "link": "http://arxiv.org/abs/2612.45343v1",
-    "published": "2026-12-28T18:43:47+00:00",
-    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that",
-    "author": "Erfan Darzi, Aliasghar Pourghani, Shahab Rahimirad, Sheng He",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45343v1"
-    ]
-  },
-  {
-    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
-    "link": "http://arxiv.org/abs/2612.45335v1",
-    "published": "2026-12-28T18:35:53+00:00",
-    "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional",
-    "author": "Maxwell Nickell, Zhi Tu, Jimson Huang, Tianyi Zhang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45335v1"
-    ]
-  },
-  {
-    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
-    "link": "http://arxiv.org/abs/2612.45306v1",
-    "published": "2026-12-28T18:23:32+00:00",
-    "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which a",
-    "author": "Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45306v1"
-    ]
-  },
-  {
-    "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
-    "link": "http://arxiv.org/abs/2612.45303v1",
-    "published": "2026-12-28T18:23:00+00:00",
-    "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for learning symbolic world models from successive documents. As a language model builds a knowledge grap",
-    "author": "Aniruddha Chattopadhyay, Ashraf Abdul-Muumin, Kaushik Roy",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45303v1"
-    ]
-  },
-  {
-    "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
-    "link": "http://arxiv.org/abs/2612.45280v1",
-    "published": "2026-12-28T18:06:01+00:00",
-    "summary": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on its own and still guarantee, with high probability, that the total harm of its mistakes stays below a budget at all times. If the agent faces one kind of decision with a steady error rate, and its reviewers are always right, a single test at the start can be enough. If its errors can change unpredicta",
-    "author": "Kavya Saluja, Ehsan Aghazadeh, Hossein Pishro-Nik",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45280v1"
-    ]
-  },
-  {
-    "title": "Decorum: Rule Evolution in Multi-Agent Forums",
-    "link": "http://arxiv.org/abs/2612.45269v1",
-    "published": "2026-12-28T18:00:38+00:00",
-    "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent personas, which define communication. However, current methods of defining possible configurations make the search space intractable and obscure the effects of any given design choi",
-    "author": "Anthony Baez, Max Holschneider, Tawab Safi",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45269v1"
-    ]
-  },
-  {
-    "title": "An $H$-space structure on $S^7$ in homotopy type theory",
-    "link": "http://arxiv.org/abs/2612.45268v1",
-    "published": "2026-12-28T18:00:15+00:00",
-    "summary": "We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
-    "author": "Perry Hart",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45268v1"
-    ]
-  },
-  {
-    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
-    "link": "http://arxiv.org/abs/2612.45266v1",
-    "published": "2026-12-28T17:59:54+00:00",
-    "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic programming (GP) to generate behavior tree (BT)-based robot task plans from natural-language instructions and improve planning performance through fine-tuning. The framework integrates and automates task-pl",
-    "author": "Azizjon Kobilov, Peizhuo Yu, Jianglin Lan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45266v1"
-    ]
-  },
-  {
-    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-    "link": "http://arxiv.org/abs/2612.45258v1",
-    "published": "2026-12-28T17:57:00+00:00",
-    "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a hi",
-    "author": "Xinping Lei, Kefan Yu, Jiajun Shi, Enlin Zhu, Yibo Tan, Weiren Guo, Minghao Liu, Yaqian Wang, Hejia Zhao, Yunfeng Shi, Enduo Zhao, Min Hu, Libo Qin, Min Ye, Zixian Wang, Jian Yang, Yu Ke, Xiaoqing Zhang, Jiyan He, Weihao Xuan, Jiaheng Liu, Ge Zhang, Wenhao Huang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45258v1"
-    ]
-  },
-  {
-    "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
-    "link": "http://arxiv.org/abs/2612.45247v1",
-    "published": "2026-12-28T17:49:44+00:00",
-    "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, followed by a cross-check of the document's claim against the data. On a geoscience corpus, retrieval takes 7.33 ms on average and a complete answer 880 to 1,076 ms. Under 1% of late",
-    "author": "Marawan Yakout, Tannistha Maiti",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.45247v1"
     ]
   },
   {
