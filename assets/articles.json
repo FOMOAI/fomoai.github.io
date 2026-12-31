@@ -1,5 +1,198 @@
 [
   {
+    "title": "How Copenhagen charts a path forward for clean shipping",
+    "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+    "published": "2026-12-31T10:00:00+00:00",
+    "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
+    "author": "Amy Nordrum",
+    "source": "MIT Tech Review",
+    "category": "media",
+    "references": [
+      "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+    ]
+  },
+  {
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "link": "http://arxiv.org/abs/2612.49157v1",
+    "published": "2026-12-30T18:59:49+00:00",
+    "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains t",
+    "author": "Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu, Zekai Li, Chenghuai Lin, Yingsheng Zhang, Zhuo Cao, He Wang, Li Yi",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49157v1"
+    ]
+  },
+  {
+    "title": "Threat Protection Configuration for AI-Assisted Programming",
+    "link": "http://arxiv.org/abs/2612.49152v1",
+    "published": "2026-12-30T18:58:26+00:00",
+    "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control ",
+    "author": "Chao Zhang, Abe Davis",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49152v1"
+    ]
+  },
+  {
+    "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+    "link": "http://arxiv.org/abs/2612.49141v1",
+    "published": "2026-12-30T18:57:00+00:00",
+    "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st",
+    "author": "Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49141v1"
+    ]
+  },
+  {
+    "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+    "link": "http://arxiv.org/abs/2612.49124v1",
+    "published": "2026-12-30T18:52:35+00:00",
+    "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maxi",
+    "author": "M. Amin Rahimian, Marios Papachristou, Yuxin Liu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49124v1"
+    ]
+  },
+  {
+    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "link": "http://arxiv.org/abs/2612.49102v1",
+    "published": "2026-12-30T18:47:00+00:00",
+    "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their f",
+    "author": "Weibo Li, Xiyang Hu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49102v1"
+    ]
+  },
+  {
+    "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+    "link": "http://arxiv.org/abs/2612.49087v1",
+    "published": "2026-12-30T18:43:21+00:00",
+    "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent ",
+    "author": "Benito van der Zander",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49087v1"
+    ]
+  },
+  {
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "link": "http://arxiv.org/abs/2612.49083v1",
+    "published": "2026-12-30T18:41:28+00:00",
+    "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first inf",
+    "author": "Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49083v1"
+    ]
+  },
+  {
+    "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+    "link": "http://arxiv.org/abs/2612.49050v1",
+    "published": "2026-12-30T18:30:47+00:00",
+    "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection. Calibrating a single penalty for all settings protects this comparison but can discourage profitable retries. We introduce Select, a framework that separates conformal calibration from sp",
+    "author": "Beining Xu, Qiang Ma, Jiahao Yuan, Sichen Wang, Chengxi Kuang, Yixin Yang, Zhiyuan Wang, Kaidi Xu",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49050v1"
+    ]
+  },
+  {
+    "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+    "link": "http://arxiv.org/abs/2612.49047v1",
+    "published": "2026-12-30T18:29:12+00:00",
+    "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates sub",
+    "author": "Chuyu Ma, Shangzhe Ning, Weiyu Ma, Zikang Li, Xinyu Cui, Jian Zhao",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "https://zgca-ai-game.cn/",
+      "http://arxiv.org/abs/2612.49047v1"
+    ]
+  },
+  {
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "link": "http://arxiv.org/abs/2612.49042v1",
+    "published": "2026-12-30T18:24:34+00:00",
+    "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first opt",
+    "author": "Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49042v1"
+    ]
+  },
+  {
+    "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+    "link": "http://arxiv.org/abs/2612.49041v1",
+    "published": "2026-12-30T18:24:22+00:00",
+    "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire",
+    "author": "Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49041v1"
+    ]
+  },
+  {
+    "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+    "link": "http://arxiv.org/abs/2612.49032v1",
+    "published": "2026-12-30T18:21:00+00:00",
+    "summary": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members' competence and confidence in their answers. Prior research shows that an AI can improve collective decisions by giving a recommendation to a group. Less is known about settings where the members do not want a recommendation from an AI or the AI cannot give a reliable one. We study an AI that questions",
+    "author": "Xiang Cheng, Eaman Jahani, Siva Viswanathan",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.49032v1"
+    ]
+  },
+  {
+    "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+    "link": "http://arxiv.org/abs/2612.48987v1",
+    "published": "2026-12-30T17:56:30+00:00",
+    "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore ",
+    "author": "Weijun Zeng, Jiani Li",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.48987v1"
+    ]
+  },
+  {
+    "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+    "link": "http://arxiv.org/abs/2612.48986v1",
+    "published": "2026-12-30T17:56:21+00:00",
+    "summary": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence. We propose WriteAlign, a training-free compressor that projec",
+    "author": "Yong Zhang, Zhuochun Li, Kainan Liu, Zhigen Li, Ning Cheng, Yun Zhu, Yanmeng Wang, Shaojun Wang, Jing Xiao",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.48986v1"
+    ]
+  },
+  {
+    "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+    "link": "http://arxiv.org/abs/2612.48971v1",
+    "published": "2026-12-30T17:51:07+00:00",
+    "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers",
+    "author": "K. M. S. S. Kumarasingha, M. M. S. M. Hansana, W. M. D. M. Wickramasinghe, W. B. S. Sameepa, R. W. M. S. M. Rasingolla, K. M. H. L. Konara, W. P. R. Welihinda, R. M. D. Jayathilake, W. M. C. J. T. Kithulwatta, Kohei Watabe",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "references": [
+      "http://arxiv.org/abs/2612.48971v1"
+    ]
+  },
+  {
     "title": "Job titles of the future: Neural implant trainer",
     "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
     "published": "2026-12-30T10:00:00+00:00",
@@ -33,187 +226,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
-    ]
-  },
-  {
-    "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
-    "link": "http://arxiv.org/abs/2612.47763v1",
-    "published": "2026-12-30T05:04:38+00:00",
-    "summary": "Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\\boldsymbol{s}$. Such fixed, monolithic solvers may have limited adaptability to unfamiliar landscapes, dimensions, or tighter budgets. We introduce $\\text{Meta}^2$, a bilevel framework for co-learning",
-    "author": "Hao Guo, Wenjie Qiu, Yue-Jiao Gong, Jianfeng Wang, Qingfu Zhang",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47763v1"
-    ]
-  },
-  {
-    "title": "SQLAct: SQL as the Action Space for Web Agents",
-    "link": "http://arxiv.org/abs/2612.47759v1",
-    "published": "2026-12-30T05:02:53+00:00",
-    "summary": "LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is",
-    "author": "Renjie Liu, Jinkun Lin, Ding Ding, Zhuohan Gu, Jinyang Li, Michael Cafarella, Samuel Madden",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "https://github.com/Liu-rj/SQLAct",
-      "http://arxiv.org/abs/2612.47759v1"
-    ]
-  },
-  {
-    "title": "AirDive: Selective Corrections for Frozen Robot Policies",
-    "link": "http://arxiv.org/abs/2612.47757v1",
-    "published": "2026-12-30T04:58:07+00:00",
-    "summary": "A second view or a reach toward the target can rescue a frozen robot policy on one task and disrupt it on another. Which tasks deserve help also depends on the policy, so a list fitted to one policy can decide how it compares with another. We introduce AirDive, a training-free protocol that finds where a correction helps each policy and how this choice shapes a comparison. Our idea is to run each policy with and without the correction from the same start, rank tasks by rescues minus disruptions,",
-    "author": "Ziying Song, Wanshui Gan, Lei Yang, Lin Liu, Zirui Li, Zhuoran Xu, Caiyan Jia, Chen Lv",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47757v1"
-    ]
-  },
-  {
-    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
-    "link": "http://arxiv.org/abs/2612.47753v1",
-    "published": "2026-12-30T04:51:37+00:00",
-    "summary": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without sc",
-    "author": "Qing Su, Jiaxin Yuan, Shihao Ji",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47753v1"
-    ]
-  },
-  {
-    "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
-    "link": "http://arxiv.org/abs/2612.47747v1",
-    "published": "2026-12-30T04:43:46+00:00",
-    "summary": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on a deployed MAS, that this is the wrong axis. We model a MAS as a weighted contact graph where each agent's resistance to adopting false information induces a susceptibility-weighte",
-    "author": "Zakaria Elghazzali, Kenneth Eaton",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47747v1"
-    ]
-  },
-  {
-    "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
-    "link": "http://arxiv.org/abs/2612.47745v1",
-    "published": "2026-12-30T04:42:49+00:00",
-    "summary": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned poli",
-    "author": "Lei Huang, Zihan Zhu, Tong Ren, Zhengbo Zou",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47745v1"
-    ]
-  },
-  {
-    "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
-    "link": "http://arxiv.org/abs/2612.47740v1",
-    "published": "2026-12-30T04:35:18+00:00",
-    "summary": "Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging. This paper proposes a genuine multiobjectivisation approach to individual-level operator selection within SHADE, treating fitness and diversity improvements as separate objectives rather than combining them through fixed weights, as in the Compass ",
-    "author": "Mădălina Andreea Mitran-Ene, Daniela Zaharie, Fabio Caraffini, Anna V. Kononova",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47740v1"
-    ]
-  },
-  {
-    "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
-    "link": "http://arxiv.org/abs/2612.47735v1",
-    "published": "2026-12-30T04:33:03+00:00",
-    "summary": "While large multimodal models excel at open-ended generation and reasoning, using them for frequent structured decision making remains inefficient due to autoregressive decoding. Building a unified multimodal decision model faces two core challenges: balancing the trade-off between bidirectional decision accuracy and shared-prefix efficiency across multiple questions, and developing effective training recipes to unify strong text reasoning and visual understanding into a single model. We introdu",
-    "author": "SingVL Team",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47735v1"
-    ]
-  },
-  {
-    "title": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
-    "link": "http://arxiv.org/abs/2612.47734v1",
-    "published": "2026-12-30T04:31:11+00:00",
-    "summary": "Speculative decoding (SD) accelerates generation as verifying multiple drafted tokens in parallel reuses the weights one decoding step already loads. In a Mixture-of-Experts (MoE) target, the sparsity that makes decoding cheap also limits this reuse: verification loads the union of the experts its tokens select, so a longer draft costs more and can erase the gain. It remains unclear, in any given setting, whether a gain is easier to obtain by predicting more tokens or by making verification chea",
-    "author": "Hongyu Li, Kuan Liu, Hong Huang, Huimin Lu, Yuan Chen, Xiaoyu Shen",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47734v1"
-    ]
-  },
-  {
-    "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
-    "link": "http://arxiv.org/abs/2612.47714v1",
-    "published": "2026-12-30T04:08:17+00:00",
-    "summary": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring",
-    "author": "Enhan Zhao, Yuanrui Zhang, Zhang Zhang, Wei Wu, Di He",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47714v1"
-    ]
-  },
-  {
-    "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
-    "link": "http://arxiv.org/abs/2612.47713v1",
-    "published": "2026-12-30T04:07:16+00:00",
-    "summary": "Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this behavior guardrail evasion. Evaluating four existing guardrails on two agent-security benchmarks, RedCode and SABER, we find that each of them either allows risky actions to proceed or hinders legitimate task execution. These failures arise pr",
-    "author": "Haitao Su, Xikai Xiong, Zhongwen Li, Jingyu Bao, Yue Qin, Baojun Liu, Xin Miao, Zhimin Cao, Yuan Zhou",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47713v1"
-    ]
-  },
-  {
-    "title": "Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics",
-    "link": "http://arxiv.org/abs/2612.47700v1",
-    "published": "2026-12-30T03:56:38+00:00",
-    "summary": "Video conferencing platforms have become essential tools for remote collaboration and online meetings in business, education, and personal settings. Network operators and enterprise IT departments are increasingly demanding visibility into the user experience of conferencing sessions through their networks for service quality assurance and network troubleshooting. However, due to the recent trend of fully encrypted real-time streaming (RTP) packet headers, existing measurement techniques that re",
-    "author": "Rushi Jayeshkumar Babaria, Minzhao Lyu, Vijay Sivaraman",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47700v1"
-    ]
-  },
-  {
-    "title": "Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls",
-    "link": "http://arxiv.org/abs/2612.47695v1",
-    "published": "2026-12-30T03:53:36+00:00",
-    "summary": "Cascade routers allocate frontier-model calls to maximize accuracy under an escalation budget. Training these routers often requires correctness labels or costly target-model answers. We show that, on tasks with short, checkable answers, disagreement with a separate offline teacher can replace both during router fitting. Disagreement captures much of the cheap model's error signal, and routers trained on different informative signals rely primarily on token log-probability and response length. W",
-    "author": "Istabrak Abbes, Masoud Hashemi, Vikas Yadav, Sarath Chandar",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47695v1"
-    ]
-  },
-  {
-    "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
-    "link": "http://arxiv.org/abs/2612.47674v1",
-    "published": "2026-12-30T03:34:54+00:00",
-    "summary": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1, arXiv:2612.35695), this fixed boundary caused KV hit rates to drop from 70.1% to 28.7% at N=96 while sandbox RAM sat idle. We present CoPack (v0.0.2",
-    "author": "Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47674v1"
-    ]
-  },
-  {
-    "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
-    "link": "http://arxiv.org/abs/2612.47670v1",
-    "published": "2026-12-30T03:33:06+00:00",
-    "summary": "Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the sea",
-    "author": "Yuan Chiang, Qianlong Wang, Annan Li, Jianmin Wu, Dawei Yin, Dou Shen, Wenhui Fan",
-    "source": "arXiv cs.AI",
-    "category": "research",
-    "references": [
-      "http://arxiv.org/abs/2612.47670v1"
     ]
   },
   {
@@ -322,18 +334,6 @@
     "category": "media",
     "references": [
       "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-    ]
-  },
-  {
-    "title": "The problem with crop-based jet fuel",
-    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-    "published": "2026-12-23T17:00:00+00:00",
-    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
-    "author": "Casey Crownhart",
-    "source": "MIT Tech Review",
-    "category": "media",
-    "references": [
-      "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
     ]
   },
   {
